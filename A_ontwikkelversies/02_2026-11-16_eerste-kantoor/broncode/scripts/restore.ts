@@ -1,0 +1,33 @@
+import {readFile} from 'node:fs/promises';
+import {createDecipheriv,createHash} from 'node:crypto';
+import {getAuth} from '../src/lib/auth';
+import {database,closeDatabase,one} from '../src/lib/db';
+const filename=process.argv[2];
+if(!filename||!process.argv.includes('--apply-to-empty'))throw new Error('Gebruik: restore.ts <versleuteld-bestand> --apply-to-empty. Alleen een nieuwe, lege doeldatabase is toegestaan.');
+const secret=process.env.BETTER_AUTH_SECRET;if(!secret||!process.env.DATABASE_URL)throw new Error('De afzonderlijke cloudverbinding en oorspronkelijke BETTER_AUTH_SECRET zijn vereist.');
+const tables=['user','account','companies','departments','employees','roles','settings','assignments','task_checkpoints','activities','artifacts','reservations','usage_records','messages','browser_sessions','approvals','integration_checks','leads','development_proposals','voice_sessions','agency_migrations'];
+try{
+ const envelope=JSON.parse(await readFile(filename,'utf8'));if(envelope.version!==1||envelope.algorithm!=='aes-256-gcm')throw new Error('Onbekend back-upformaat.');
+ const decipher=createDecipheriv('aes-256-gcm',createHash('sha256').update(secret).digest(),Buffer.from(envelope.iv,'base64'));decipher.setAuthTag(Buffer.from(envelope.tag,'base64'));
+ const backup=JSON.parse(Buffer.concat([decipher.update(Buffer.from(envelope.data,'base64')),decipher.final()]).toString('utf8')) as {version:number;tables:Record<string,Record<string,unknown>[]>};
+ if(backup.version!==1||!backup.tables.user?.length)throw new Error('De back-up bevat geen volledig eigenaarsaccount.');
+ await getAuth();const db=await database();
+ await db.transaction(async tx=>{
+  await tx.query("SELECT pg_advisory_xact_lock(hashtext('agency-restore'))");
+  if(Number((await tx.query<{count:string}>('SELECT count(*)::text AS count FROM "user"')).rows[0].count)>0||Number((await tx.query<{count:string}>('SELECT count(*)::text AS count FROM assignments')).rows[0].count)>0)throw new Error('Doeldatabase is al in gebruik. Herstel is afgebroken zonder gegevens te vervangen.');
+  for(const table of tables){
+   let rows=backup.tables[table]||[];
+   if(table==='assignments')rows=rows.map(row=>({...row,run_id:null,generation:Number(row.generation||0)+1,status:['queued','planning','running'].includes(String(row.status))?'paused':row.status}));
+   if(table==='browser_sessions')rows=rows.map(row=>({...row,status:'ended',live_url:null,inspector_url:null}));
+   if(table==='voice_sessions')rows=rows.map(row=>({...row,status:['active','paused','connecting'].includes(String(row.status))?'failed':row.status}));
+   if(!rows.length)continue;
+   const columns=(await tx.query<{column_name:string}>("SELECT column_name FROM information_schema.columns WHERE table_schema='public' AND table_name=$1 ORDER BY ordinal_position",[table])).rows.map(r=>r.column_name);
+   const pk=table==='roles'?'user_id':table==='settings'?'key':table==='task_checkpoints'?'task_id,phase':table==='agency_migrations'?'version':'id';
+   const keys=pk.split(','),updates=columns.filter(column=>!keys.includes(column)).map(column=>'"'+column+'"=excluded."'+column+'"').join(',');
+   await tx.query('INSERT INTO "'+table+'" '+(table==='activities'?'OVERRIDING SYSTEM VALUE ':'')+'SELECT * FROM json_populate_recordset(NULL::"'+table+'",$1::json) ON CONFLICT('+keys.map(k=>'"'+k+'"').join(',')+') '+(updates?'DO UPDATE SET '+updates:'DO NOTHING'),[JSON.stringify(rows)]);
+  }
+  await tx.query("SELECT setval(pg_get_serial_sequence('activities','id'),COALESCE((SELECT max(id) FROM activities),1),true)");
+  await tx.query("INSERT INTO activities(kind,message,detail) VALUES('cloud_restore','Het bestaande kantoor is vanuit de versleutelde back-up naar de afzonderlijke cloud-database overgezet.',$1::jsonb)",[JSON.stringify({backupVersion:backup.version,sessionTokensCopied:false,workflowRunsRecreated:false})]);
+ });
+ console.log(JSON.stringify({restored:true,users:Number((await one<{count:string}>('SELECT count(*)::text AS count FROM "user"'))?.count),employees:Number((await one<{count:string}>('SELECT count(*)::text AS count FROM employees'))?.count),tasks:Number((await one<{count:string}>('SELECT count(*)::text AS count FROM assignments'))?.count)}));
+}finally{await closeDatabase();}

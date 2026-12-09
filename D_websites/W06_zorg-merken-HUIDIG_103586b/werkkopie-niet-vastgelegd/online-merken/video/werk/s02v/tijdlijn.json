@@ -1,0 +1,30 @@
+{
+ "id": "s02v",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.2290249433106575,
+   "toon": "Kapsalon? Laat klanten zelf\neen afspraak maken.",
+   "beeld": "laptop:kapper-laptop"
+  },
+  {
+   "van": 3.7790249433106577,
+   "tot": 6.3178458049886626,
+   "toon": "Behandeling kiezen,\neen vrij moment, klaar.",
+   "beeld": "formulier:kapper-boeken-gsm"
+  },
+  {
+   "van": 6.867845804988662,
+   "tot": 10.67814058956916,
+   "toon": "Online afspraken? Op maat.\nVraag een voorstel.",
+   "beeld": "gsm:kapper-gsm"
+  },
+  {
+   "van": 11.228140589569161,
+   "tot": 12.724285714285715,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

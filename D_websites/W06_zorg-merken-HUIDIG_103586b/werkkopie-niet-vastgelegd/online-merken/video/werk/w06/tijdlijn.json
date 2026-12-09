@@ -1,0 +1,48 @@
+{
+ "id": "w06",
+ "duur": 21.936,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.187891156462585,
+   "toon": "Restaurant, café of frituur?",
+   "beeld": "sector:horeca"
+  },
+  {
+   "van": 2.737891156462585,
+   "tot": 4.966507936507936,
+   "toon": "Zo professioneel kan\nuw website eruitzien.",
+   "beeld": "laptop:keukensvoordeel-laptop"
+  },
+  {
+   "van": 5.516507936507937,
+   "tot": 6.891700680272109,
+   "toon": "En vlot op elke gsm.",
+   "beeld": "gsm:keukensvoordeel-gsm"
+  },
+  {
+   "van": 7.44170068027211,
+   "tot": 11.622244897959185,
+   "toon": "Online bestellen,\nvanaf €175 excl. btw.",
+   "beeld": "formulier:bestelformulier-laptop"
+  },
+  {
+   "van": 12.172244897959185,
+   "tot": 15.440589569160998,
+   "toon": "Betalen bij het bestellen.\nDaarna uw voorbeeld.",
+   "beeld": "betalen"
+  },
+  {
+   "van": 15.990589569161,
+   "tot": 17.900158730158733,
+   "toon": "Twee correctierondes inbegrepen.",
+   "beeld": "correctie"
+  },
+  {
+   "van": 18.450158730158734,
+   "tot": 19.73587301587302,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

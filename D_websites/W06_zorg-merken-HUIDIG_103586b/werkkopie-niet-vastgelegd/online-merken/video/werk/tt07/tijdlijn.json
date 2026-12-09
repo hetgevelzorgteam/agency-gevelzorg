@@ -1,0 +1,36 @@
+{
+ "id": "tt07",
+ "duur": 15.911,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.5661678004535147,
+   "toon": "Praktijk, kinesist\nof thuisverpleging?",
+   "beeld": "sector:zorg"
+  },
+  {
+   "van": 3.116167800453515,
+   "tot": 5.071768707482994,
+   "toon": "Toon rustig wie u bent\nen wat u doet.",
+   "beeld": "sector:zorg"
+  },
+  {
+   "van": 5.621768707482993,
+   "tot": 8.628707482993198,
+   "toon": "U beschrijft uw zaak.\nWij bouwen uw website.",
+   "beeld": "bouw"
+  },
+  {
+   "van": 9.178707482993197,
+   "tot": 10.961292517006802,
+   "toon": "Na uw akkoord gaat hij online.",
+   "beeld": "online"
+  },
+  {
+   "van": 11.511292517006801,
+   "tot": 13.711473922902492,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

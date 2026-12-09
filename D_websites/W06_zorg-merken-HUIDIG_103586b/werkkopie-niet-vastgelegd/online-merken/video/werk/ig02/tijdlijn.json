@@ -1,0 +1,36 @@
+{
+ "id": "ig02",
+ "duur": 17.459,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.6770068027210883,
+   "toon": "Zo'n bewegende film\nop uw eigen website?",
+   "beeld": "film"
+  },
+  {
+   "van": 3.227006802721088,
+   "tot": 5.613945578231292,
+   "toon": "Met uw naam, kleuren en foto's.",
+   "beeld": "film"
+  },
+  {
+   "van": 6.163945578231292,
+   "tot": 10.159954648526076,
+   "toon": "€49 extra bij elk pakket,\nexcl. btw.",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.709954648526077,
+   "tot": 13.476258503401361,
+   "toon": "Een film zoals de onze,\nte zien op punchsite.be.",
+   "beeld": "film"
+  },
+  {
+   "van": 14.026258503401362,
+   "tot": 15.259455782312926,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

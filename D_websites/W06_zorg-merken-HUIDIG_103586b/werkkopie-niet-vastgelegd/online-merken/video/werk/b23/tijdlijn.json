@@ -1,0 +1,30 @@
+{
+ "id": "b23",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.8984126984126983,
+   "toon": "Een bewegende film?\n€49 extra, bij elk pakket.",
+   "beeld": "film:punchsite-filmdemo"
+  },
+  {
+   "van": 4.448412698412699,
+   "tot": 6.391133786848073,
+   "toon": "Met uw naam,\nkleuren en foto's.",
+   "beeld": "film:punchsite-film"
+  },
+  {
+   "van": 6.941133786848073,
+   "tot": 10.193922902494332,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.743922902494331,
+   "tot": 12.205102040816326,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

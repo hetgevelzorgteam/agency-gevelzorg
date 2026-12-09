@@ -1,0 +1,1 @@
+    const tel = /([+]32|0[0-9]{2,3})[ .]?[0-9]{2}[ .]?[0-9]{2}[ .]?[0-9]{2}/; // telefoonnummers in gewone tekst (zonder backslash: dit staat in een template)

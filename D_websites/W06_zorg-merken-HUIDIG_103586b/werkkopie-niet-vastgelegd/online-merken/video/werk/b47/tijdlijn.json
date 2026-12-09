@@ -1,0 +1,30 @@
+{
+ "id": "b47",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.549705215419501,
+   "toon": "BinnendeurenVoordeel,\neen eigen merk.",
+   "beeld": "laptop:binnendeurenvoordeel-laptop"
+  },
+  {
+   "van": 3.099705215419501,
+   "tot": 5.254580498866213,
+   "toon": "Zo'n website\nook voor uw zaak?",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 5.804580498866213,
+   "tot": 9.211746031746031,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.761746031746032,
+   "tot": 11.294353741496598,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

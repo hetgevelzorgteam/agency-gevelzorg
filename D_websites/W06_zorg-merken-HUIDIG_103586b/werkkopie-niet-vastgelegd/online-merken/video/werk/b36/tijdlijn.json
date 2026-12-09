@@ -1,0 +1,30 @@
+{
+ "id": "b36",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.425034013605442,
+   "toon": "Professioneel,\nzonder hoge prijs.",
+   "beeld": "laptop:keukensvoordeel-laptop|laptop:hotel-laptop|laptop:restaurant-laptop"
+  },
+  {
+   "van": 2.975034013605442,
+   "tot": 5.0967573696145125,
+   "toon": "Kijk zelf: zo kan\nuw site eruitzien.",
+   "beeld": "gsm:keukensvoordeel-gsm|gsm:hotel-gsm"
+  },
+  {
+   "van": 5.646757369614512,
+   "tot": 9.028027210884353,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.578027210884354,
+   "tot": 10.974036281179139,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

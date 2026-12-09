@@ -1,0 +1,26 @@
+1
+00:00:00,300 --> 00:00:02,793
+Drie pakketten,
+met een vaste prijs.
+
+2
+00:00:02,843 --> 00:00:06,697
+Basic: 4 pagina's, €175
+
+3
+00:00:06,747 --> 00:00:11,321
+Professional: 7 tot 12 pagina's, €219
+
+4
+00:00:11,371 --> 00:00:18,328
+Ultra: tot 35 pagina's, €299.
+Alles excl. btw.
+
+5
+00:00:18,378 --> 00:00:22,016
+Online bestellen en betalen,
+daarna uw voorbeeld.
+
+6
+00:00:22,066 --> 00:00:25,381
+punchsite.be

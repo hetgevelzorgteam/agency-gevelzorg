@@ -1,0 +1,298 @@
+19:54:46 start fb03 (poging 1, 289 MB vrij)
+fb03: 20.7 s, 1080x1080, 30 fps, stem +0.05 s, goed (71 s)
+19:56:01 start fb04 (poging 1, 860 MB vrij)
+fb04: 22.2 s, 1080x1080, 30 fps, stem +0.04 s, goed (62 s)
+19:57:03 start fb05 (poging 1, 786 MB vrij)
+fb05: 27.6 s, 1080x1080, 30 fps, stem +0.04 s, goed (70 s)
+19:58:14 start ig01 (poging 1, 855 MB vrij)
+ig01: 18.1 s, 1080x1920, 30 fps, stem +0.04 s, goed (59 s)
+19:59:14 start ig02 (poging 1, 938 MB vrij)
+ig02: 13.8 s, 1080x1920, 30 fps, stem +0.04 s, FOUT: duur 13.8 s buiten 15 tot 30 (61 s)
+20:00:20 start ig02 (poging 2, 653 MB vrij)
+ig02: 13.8 s, 1080x1920, 30 fps, stem +0.04 s, FOUT: duur 13.8 s buiten 15 tot 30 (56 s)
+20:01:21 start ig03 (poging 1, 892 MB vrij)
+ig03: 14.7 s, 1080x1920, 30 fps, stem +0.04 s, FOUT: duur 14.7 s buiten 15 tot 30 (53 s)
+20:02:20 start ig03 (poging 2, 263 MB vrij)
+ig03: 14.7 s, 1080x1920, 30 fps, stem +0.04 s, FOUT: duur 14.7 s buiten 15 tot 30 (57 s)
+20:03:24 start ig04 (poging 1, 284 MB vrij)
+ig04: 14.5 s, 1080x1920, 30 fps, stem +0.04 s, FOUT: duur 14.5 s buiten 15 tot 30 (87 s)
+20:05:03 start ig04 (poging 2, 319 MB vrij)
+node.exe : file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/scripts.mjs:88
+At C:\Users\delil\Documents\ChatGPT\Zorg-merken\online-merken\video\maak-reeks.ps1:10 char:12
++     $uit = & $node maak-video.mjs $id 2>&1 | Out-String
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///C:/User.../scripts.mjs:88:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    ["Een film zoals de onze, te zien op punchsite punt be.", "Een film zoals de onze,
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Invalid or unexpected token
+    at compileSourceTextModule (node:internal/modules/esm/utils:355:16)
+    at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:94:18)
+    at #translate (node:internal/modules/esm/loader:441:20)
+    at afterLoad (node:internal/modules/esm/loader:509:29)
+    at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:514:12)
+    at #getOrCreateModuleJobAfterResolve (node:internal/modules/esm/loader:567:36)
+    at afterResolve (node:internal/modules/esm/loader:614:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:620:12)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:277:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:389:17)
+
+Node.js v26.13.1
+20:05:11 start ig05 (poging 1, 259 MB vrij)
+ig05: 16.5 s, 1080x1920, 30 fps, stem +0.04 s, goed (77 s)
+20:06:30 start tt01 (poging 1, 298 MB vrij)
+tt01: 16.2 s, 1080x1920, 30 fps, stem +0.04 s, goed (80 s)
+20:08:01 start tt02 (poging 1, 104 MB vrij)
+tt02: 16.1 s, 1080x1920, 30 fps, stem +0.04 s, goed (114 s)
+20:09:58 start tt03 (poging 1, 1044 MB vrij)
+tt03: 25.4 s, 1080x1920, 30 fps, stem +0.04 s, goed (96 s)
+20:11:35 start tt04 (poging 1, 1033 MB vrij)
+tt04: 18.0 s, 1080x1920, 30 fps, stem +0.04 s, goed (88 s)
+20:13:04 start tt05 (poging 1, 656 MB vrij)
+tt05: 15.8 s, 1080x1920, 30 fps, stem +0.04 s, goed (48 s)
+20:13:53 start tt06 (poging 1, 166 MB vrij)
+tt06: 16.2 s, 1080x1920, 30 fps, stem +0.04 s, goed (52 s)
+20:14:46 start tt07 (poging 1, 466 MB vrij)
+tt07: 15.9 s, 1080x1920, 30 fps, stem +0.04 s, goed (60 s)
+20:15:47 start tt08 (poging 1, 830 MB vrij)
+tt08: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (72 s)
+20:17:01 start tt09 (poging 1, 27 MB vrij)
+tt09: 17.5 s, 1080x1920, 30 fps, stem +0.04 s, goed (91 s)
+20:18:35 start tt10 (poging 1, 286 MB vrij)
+tt10: 17.4 s, 1080x1920, 30 fps, stem +0.04 s, goed (68 s)
+OVERZICHT.md bijgewerkt
+20:19:45 reeks klaar
+20:19:56 start fb02 (poging 1, 386 MB vrij)
+fb02: 27.2 s, 1080x1080, 30 fps, stem +0.04 s, goed (92 s)
+20:22:46 start ig02 (poging 1, 445 MB vrij)
+ig02: 17.0 s, 1080x1920, 30 fps, stem +0.05 s, goed (75 s)
+20:24:03 start ig03 (poging 1, 188 MB vrij)
+ig03: 17.3 s, 1080x1920, 30 fps, stem +0.04 s, goed (66 s)
+20:25:10 start ig04 (poging 1, 551 MB vrij)
+ig04: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (97 s)
+OVERZICHT.md bijgewerkt
+20:28:31 reeks klaar
+20:30:37 start tt01 (poging 1, 1 MB vrij)
+tt01: 16.4 s, 1080x1920, 30 fps, stem +0.05 s, goed (147 s)
+20:33:14 start tt02 (poging 1, 901 MB vrij)
+tt02: 16.1 s, 1080x1920, 30 fps, stem +0.04 s, goed (44 s)
+20:33:59 start tt03 (poging 1, 904 MB vrij)
+tt03: 25.3 s, 1080x1920, 30 fps, stem +0.04 s, goed (71 s)
+20:35:11 start tt05 (poging 1, 571 MB vrij)
+tt05: 15.8 s, 1080x1920, 30 fps, stem +0.04 s, goed (40 s)
+20:35:51 start ig01 (poging 1, 809 MB vrij)
+ig01: 17.9 s, 1080x1920, 30 fps, stem +0.04 s, goed (44 s)
+20:36:36 start ig03 (poging 1, 857 MB vrij)
+ig03: 16.9 s, 1080x1920, 30 fps, stem +0.04 s, goed (44 s)
+20:37:21 start ig05 (poging 1, 811 MB vrij)
+ig05: 16.5 s, 1080x1920, 30 fps, stem +0.04 s, goed (42 s)
+OVERZICHT.md bijgewerkt
+20:38:04 reeks klaar
+20:38:33 start tt01 (poging 1, 423 MB vrij)
+tt01: 16.1 s, 1080x1920, 30 fps, stem +0.04 s, goed (47 s)
+20:39:20 start tt02 (poging 1, 783 MB vrij)
+tt02: 16.2 s, 1080x1920, 30 fps, stem +0.04 s, goed (45 s)
+20:40:06 start tt03 (poging 1, 331 MB vrij)
+tt03: 25.3 s, 1080x1920, 30 fps, stem +0.04 s, goed (65 s)
+20:41:12 start tt05 (poging 1, 722 MB vrij)
+tt05: 15.8 s, 1080x1920, 30 fps, stem +0.04 s, goed (38 s)
+20:41:51 start ig01 (poging 1, 865 MB vrij)
+ig01: 18.3 s, 1080x1920, 30 fps, stem +0.04 s, goed (43 s)
+20:42:34 start ig03 (poging 1, 995 MB vrij)
+ig03: 17.0 s, 1080x1920, 30 fps, stem +0.04 s, goed (42 s)
+20:43:17 start ig05 (poging 1, 858 MB vrij)
+ig05: 16.7 s, 1080x1920, 30 fps, stem +0.04 s, goed (45 s)
+OVERZICHT.md bijgewerkt
+20:44:03 reeks klaar
+20:52:34 start fb01 (poging 1, 637 MB vrij)
+fb01: 24.9 s, 1080x1080, 30 fps, stem +0.04 s, goed (85 s)
+20:54:01 start fb05 (poging 1, 74 MB vrij)
+fb05: 28.3 s, 1080x1080, 30 fps, stem +0.04 s, goed (111 s)
+20:55:54 start tt02 (poging 1, 336 MB vrij)
+tt02: 15.8 s, 1080x1920, 30 fps, stem +0.04 s, goed (46 s)
+20:56:40 start ig03 (poging 1, 156 MB vrij)
+ig03: 17.3 s, 1080x1920, 30 fps, stem +0.04 s, goed (68 s)
+OVERZICHT.md bijgewerkt
+20:57:51 reeks klaar
+22:44:17 start w01 (poging 1, 107 MB vrij)
+w01: 24.3 s, 1080x1920, 30 fps, stem +0.04 s, goed (66 s)
+22:45:25 start w02 (poging 1, 239 MB vrij)
+w02: 26.4 s, 1080x1080, 30 fps, stem +0.04 s, goed (101 s)
+OVERZICHT.md bijgewerkt
+22:47:10 reeks klaar
+22:53:39 start w01 (poging 1, 275 MB vrij)
+w01: 23.8 s, 1080x1920, 30 fps, stem +0.04 s, goed (244 s)
+23:07:13 start w03 (poging 1, 13 MB vrij)
+node.exe : file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:55
+At C:\Users\delil\Documents\ChatGPT\Zorg-merken\online-merken\video\maak-reeks.ps1:10 char:12
++     $uit = & $node maak-video.mjs $id 2>&1 | Out-String
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///C:/User...ak-video.mjs:55:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    const klok = setTimeout(() => stop(nee, new Error(`${pagina}: geen antwoord binnen ${maxSec} s`)), maxSec * 1000);
+                                            ^
+
+Error: render.html?id=w03: geen antwoord binnen 316 s
+    at Timeout.<anonymous> (file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:55:
+45)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+
+Node.js v26.13.1
+23:13:52 start w03 (poging 2, 220 MB vrij)
+w03: 19.2 s, 1080x1920, 30 fps, stem +0.05 s, goed (130 s)
+23:20:27 start w04 (poging 1, 517 MB vrij)
+node.exe : file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:55
+At C:\Users\delil\Documents\ChatGPT\Zorg-merken\online-merken\video\maak-reeks.ps1:10 char:12
++     $uit = & $node maak-video.mjs $id 2>&1 | Out-String
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///C:/User...ak-video.mjs:55:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    const klok = setTimeout(() => stop(nee, new Error(`${pagina}: geen antwoord binnen ${maxSec} s`)), maxSec * 1000);
+                                            ^
+
+Error: render.html?id=w04: geen antwoord binnen 363 s
+    at Timeout.<anonymous> (file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:55:
+45)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+
+Node.js v26.13.1
+23:28:27 start w04 (poging 2, 36 MB vrij)
+w04: 24.2 s, 1080x1080, 30 fps, stem +0.04 s, goed (107 s)
+23:30:18 start w05 (poging 1, 260 MB vrij)
+node.exe : file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:56
+At C:\Users\delil\Documents\ChatGPT\Zorg-merken\online-merken\video\maak-reeks.ps1:10 char:12
++     $uit = & $node maak-video.mjs $id 2>&1 | Out-String
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///C:/User...ak-video.mjs:56:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    wachter = { klaar: (w) => w === wat && stop(ok), fout: (t) => stop(nee, new Error(t)) };
+                                                                            ^
+
+Error: w05: InvalidStateError: The ImageBitmap could not be allocated.
+    at Object.fout (file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:56:77)
+    at Server.<anonymous> (file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:35:3
+6)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v26.13.1
+23:31:42 start w05 (poging 2, 241 MB vrij)
+w05: 22.1 s, 1080x1920, 30 fps, stem +0.04 s, goed (156 s)
+23:36:10 start w06 (poging 1, 82 MB vrij)
+w06: 21.8 s, 1080x1080, 30 fps, stem +0.04 s, goed (98 s)
+23:37:51 start w07 (poging 1, 34 MB vrij)
+w07: 19.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (115 s)
+23:39:59 start w08 (poging 1, 509 MB vrij)
+w08: 20.6 s, 1080x1080, 30 fps, stem +0.04 s, goed (92 s)
+23:41:32 start w09 (poging 1, 372 MB vrij)
+w09: 15.9 s, 1080x1920, 30 fps, stem +0.04 s, goed (101 s)
+23:43:28 start w10 (poging 1, 384 MB vrij)
+w10: 25.2 s, 1080x1080, 30 fps, stem +0.04 s, goed (155 s)
+OVERZICHT.md bijgewerkt
+23:46:16 reeks klaar
+21:35:34 start w01 (poging 1, 685 MB vrij)
+w01: 24.5 s, 1080x1920, 30 fps, stem +0.04 s, goed (68 s)
+21:36:42 start w02 (poging 1, 964 MB vrij)
+w02: 27.7 s, 1080x1080, 30 fps, stem +0.04 s, goed (57 s)
+21:37:40 start w03 (poging 1, 1102 MB vrij)
+w03: 19.3 s, 1080x1920, 30 fps, stem +0.04 s, goed (45 s)
+21:38:25 start w04 (poging 1, 941 MB vrij)
+w04: 24.2 s, 1080x1080, 30 fps, stem +0.04 s, goed (51 s)
+21:39:17 start w05 (poging 1, 1082 MB vrij)
+w05: 22.7 s, 1080x1920, 30 fps, stem +0.04 s, goed (55 s)
+21:40:13 start w06 (poging 1, 522 MB vrij)
+w06: 21.5 s, 1080x1080, 30 fps, stem +0.04 s, goed (54 s)
+21:41:07 start w07 (poging 1, 1143 MB vrij)
+w07: 19.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (53 s)
+21:42:01 start w08 (poging 1, 949 MB vrij)
+w08: 20.6 s, 1080x1080, 30 fps, stem +0.04 s, goed (51 s)
+21:42:52 start w09 (poging 1, 971 MB vrij)
+w09: 16.0 s, 1080x1920, 30 fps, stem +0.04 s, goed (41 s)
+21:43:33 start w10 (poging 1, 995 MB vrij)
+w10: 25.6 s, 1080x1080, 30 fps, stem +0.05 s, goed (52 s)
+21:44:25 start ig01 (poging 1, 1097 MB vrij)
+ig01: 18.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (47 s)
+21:45:13 start ig02 (poging 1, 1109 MB vrij)
+node.exe : file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:56
+At C:\Users\delil\Documents\ChatGPT\Zorg-merken\online-merken\video\maak-reeks.ps1:10 char:12
++     $uit = & $node maak-video.mjs $id 2>&1 | Out-String
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///C:/User...ak-video.mjs:56:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    wachter = { klaar: (w) => w === wat && stop(ok), fout: (t) => stop(nee, new Error(t)) };
+                                                                            ^
+
+Error: ig02: TypeError: Cannot read properties of undefined (reading 'startsWith')
+    at reeksIndex (http://127.0.0.1:53842/render.html?id=ig02:314:15)
+    at bronnen (http://127.0.0.1:53842/render.html?id=ig02:321:76)
+    at bereid (http://127.0.0.1:53842/render.html?id=ig02:467:17)
+    at start (http://127.0.0.1:53842/render.html?id=ig02:517:11)
+    at Object.fout (file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:56:77)
+    at Server.<anonymous> (file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:35:3
+6)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v26.13.1
+21:45:27 start ig02 (poging 2, 699 MB vrij)
+node.exe : file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:56
+At C:\Users\delil\Documents\ChatGPT\Zorg-merken\online-merken\video\maak-reeks.ps1:10 char:12
++     $uit = & $node maak-video.mjs $id 2>&1 | Out-String
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (file:///C:/User...ak-video.mjs:56:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    wachter = { klaar: (w) => w === wat && stop(ok), fout: (t) => stop(nee, new Error(t)) };
+                                                                            ^
+
+Error: ig02: TypeError: Cannot read properties of undefined (reading 'startsWith')
+    at reeksIndex (http://127.0.0.1:52857/render.html?id=ig02:314:15)
+    at bronnen (http://127.0.0.1:52857/render.html?id=ig02:321:76)
+    at bereid (http://127.0.0.1:52857/render.html?id=ig02:467:17)
+    at start (http://127.0.0.1:52857/render.html?id=ig02:517:11)
+    at Object.fout (file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:56:77)
+    at Server.<anonymous> (file:///C:/Users/delil/Documents/ChatGPT/Zorg-merken/online-merken/video/maak-video.mjs:35:3
+6)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v26.13.1
+OVERZICHT.md bijgewerkt
+21:45:43 reeks klaar
+licht w02: 27.4 s, 1080x1080, 30 fps, stem +0.04 s, goed (62 s)
+licht w04: 24.1 s, 1080x1080, 30 fps, stem +0.04 s, goed (67 s)
+licht w10: 25.4 s, 1080x1080, 30 fps, stem +0.04 s, goed (55 s)
+14:55:00 start s01v (poging 1, 17 MB vrij)
+23:04:33 start b53 (poging 1, 449 MB vrij)
+b53: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (53 s)
+23:05:28 start b54 (poging 1, 716 MB vrij)
+b54: 15.6 s, 1080x1920, 30 fps, stem +0.05 s, goed (57 s)
+23:06:26 start b55 (poging 1, 903 MB vrij)
+b55: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (51 s)
+23:07:18 start b56 (poging 1, 662 MB vrij)
+b56: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (52 s)
+23:08:10 start b57 (poging 1, 953 MB vrij)
+b57: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (49 s)
+23:09:01 start b62 (poging 1, 577 MB vrij)
+b62: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (58 s)
+23:10:00 start b63 (poging 1, 863 MB vrij)
+b63: 15.6 s, 1080x1920, 30 fps, stem +0.03 s, goed (47 s)
+23:10:47 start b14 (poging 1, 945 MB vrij)
+b14: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (52 s)
+23:11:40 start b15 (poging 1, 418 MB vrij)
+b15: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (47 s)
+23:12:28 start b16 (poging 1, 184 MB vrij)
+b16: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (71 s)
+23:13:41 start b17 (poging 1, 579 MB vrij)
+b17: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (53 s)
+23:14:36 start b18 (poging 1, 679 MB vrij)
+b18: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (54 s)
+23:15:32 start b19 (poging 1, 106 MB vrij)
+b19: 15.6 s, 1080x1920, 30 fps, stem +0.04 s, goed (110 s)
+OVERZICHT.md bijgewerkt
+23:17:39 reeks klaar

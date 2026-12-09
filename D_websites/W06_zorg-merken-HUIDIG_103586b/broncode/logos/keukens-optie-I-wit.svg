@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220"><g transform="translate(20 10)"><rect width="200" height="200" rx="100" fill="#ff5a1f"/>
+<path d="M60 122 C30 118 28 76 58 70 C60 42 98 34 108 56 C122 34 160 44 152 76 C178 84 170 120 142 122 Z" fill="#ffffff"/>
+<path d="M60 122 H142 L150 160 H52 Z" fill="#141414"/>
+<circle cx="70" cy="141" r="6" fill="#ff5a1f"/>
+<path d="M88 141 h40" stroke="#ff5a1f" stroke-width="6" stroke-linecap="round"/></g><text x="250" y="122" font-family="Inter, Segoe UI, Arial Black, sans-serif" font-size="104" font-weight="900" fill="#ffffff" letter-spacing="-3">keukens</text>
+<text x="254" y="196" font-family="Inter, Segoe UI, Arial Black, sans-serif" font-size="74" font-weight="900" fill="#ff5a1f" letter-spacing="-2">voordeel</text></svg>

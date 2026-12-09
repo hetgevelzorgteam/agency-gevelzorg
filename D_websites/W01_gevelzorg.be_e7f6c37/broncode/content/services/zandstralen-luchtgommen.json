@@ -1,0 +1,71 @@
+{
+  "title": "Zandstralen en luchtgommen van gevels",
+  "eyebrow": "Een passende straaltechniek",
+  "description": "Zandstralen of luchtgommen van uw gevel? GevelZorg beoordeelt beide straaltechnieken op ondergrond, vervuiling en het gewenste resultaat.",
+  "intro": "Het oppervlak opnieuw tot zijn recht laten komen begint met een passende straaltechniek. We beoordelen zandstralen en luchtgommen afzonderlijk, op basis van materiaal, bestaande lagen en de gewenste uitstraling.",
+  "sections": [
+    {
+      "heading": "Zandstralen van geschikte oppervlakken",
+      "text": "De benaming verwijst naar stralen met een passend straalmiddel. Het doel en de materiaaltoestand bepalen de keuze van middel en werkwijze. Harde vervuiling of bestaande lagen vragen een andere afweging dan een lichte aanslag op kwetsbare steen."
+    },
+    {
+      "heading": "Luchtgommen afzonderlijk beoordelen",
+      "text": "Luchtgommen gebruikt een gedoseerde straalwerkwijze die nauwkeurig op het oppervlak moet worden afgestemd. Het is geen algemene garantie op een behandeling zonder aantasting. Ook hier bepalen materiaal, instellingen en gewenste uitkomst de geschiktheid."
+    },
+    {
+      "heading": "De omgeving hoort bij de voorbereiding",
+      "text": "Stof, afscherming, ramen, voegen en aangrenzende materialen verdienen aandacht. Bij een gebouw in gebruik bespreken we de noodzakelijke werkzones en toegang. De opvang en verwerking van reinigingsresten worden vooraf meegenomen."
+    },
+    {
+      "heading": "Een proef en een afgebakende offerte",
+      "text": "Een proefvlak kan het verwachte effect tonen en helpen om grenzen bespreekbaar te maken. Oppervlakte, hardheid van bestaande lagen, bereikbaarheid en beschermingsmaatregelen beïnvloeden de omvang. Een alternatieve reiniging kan beter passen bij uw gevel."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kan oude gevelverf altijd weggestraald worden?",
+      "answer": "Nee. De ondergrond kan te gevoelig zijn of een andere verwijdermethode vragen. We bekijken de samenstelling en hechting van de lagen."
+    },
+    {
+      "question": "Kan ik vooraf één techniek kiezen?",
+      "answer": "U kunt uw voorkeur meegeven. De definitieve keuze volgt uit de technische beoordeling en het gewenste resultaat."
+    }
+  ],
+  "related": [
+    "minerale-wassing",
+    "decaperen",
+    "gevelreiniging-impregnatie"
+  ],
+  "image": "/images/diensten/zandstralen-luchtgommen/resultaat.webp",
+  "imageAlt": "Baksteen en natuursteen van het Sashuis in Brugge",
+  "imageCaption": "Gevelmaterialen in Brugge, architectuurbeeld. Geen bewijs van een specifieke straalbehandeling.",
+  "imageLayout": "panorama",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "gallery": [
+    {
+      "image": "/images/diensten/zandstralen-luchtgommen/hero.webp",
+      "alt": "Vakman met beschermende uitrusting tijdens het zandstralen van een stenen wand",
+      "caption": "Zandstralen van een stenen wand, gelicentieerd techniekbeeld.",
+      "role": "uitvoering",
+      "position": "50% 50%",
+      "positionMobile": "50% 50%"
+    },
+    {
+      "image": "/images/diensten/zandstralen-luchtgommen/luchtgommen.webp",
+      "alt": "Een draagbaar toestel voor luchtgommen",
+      "caption": "Toestel voor luchtgommen, ter illustratie. Dit beeld toont geen uitvoering op een gevel.",
+      "position": "50% 50%",
+      "positionMobile": "50% 50%",
+      "role": "detail"
+    }
+  ],
+  "highlights": [
+    "Zandstralen",
+    "Luchtgommen",
+    "Materiaal en proefvlak"
+  ],
+  "contactTitle": "Twijfelt u tussen reinigingstechnieken?",
+  "contactText": "Toon het materiaal en de bestaande laag of aanslag. We bespreken welke beoordeling of proef kan helpen bij de keuze.",
+  "contactLabel": "Bespreek de mogelijkheden"
+}

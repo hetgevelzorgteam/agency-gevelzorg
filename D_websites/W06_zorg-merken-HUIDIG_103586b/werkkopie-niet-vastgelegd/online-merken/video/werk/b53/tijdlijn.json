@@ -1,0 +1,30 @@
+{
+ "id": "b53",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.559501133786848,
+   "toon": "Boeken op uw hotelsite?\nDat maken we op maat.",
+   "beeld": "laptop:hotel-laptop|formulier:hotel-boeken-gsm"
+  },
+  {
+   "van": 4.109501133786848,
+   "tot": 5.66578231292517,
+   "toon": "Vraag een voorstel.",
+   "beeld": "gsm:hotel-gsm"
+  },
+  {
+   "van": 6.21578231292517,
+   "tot": 8.004308390022675,
+   "toon": "Strak op laptop en gsm.",
+   "beeld": "laptop:hotel-laptop"
+  },
+  {
+   "van": 8.554308390022676,
+   "tot": 10.59984126984127,
+   "toon": "Vraag uw voorstel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

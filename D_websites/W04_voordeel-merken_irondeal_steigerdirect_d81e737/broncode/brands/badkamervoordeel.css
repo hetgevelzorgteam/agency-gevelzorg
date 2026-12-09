@@ -1,0 +1,119 @@
+/* BadkamerVoordeel — eigen startpagina. Rustig en licht: natuursteen, tegelraster, water-blauw accent, technische tekeningen. */
+:root{--bk-stone:#f4f0ea;--bk-stone2:#ebe5dc;--bk-deep:#17313d;--bg:#fbfaf7}
+.bk-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-weight:650;font-size:15px;text-decoration:none}
+.bk-link:hover{text-decoration:underline}
+.bk-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.bk-head h2{margin:0}
+.bk-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.bk-pin circle{fill:var(--accent);stroke:#fff;stroke-width:3}
+.bk-pin text{fill:#fff;font:700 14px Inter,system-ui,sans-serif}
+.bk-svg-note{fill:var(--bk-deep);font:600 13px Inter,system-ui,sans-serif}.bk-svg-note.b{font-size:16px;font-weight:800;fill:var(--accent)}
+
+/* Hero: steen met groot tegelraster, tekst links, wandaanzicht rechts */
+.bk-hero{background-color:var(--bk-stone);background-image:linear-gradient(rgba(23,49,61,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(23,49,61,.06) 2px,transparent 2px);background-size:120px 60px;border-bottom:1px solid var(--line)}
+.bk-hero-in{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center;padding-top:60px;padding-bottom:64px}
+.bk-hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.06;color:var(--bk-deep);margin-bottom:18px}
+.bk-hero .lead{font-size:18.5px;max-width:540px}
+.bk-trust{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;font-size:15px;font-weight:600;color:var(--bk-deep)}
+.bk-trust li{display:flex;align-items:flex-start;gap:8px}.bk-trust svg{color:var(--accent);flex:none;margin-top:4px}
+.bk-hero-fig{margin:0;background:#fff;border-radius:6px;padding:14px;box-shadow:0 30px 60px rgba(23,49,61,.14)}
+.bk-hot{position:relative;border-radius:3px;overflow:hidden}
+.bk-hot img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.bk-spot{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--accent);color:#fff;font-size:14px;font-weight:700;display:grid;place-items:center;box-shadow:0 0 0 4px rgba(255,255,255,.85),0 6px 16px rgba(0,0,0,.25)}
+.bk-spot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(255,255,255,.9);animation:bk-pulse 2.6s ease-out infinite}
+@keyframes bk-pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.reduce .bk-spot::after{animation:none}
+.bk-legend{margin:14px 4px 2px;padding:0;list-style:none;counter-reset:l;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:14px;font-weight:600;color:var(--bk-deep)}
+.bk-legend li{counter-increment:l;display:flex;align-items:center;gap:8px;line-height:1.3}
+.bk-legend li::before{content:counter(l);flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;display:grid;place-items:center}
+
+/* Diensten: zes tegels met eigen pictogram */
+.bk-services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bk-svc{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;color:var(--ink);transition:border-color .2s,box-shadow .2s,transform .2s}
+.bk-svc:hover{border-color:var(--accent);box-shadow:0 14px 30px rgba(23,49,61,.1);transform:translateY(-2px)}
+.bk-svc-img{display:block;aspect-ratio:16/10;overflow:hidden;background:var(--bk-stone2)}
+.bk-svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.bk-svc:hover .bk-svc-img img{transform:scale(1.04)}
+.bk-svc-body{position:relative;display:flex;flex-direction:column;gap:6px;flex:1;padding:0 24px 22px}
+.bk-svc-ic{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--accent);margin:-25px 0 6px;box-shadow:0 0 0 4px var(--tint)}
+.bk-svc-n{position:absolute;top:14px;right:24px;font-size:13px;font-weight:700;color:#b5aa9b;letter-spacing:.08em}
+.bk-svc h3{margin:0;font-size:20px;color:var(--bk-deep)}.bk-svc p{margin:0 0 6px;font-size:15.5px;flex:1}
+
+/* Achter de tegels: lagenlijst + doorsnede */
+.bk-behind{background:var(--bk-stone);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bk-behind-in{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.bk-layers{list-style:none;counter-reset:y;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.bk-layers li{counter-increment:y;display:grid;grid-template-columns:30px 1fr;column-gap:14px;font-size:15.5px;color:var(--muted);line-height:1.5}
+.bk-layers li::before{content:counter(y);grid-row:span 2;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.bk-layers b{color:var(--bk-deep)}
+.bk-card-fig{margin:0;background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px}
+.bk-card-fig svg{display:block;width:100%;height:auto}
+.bk-card-fig figcaption{font-size:13.5px;color:var(--muted);margin-top:8px}
+
+/* Werkwijze: donkere band, zeven vakken op een lijn */
+.bk-phases{background:var(--bk-deep);color:#d6e2e7;padding:76px 0}
+.bk-phases h2{color:#fff}.bk-phases .eyebrow{color:#8cc7de}.bk-phases p{color:#c3d3da}
+.bk-phases-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:42px}
+.bk-phases-head>div{max-width:640px}.bk-phases-head p{margin:0}
+.button.bk-light{background:#fff;color:var(--bk-deep);border-color:#fff}
+.bk-timeline{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(7,1fr);gap:16px;position:relative}
+.bk-timeline::before{content:"";position:absolute;top:19px;left:20px;right:20px;height:2px;background:rgba(255,255,255,.18)}
+.bk-timeline li{position:relative;display:grid;gap:6px;align-content:start}
+.bk-timeline span{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;box-shadow:0 0 0 6px var(--bk-deep)}
+.bk-timeline b{color:#fff;margin-top:8px;line-height:1.3}.bk-timeline p{margin:0;font-size:14px;line-height:1.55}
+
+/* Inspiratie: vier sfeerbeelden */
+.bk-insp{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:12px}
+.bk-insp a{position:relative;display:block;overflow:hidden;border-radius:6px;aspect-ratio:4/5;text-decoration:none}
+.bk-insp img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.bk-insp a:hover img{transform:scale(1.05)}
+.bk-insp span{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;background:linear-gradient(transparent,rgba(15,35,45,.78));color:#fff;font-weight:650;font-size:15px}
+
+/* Inloopdouche en toegankelijk */
+.bk-duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.bk-panel{background:#fff;border:1px solid var(--line);border-radius:6px;padding:32px}
+.bk-panel h2{color:var(--bk-deep);font-size:clamp(24px,2.6vw,32px)}
+.bk-checks{list-style:none;padding:0;margin:18px 0 20px;display:grid;gap:12px}
+.bk-checks li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.5}
+.bk-checks svg{flex:none;color:var(--accent);margin-top:3px}.bk-checks b{color:var(--bk-deep)}
+.bk-checks.small li{font-size:15px}
+.bk-panel-plan figure{margin:8px 0 14px;background:var(--bk-stone);border-radius:4px;padding:14px;display:flex;justify-content:center}
+.bk-panel-plan figure svg{width:100%;max-width:330px;height:auto}
+.bk-tags{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px}
+.bk-tags li{background:var(--tint);color:var(--bk-deep);border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600}
+
+/* Voorbereiding offerte */
+.bk-prep{background:linear-gradient(180deg,var(--tint),var(--bg))}
+.bk-prep-list{list-style:none;counter-reset:p;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bk-prep-list li{counter-increment:p;background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px;display:grid;gap:4px;font-size:15.5px;line-height:1.5;color:var(--muted)}
+.bk-prep-list li::before{content:"0" counter(p);font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.08em}
+.bk-prep-list b{color:var(--bk-deep);font-size:18px}
+
+.bk-two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.bk-two h2{color:var(--bk-deep)}
+
+@media (max-width:1000px){
+  .bk-timeline{grid-template-columns:1fr;gap:18px}
+  .bk-timeline::before{top:20px;bottom:20px;left:19px;right:auto;width:2px;height:auto}
+  .bk-timeline li{grid-template-columns:40px 1fr;column-gap:16px}
+  .bk-timeline span{grid-row:span 2}.bk-timeline p{grid-column:2}
+}
+@media (max-width:900px){
+  .bk-hero-in{grid-template-columns:1fr;gap:34px;padding-top:36px;padding-bottom:44px}
+  .bk-services{grid-template-columns:repeat(2,1fr)}
+  .bk-behind-in,.bk-duo,.bk-two{grid-template-columns:1fr;gap:28px}
+  .bk-prep-list{grid-template-columns:1fr}
+  .bk-insp{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:520px){
+  .bk-trust{grid-template-columns:1fr}
+  .bk-hero-fig{padding:8px}
+  .bk-legend{grid-template-columns:1fr;font-size:13.5px}
+  .bk-services{grid-template-columns:1fr}
+  .bk-svc-body{padding:0 20px 20px}
+  .bk-spot{width:26px;height:26px;margin:-13px 0 0 -13px;font-size:13px}
+  .bk-insp{gap:10px}.bk-insp span{font-size:14px;padding:24px 10px 10px}
+  .bk-panel{padding:22px}
+  .bk-phases{padding:56px 0}
+  .bk-ctas .button{width:100%;justify-content:center}
+}

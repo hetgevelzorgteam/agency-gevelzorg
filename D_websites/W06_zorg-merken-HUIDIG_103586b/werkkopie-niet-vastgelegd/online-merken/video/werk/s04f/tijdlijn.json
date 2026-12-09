@@ -1,0 +1,36 @@
+{
+ "id": "s04f",
+ "duur": 20.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.735192743764172,
+   "toon": "Aannemer?\nToon uw realisaties.",
+   "beeld": "laptop:aannemer-laptop"
+  },
+  {
+   "van": 3.2851927437641724,
+   "tot": 5.839297052154195,
+   "toon": "Klanten vragen hun offerte\nmeteen online aan.",
+   "beeld": "formulier:aannemer-boeken-gsm"
+  },
+  {
+   "van": 6.389297052154195,
+   "tot": 8.780362811791383,
+   "toon": "Met uw werkgebied,\nen strak op elke gsm.",
+   "beeld": "gsm:aannemer-gsm"
+  },
+  {
+   "van": 9.330362811791382,
+   "tot": 13.222743764172334,
+   "toon": "Websites vanaf €175 excl. btw.",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 13.772743764172334,
+   "tot": 15.172879818594103,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

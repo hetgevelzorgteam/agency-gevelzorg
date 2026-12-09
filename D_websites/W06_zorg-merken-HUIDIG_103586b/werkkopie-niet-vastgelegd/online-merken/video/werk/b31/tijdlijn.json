@@ -1,0 +1,30 @@
+{
+ "id": "b31",
+ "duur": 15.771,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 4.0547392290249435,
+   "toon": "Eerste voorbeeld binnen 2 werkdagen,\nna betaling en gegevens.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 4.604739229024943,
+   "tot": 7.5410204081632655,
+   "toon": "U bekijkt alles rustig,\nop laptop en gsm.",
+   "beeld": "laptop:hotel-laptop|gsm:hotel-gsm"
+  },
+  {
+   "van": 8.091020408163265,
+   "tot": 11.60281179138322,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 12.15281179138322,
+   "tot": 13.57077097505669,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

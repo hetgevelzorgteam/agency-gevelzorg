@@ -1,0 +1,54 @@
+{
+  "title": "Minerale wassing van gevels",
+  "eyebrow": "Gecontroleerd reinigen",
+  "description": "Minerale wassing van een geschikte gevel? GevelZorg bekijkt steen, voegwerk en vervuiling en stemt een natte straalbehandeling af op de ondergrond.",
+  "intro": "Een verzorgde minerale gevel vraagt een reiniging die rekening houdt met steen en voeg. Bij minerale wassing worden water, lucht en straalmiddel afgestemd op de beoordeelde ondergrond en het gewenste reinigingseffect.",
+  "sections": [
+    {
+      "heading": "Wat wilt u laten verwijderen?",
+      "text": "Vervuiling en bepaalde oppervlakkige afzettingen kunnen aanleiding zijn om een minerale reiniging te onderzoeken. Het gaat niet om een afwerklaag of kalei. We bekijken zowel de aard van de vervuiling als de samenhang van steen en voeg."
+    },
+    {
+      "heading": "De instelling volgt uit de gevel",
+      "text": "Straalmiddel, water, lucht en de verwerking worden afgestemd op de beoordeelde ondergrond. Een lagere belasting is op zichzelf geen garantie dat een techniek geschikt is. Kwetsbare of eerder behandelde materialen kunnen beperkingen geven."
+    },
+    {
+      "heading": "Een proefvlak maakt de keuze concreet",
+      "text": "Bij twijfel helpt een afgebakende proef om het effect en de mogelijke verandering aan de oppervlaktetextuur te bekijken. Ramen, aansluitingen en aangrenzende materialen worden in de voorbereiding meegenomen. Opvang en verwerking van resten horen bij de werkafspraken."
+    },
+    {
+      "heading": "Beoordeling en offerte",
+      "text": "Het oppervlak, de vervuiling, voegtoestand en bereikbaarheid bepalen de voorbereiding. Na reiniging kan plaatselijk herstel nodig blijken. Een eventuele waterwerende behandeling wordt afzonderlijk beoordeeld, zonder automatische aanbeveling."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is minerale wassing altijd een zachte behandeling?",
+      "answer": "Elke straaltechniek beïnvloedt het oppervlak. Geschiktheid moet blijken uit materiaalbeoordeling en waar nodig een proefvlak."
+    },
+    {
+      "question": "Is dit hetzelfde als kaleien?",
+      "answer": "Nee. Kalei is een gevelafwerking. Minerale wassing is hier een reinigingstechniek."
+    }
+  ],
+  "related": [
+    "zandstralen-luchtgommen",
+    "stoomreiniging",
+    "gevelreiniging-impregnatie"
+  ],
+  "image": "/images/diensten/minerale-wassing/resultaat.webp",
+  "imageAlt": "Verzorgde baksteengevels aan de Potterierei in Brugge",
+  "imageCaption": "Baksteenarchitectuur in Brugge, referentiebeeld. De gebruikte reinigingsmethode is niet vastgesteld.",
+  "imageLayout": "panorama",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "gallery": [],
+  "highlights": [
+    "Natte straaltechniek",
+    "Steen en voeg in samenhang",
+    "Proefvlak waar nodig"
+  ],
+  "contactTitle": "Welke reiniging past bij uw metselwerk?",
+  "contactText": "U hoeft vooraf geen techniek te kiezen. Deel wat u wilt laten verwijderen en welke delen van de gevel aandacht vragen.",
+  "contactLabel": "Laat uw reinigingsvraag bekijken"
+}

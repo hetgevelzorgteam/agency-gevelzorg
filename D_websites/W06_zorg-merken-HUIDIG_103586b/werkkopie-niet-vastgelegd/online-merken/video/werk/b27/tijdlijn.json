@@ -1,0 +1,30 @@
+{
+ "id": "b27",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.7847619047619045,
+   "toon": "Vaste prijs,\nvooraf gekend.",
+   "beeld": "laptop:praktijk-laptop|gsm:praktijk-gsm"
+  },
+  {
+   "van": 3.334761904761905,
+   "tot": 6.075487528344672,
+   "toon": "U ziet alles\nbij het bestellen.",
+   "beeld": "formulier:bestelformulier-laptop"
+  },
+  {
+   "van": 6.625487528344672,
+   "tot": 9.785079365079365,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.335079365079366,
+   "tot": 11.79562358276644,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorPage({reset}:{reset:()=>void}){return <main className="standalone-state" role="alert"><span className="eyebrow">AGENCY DE LILLE</span><h1>Deze pagina kon niet worden geladen.</h1><p>Er is niets gewist. Probeer het opnieuw; blijft dit gebeuren, dan staat de oorzaak in het serverlogboek. Een databasestoring krijgt een eigen storingsscherm.</p><button className="button primary" onClick={reset}>Opnieuw proberen</button></main>;}

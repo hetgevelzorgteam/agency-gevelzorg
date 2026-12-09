@@ -1,0 +1,94 @@
+import { z } from "zod";
+import {after} from "next/server";
+import { randomUUID } from "node:crypto";
+import { currentUser } from "@/lib/auth";
+import { query,one } from "@/lib/db";
+import { snapshot,createAssignment,controlAssignment,updateSettings,newCompany,event,requireCompany,budgetApproval,decideApproval } from "@/lib/store";
+import { dispatch } from "@/lib/dispatch";
+import { checkIntegration } from "@/lib/integrations";
+import { AppError,companySchema,errorResponse,idSchema,requireSameOrigin,taskSchema } from "@/lib/security";
+import { startBrowser } from "@/lib/browser";
+import {activateCommercial,commercialSnapshot,stopCommercial,addLeadEvent,canonicalDomain,recordFinanceEntry} from '@/lib/commercial';
+import {searchProspects} from '@/lib/prospect-search';
+import {listArchive,fullOperationalExport} from '@/lib/archive';
+import type { Artifact,Employee } from "@/lib/types";
+export const runtime="nodejs";
+export const maxDuration=120;
+type Context={params:Promise<{path:string[]}>};
+export async function GET(request:Request,context:Context){try{
+ const user=await currentUser(request.headers);if(!user)throw new AppError(401,"Meld u eerst aan.");
+ const {path}=await context.params;const route=path.join("/");
+ if(route==="snapshot"){const taskId=new URL(request.url).searchParams.get('taskId');return Response.json(await snapshot(user,taskId?idSchema.parse(taskId):undefined),{headers:{"Cache-Control":"no-store"}});}
+ if(route==='tasks'||route==='results')return Response.json(await listArchive(route,new URL(request.url)),{headers:{'Cache-Control':'no-store'}});
+ if(route==='commercial')return Response.json(await commercialSnapshot(),{headers:{'Cache-Control':'no-store'}});
+ if(route==='commercial/prospects')return Response.json(await searchProspects(new URL(request.url)),{headers:{'Cache-Control':'no-store'}});
+ if(route==="messages"){
+  const url=new URL(request.url);const agentId=idSchema.parse(url.searchParams.get("agentId"));const companyId=url.searchParams.get("companyId")||"";
+  const person=await one<Employee>("SELECT * FROM employees WHERE id=$1 AND (company_id=$2 OR company_id IS NULL)",[agentId,companyId]);if(!person)throw new AppError(404,"Medewerker niet gevonden.");
+  const conversationId=user.id+":"+companyId+":"+agentId;
+  return Response.json(await query("SELECT * FROM(SELECT * FROM messages WHERE conversation_id=$1 ORDER BY created_at DESC LIMIT 200) recent ORDER BY created_at",[conversationId]),{headers:{"Cache-Control":"no-store"}});
+ }
+ if(path[0]==="results"&&path[1]&&path[2]==="download"){
+  const artifact=await one<Artifact>("SELECT * FROM artifacts WHERE id=$1",[idSchema.parse(path[1])]);if(!artifact)throw new AppError(404,"Resultaat niet gevonden.");
+  return new Response("# "+artifact.title+"\n\n"+artifact.body,{headers:{"Content-Type":"text/markdown; charset=utf-8","Content-Disposition":'attachment; filename="agency-resultaat.md"',"Cache-Control":"no-store"}});
+ }
+ if(route==="export"){if(user.role!=="owner")throw new AppError(403,"Alleen de eigenaar mag gegevens exporteren.");await event({actorId:user.id,kind:"data_export",message:"Een eigenaarsexport van de operationele gegevens is gemaakt."});return new Response(JSON.stringify(await fullOperationalExport(await snapshot(user)),null,2),{headers:{"Content-Type":"application/json","Content-Disposition":'attachment; filename="agency-de-lille-export.json"',"Cache-Control":"no-store"}});}
+ throw new AppError(404,"Deze actie bestaat niet.");
+}catch(error){return errorResponse(error);}}
+export async function POST(request:Request,context:Context){try{
+ requireSameOrigin(request);
+ const user=await currentUser(request.headers);if(!user)throw new AppError(401,"Meld u eerst aan.");if(user.role!=="owner")throw new AppError(403,"Alleen de eigenaar mag deze wijziging uitvoeren.");
+ const {path}=await context.params;const route=path.join("/");const body=await request.json();
+ if(route==='commercial/activate'){const operation=await activateCommercial(user.id);await dispatch(operation.id);return Response.json(operation,{status:201});}
+ if(route==='commercial/stop')return Response.json(await stopCommercial(user.id));
+ if(route==='commercial/finance')return Response.json(await recordFinanceEntry(z.object({provider:z.string().trim().min(2).max(100),campaignId:z.string().max(200).optional(),kind:z.enum(['payment','refund','forecast']),amountCents:z.number().int().min(1).max(5000000),source:z.string().trim().min(10).max(2000),reference:z.string().trim().min(3).max(200)}).parse(body),user.id));
+ if(route==='commercial/daily'){
+  const input=z.object({enabled:z.boolean()}).parse(body);await query("UPDATE settings SET value=$1::jsonb WHERE key='commercial_daily_enabled'",[JSON.stringify(input.enabled)]);
+  await event({actorId:user.id,kind:'daily_setting',message:'Dagelijkse commerciële controle '+(input.enabled?'ingeschakeld.':'uitgeschakeld.')});return Response.json({ok:true});
+ }
+ if(path[0]==='commercial'&&path[1]==='leads'&&path[2]){
+  const input=z.object({kind:z.enum(['note','reply','interested','meeting','quote_request','won','objection','follow_up']),body:z.string().trim().min(3).max(5000),followUpAt:z.iso.datetime().optional()}).parse(body);
+  await addLeadEvent(idSchema.parse(path[2]),input,user.id);return Response.json({ok:true});
+ }
+ if(route==="tasks"){const task=await createAssignment(taskSchema.parse(body),user.id);const run=await dispatch(task.id);return Response.json({task,run},{status:201});}
+ if(path[0]==="tasks"&&path[1]&&path[2]==="control"){
+  const input=z.object({action:z.enum(["pause","resume","cancel","retry"])}).parse(body);
+  const task=await controlAssignment(idSchema.parse(path[1]),input.action,user.id);
+  if(input.action==="retry"||input.action==="resume")await dispatch(task.id);
+  return Response.json(task);
+ }
+ if(route==="settings"){return Response.json(await updateSettings(z.object({paused:z.boolean().optional(),monthly_limit_micro_usd:z.number().int().min(0).max(100000000).optional(),task_limit_micro_usd:z.number().int().min(1000).max(10000000).optional(),voice_enabled:z.boolean().optional()}).parse(body),user.id));}
+ if(route==="companies")return Response.json(await newCompany(companySchema.parse(body),user.id),{status:201});
+ if(path[0]==="integrations"&&path[1]&&path[2]==="check"){const result=await checkIntegration(path[1]);await event({actorId:user.id,kind:"integration_checked",message:"Verbindingscontrole uitgevoerd: "+path[1]});return Response.json(result);}
+ if(route==="approvals")return Response.json(await budgetApproval(z.object({companyId:idSchema,monthlyLimitMicroUsd:z.number().int().min(0).max(100000000),reason:z.string().trim().min(5).max(1000)}).parse(body),user.id),{status:201});
+ if(path[0]==="approvals"&&path[1])return Response.json(await decideApproval(idSchema.parse(path[1]),z.object({approved:z.boolean()}).parse(body).approved,user.id));
+ if(route==="messages"){
+  const input=z.object({agentId:idSchema,companyId:idSchema,text:z.string().trim().min(1).max(12000),requestId:z.string().uuid()}).parse(body);
+  await requireCompany(input.companyId);
+  const person=await one<Employee>("SELECT * FROM employees WHERE id=$1 AND (company_id=$2 OR company_id IS NULL)",[input.agentId,input.companyId]);if(!person)throw new AppError(404,"Deze medewerker hoort niet bij de onderneming.");
+  const departmentId=person.department_id||(await one<{id:string}>("SELECT id FROM departments WHERE company_id=$1 AND kind='marketing'",[input.companyId]))?.id;
+  if(!departmentId)throw new AppError(400,"De onderneming heeft geen uitvoerende afdeling.");
+  const task=await createAssignment({companyId:input.companyId,departmentId,agentId:person.id,title:input.text.slice(0,100),brief:input.text,requestId:input.requestId},user.id);
+  await query("UPDATE assignments SET phase='conversation',work_kind='conversation' WHERE id=$1 AND phase='intake'",[task.id]);
+  const conversationId=user.id+":"+input.companyId+":"+input.agentId;
+  await query("INSERT INTO messages(id,company_id,agent_id,conversation_id,role,body,task_id) VALUES($1,$2,$3,$4,'user',$5,$6) ON CONFLICT(id) DO NOTHING",[input.requestId,input.companyId,input.agentId,conversationId,input.text,task.id]);
+  await query("INSERT INTO messages(id,company_id,agent_id,conversation_id,role,body,task_id) VALUES($1,$2,$3,$4,'system',$5,$6) ON CONFLICT(id) DO NOTHING",[input.requestId+"-receipt",input.companyId,input.agentId,conversationId,"Uw bericht is bewaard. De medewerker verwerkt het in de achtergrond.",task.id]);
+  await dispatch(task.id);return Response.json({task},{status:201});
+ }
+ if(route==="leads"){
+  const input=z.object({companyId:idSchema,name:z.string().trim().min(2).max(200),website:z.string().max(500).default(""),contactEmail:z.union([z.literal(""),z.email()]).default(""),notes:z.string().max(5000).default("")}).parse(body);await requireCompany(input.companyId);const id=randomUUID();
+  await query("INSERT INTO leads(id,company_id,name,website,contact_email,notes,canonical_domain) VALUES($1,$2,$3,$4,$5,$6,$7) ON CONFLICT(company_id,canonical_domain) WHERE canonical_domain IS NOT NULL DO UPDATE SET updated_at=now()",[id,input.companyId,input.name,input.website,input.contactEmail,input.notes,canonicalDomain(input.website)]);
+  await event({companyId:input.companyId,actorId:user.id,kind:"lead_created",message:"Zakelijke prospect handmatig geregistreerd: "+input.name});return Response.json({id},{status:201});
+ }
+ if(path[0]==="leads"&&path[1]){
+  const input=z.object({companyId:idSchema,status:z.enum(["found","researched","contacted","replied","interested","meeting","closed"])}).parse(body);
+  const changed=await query("UPDATE leads SET status=$3 WHERE id=$1 AND company_id=$2 RETURNING id",[idSchema.parse(path[1]),input.companyId,input.status]);if(!changed.length)throw new AppError(404,"Prospect niet gevonden.");
+  await event({companyId:input.companyId,actorId:user.id,kind:"lead_updated",message:"Verkoopstatus handmatig bijgewerkt.",detail:{leadId:path[1],status:input.status}});return Response.json({ok:true});
+ }
+ if(route==="proposals"){
+  const input=z.object({companyId:idSchema,title:z.string().trim().min(4).max(160),body:z.string().trim().min(10).max(10000)}).parse(body);await requireCompany(input.companyId);const id=randomUUID();
+  await query("INSERT INTO development_proposals(id,company_id,title,body) VALUES($1,$2,$3,$4)",[id,input.companyId,input.title,input.body]);await event({companyId:input.companyId,actorId:user.id,kind:"development_proposed",message:"Ontwikkelvoorstel opgeslagen: "+input.title});return Response.json({id},{status:201});
+ }
+ if(path[0]==="browsers"&&path[1]==="start"){const input=z.object({taskId:idSchema,agentId:idSchema}).parse(body);const {finished,...session}=await startBrowser(input.taskId,input.agentId,user.id);after(async()=>{await finished;});return Response.json(session,{status:201});}
+ throw new AppError(404,"Deze actie is niet beschikbaar.");
+}catch(error){return errorResponse(error);}}

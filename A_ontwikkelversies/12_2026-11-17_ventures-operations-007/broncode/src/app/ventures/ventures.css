@@ -1,0 +1,15 @@
+.ventures{box-sizing:border-box;max-width:1140px;margin:auto;padding:clamp(18px,4vw,54px);background:#f7f8f4;color:#193831;min-height:100vh;font-family:var(--font-inter,Arial),sans-serif;line-height:1.55;overflow-wrap:anywhere}
+.ventures *{box-sizing:border-box}.ventures a{color:#116449;text-decoration:underline;text-underline-offset:.2em}
+.ventures header{border-bottom:2px solid #38735d;margin:20px 0 26px;padding:0 0 18px}
+.ventures h1{margin:.2em 0;font-size:clamp(30px,5vw,56px);line-height:1.08;letter-spacing:-.045em;color:#183f34}
+.ventures h2{font-size:1.35rem;margin:1em 0 .5em;color:#204c40}.ventures h3{font-size:1rem;margin:.4em 0}
+.ventures section{margin:24px 0}.ventures article,.ventures details,.ventures .vcard{background:white;border:1px solid #d6e1d7;padding:16px 20px;border-radius:10px;min-width:0}
+.ventures .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px}
+.ventures .vcard{display:block;text-decoration:none}.ventures .vcard:hover,.ventures .vcard:focus-visible{border-color:#397b59;background:#edf4ee}
+.ventures .vcard strong,.ventures .vcard span{display:block}.ventures .vcard span,.ventures small{color:#4e645a;font-size:.87rem}
+.ventures p,.ventures ul,.ventures ol{margin:.5em 0 1em}.ventures li{margin:.35em 0}.ventures details{margin:.6em 0}.ventures summary{cursor:pointer;font-weight:650}
+.ventures form{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin:12px 0}.ventures label{display:grid;gap:4px;font-weight:600}
+.ventures input,.ventures select,.ventures textarea,.ventures button{font:inherit;max-width:100%;padding:8px 12px;border:1px solid #94ab9b;border-radius:6px;color:#183e30;background:#fff}
+.ventures textarea{min-width:min(330px,70vw)}.ventures button{color:white;background:#245e46;border-color:#245e46;cursor:pointer}
+.ventures .status{color:#605017;background:#faf3d8;padding:3px 8px;border-radius:5px}.ventures nav{display:flex;flex-wrap:wrap;gap:14px}.ventures .vlist{padding-left:20px}
+@media(max-width:600px){.ventures label,.ventures textarea{width:100%}.ventures article,.ventures details{padding:12px}.ventures h1{font-size:32px}}

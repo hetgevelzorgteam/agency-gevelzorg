@@ -1,0 +1,18 @@
+export const officeSchema=`
+ALTER TABLE assignments ADD COLUMN IF NOT EXISTS operational_day text;
+ALTER TABLE assignments ADD COLUMN IF NOT EXISTS work_key text;
+CREATE UNIQUE INDEX IF NOT EXISTS office_work_key ON assignments(work_key) WHERE work_key IS NOT NULL;
+ALTER TABLE reservations ADD COLUMN IF NOT EXISTS office_day text;
+ALTER TABLE usage_records ADD COLUMN IF NOT EXISTS office_day text;
+CREATE TABLE IF NOT EXISTS office_days(day text PRIMARY KEY,status text NOT NULL DEFAULT 'scheduled',generation integer NOT NULL DEFAULT 0,run_id text,heartbeat_at timestamptz,planned_at timestamptz,closed_at timestamptz,last_error text,created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS office_reports(id text PRIMARY KEY,day text NOT NULL REFERENCES office_days(day),slot text NOT NULL,title text NOT NULL,body text NOT NULL,facts jsonb NOT NULL,scheduled_at timestamptz NOT NULL,created_at timestamptz NOT NULL DEFAULT now(),UNIQUE(day,slot));
+CREATE TABLE IF NOT EXISTS employee_protocols(agent_id text PRIMARY KEY REFERENCES employees(id),manager_id text REFERENCES employees(id),purpose text NOT NULL,information_scope text NOT NULL,quality_criteria text NOT NULL,capabilities jsonb NOT NULL,updated_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS agent_execution(task_id text PRIMARY KEY REFERENCES assignments(id),agent_id text NOT NULL REFERENCES employees(id),phase text NOT NULL,started_at timestamptz NOT NULL DEFAULT now(),lease_until timestamptz NOT NULL);
+CREATE TABLE IF NOT EXISTS work_handoffs(id text PRIMARY KEY,task_id text NOT NULL REFERENCES assignments(id),from_agent text REFERENCES employees(id),to_agent text NOT NULL REFERENCES employees(id),objective text NOT NULL,status text NOT NULL DEFAULT 'queued',result_id text REFERENCES artifacts(id),created_at timestamptz NOT NULL DEFAULT now(),completed_at timestamptz,UNIQUE(task_id,to_agent));
+CREATE TABLE IF NOT EXISTS office_issues(id text PRIMARY KEY,task_id text REFERENCES assignments(id),agent_id text REFERENCES employees(id),kind text NOT NULL,body text NOT NULL,status text NOT NULL DEFAULT 'open',created_at timestamptz NOT NULL DEFAULT now(),resolved_at timestamptz);
+CREATE TABLE IF NOT EXISTS business_documents(id text PRIMARY KEY,company_id text NOT NULL REFERENCES companies(id),kind text NOT NULL,title text NOT NULL,current_revision integer NOT NULL DEFAULT 1,created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS document_revisions(document_id text NOT NULL REFERENCES business_documents(id),revision integer NOT NULL,body text NOT NULL,source text NOT NULL,approved boolean NOT NULL DEFAULT false,actor_id text NOT NULL,created_at timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(document_id,revision));
+CREATE TABLE IF NOT EXISTS commercial_opportunities(id text PRIMARY KEY,company_id text NOT NULL REFERENCES companies(id),task_id text NOT NULL REFERENCES assignments(id),agent_id text NOT NULL REFERENCES employees(id),title text NOT NULL,source_url text NOT NULL,source_date text NOT NULL,location text NOT NULL,services jsonb NOT NULL,contact text NOT NULL,relevance text NOT NULL,deadline text,status text NOT NULL DEFAULT 'research',retrieved_at timestamptz NOT NULL DEFAULT now(),UNIQUE(company_id,source_url));
+INSERT INTO settings(key,value) VALUES('office_policy','{"enabled":false,"dailyAiLimitMicroUsd":2000000,"infrastructureApproved":false,"infrastructureMonthlyCents":0,"infrastructureCurrency":"USD","infrastructureEvidence":"Nog geen goedgekeurde hostinglimiet"}') ON CONFLICT DO NOTHING;
+INSERT INTO agency_migrations(version) VALUES(6) ON CONFLICT DO NOTHING;
+`;

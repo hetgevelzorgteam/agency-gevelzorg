@@ -1,0 +1,313 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "punchsite-team-check",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\node-portable\\node-v26.13.1-win-x64\\node.exe",
+      "runtimeArgs": ["node_modules/next/dist/bin/next", "dev", "--hostname", "127.0.0.1", "--port", "3330"],
+      "port": 3330,
+      "env": {
+        "AGENCY_DIST_DIR": ".next-punchsite-team",
+        "AGENCY_DATA_DIR": ".agency-data/claude-punchsite-team/postgres",
+        "BETTER_AUTH_URL": "http://localhost:3330",
+        "OWNER_EMAIL": "owner@example.test",
+        "BETTER_AUTH_SECRET": "agency-verification-only-generated-fixture-secret-0123456789",
+        "ADMIN_SETUP_TOKEN": "agency-verification-fixture-installation-token",
+        "AGENCY_PIN_HASH": "",
+        "OPENAI_API_KEY": "",
+        "MOLLIE_API_KEY": "",
+        "DATABASE_URL": ""
+      }
+    },
+    {
+      "name": "punchsite-proefsite",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\node-portable\\node-v26.13.1-win-x64\\node.exe",
+      "runtimeArgs": ["node_modules/next/dist/bin/next", "dev", "--hostname", "127.0.0.1", "--port", "3340"],
+      "port": 3340,
+      "env": {
+        "AGENCY_DIST_DIR": ".next-proefsite",
+        "AGENCY_DATA_DIR": ".agency-data/claude-proefsite-test/postgres",
+        "BETTER_AUTH_URL": "http://localhost:3340",
+        "OWNER_EMAIL": "owner@example.test",
+        "BETTER_AUTH_SECRET": "agency-proefsite-only-generated-fixture-secret-0123456789",
+        "ADMIN_SETUP_TOKEN": "agency-proefsite-fixture-installation-token",
+        "AGENCY_PIN_HASH": "",
+        "OPENAI_API_KEY": "",
+        "MOLLIE_API_KEY": "",
+        "DATABASE_URL": ""
+      }
+    },
+    {
+      "name": "gevelzorg-seo-titels",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\node-portable\\node-v26.13.1-win-x64\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\delil\\Documents\\ChatGPT\\GevelZorg - seo-titels\\node_modules\\next\\dist\\bin\\next",
+        "dev",
+        "C:\\Users\\delil\\Documents\\ChatGPT\\GevelZorg - seo-titels",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3410"
+      ],
+      "port": 3410
+    },
+    {
+      "name": "gevelzorg-preview",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\4dca20e4-459b-4cd7-8fa3-943df1b77283\\scratchpad\\serve.mjs",
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\4dca20e4-459b-4cd7-8fa3-943df1b77283\\scratchpad\\artifact-files\\40de10ca-f6dc-47d0-a631-63140c9cd319",
+        "4173"
+      ],
+      "port": 4173
+    },
+    {
+      "name": "rdv-preview",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\387b0689-2d8f-4936-9c74-742412e5f50d\\scratchpad\\scripts\\serve.mjs",
+        "C:\\Users\\delil\\Documents\\ChatGPT\\Zorg-merken\\dist\\ramen-en-deurenvoordeel",
+        "4181"
+      ],
+      "port": 4181
+    },
+    {
+      "name": "online-merken",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\6ef99b3d04073aa7\\bin\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\fb957fc8-27cf-4bea-8be6-4bfd4f2d5743\\scratchpad\\serveer.mjs"
+      ],
+      "port": 4191
+    },
+    {
+      "name": "irondeal-voorbeeld",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\delil\\Documents\\ChatGPT\\Zorg-merken\\online-merken\\irondeal-voorbeeld.mjs"
+      ],
+      "port": 4195
+    },
+    {
+      "name": "pdf-viewer",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        ".agency-data/claude-controle/video/serve.mjs"
+      ],
+      "port": 3950
+    },
+    {
+      "name": "agency-lokaal",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        "node_modules/next/dist/bin/next",
+        "start",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3100"
+      ],
+      "port": 3100,
+      "url": "http://localhost:3100",
+      "env": {}
+    },
+    {
+      "name": "agency-autostart",
+      "url": "http://localhost:3100"
+    },
+    {
+      "name": "agency-verificatie",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        "node_modules/next/dist/bin/next",
+        "start",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3200"
+      ],
+      "port": 3200,
+      "url": "http://localhost:3200",
+      "env": {
+        "AGENCY_DATA_DIR": ".agency-data/claude-verificatie/postgres",
+        "BETTER_AUTH_URL": "http://localhost:3200",
+        "OWNER_EMAIL": "owner@example.test",
+        "BETTER_AUTH_SECRET": "agency-verification-only-generated-fixture-secret-0123456789",
+        "ADMIN_SETUP_TOKEN": "agency-verification-fixture-installation-token",
+        "AGENCY_STATUS_TOKEN": "status-fixture-token-0123456789-abcdefghij",
+        "AGENCY_PIN_HASH": "",
+        "OPENAI_API_KEY": "",
+        "DATABASE_URL": ""
+      }
+    },
+    {
+      "name": "fake-openai",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        ".agency-data/claude-werkdag-test/fake-openai.mjs"
+      ],
+      "port": 3901
+    },
+    {
+      "name": "agency-werkdagtest",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        "node_modules/next/dist/bin/next",
+        "start",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3200"
+      ],
+      "port": 3200,
+      "url": "http://localhost:3200",
+      "env": {
+        "AGENCY_DATA_DIR": ".agency-data/claude-werkdag-test/postgres",
+        "BETTER_AUTH_URL": "http://localhost:3200",
+        "OWNER_EMAIL": "owner@example.test",
+        "BETTER_AUTH_SECRET": "agency-verification-only-generated-fixture-secret-0123456789",
+        "ADMIN_SETUP_TOKEN": "agency-verification-fixture-installation-token",
+        "OPENAI_API_KEY": "sk-fixture-not-a-real-key-000000000000",
+        "OPENAI_BASE_URL": "http://127.0.0.1:3901/v1",
+        "AGENCY_PIN_HASH": "",
+        "OPENAI_ORG_ID": "",
+        "OPENAI_PROJECT_ID": "",
+        "DATABASE_URL": ""
+      }
+    },
+    {
+      "name": "agency-ontwerp",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": [
+        "node_modules/next/dist/bin/next",
+        "dev",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3300"
+      ],
+      "port": 3300,
+      "url": "http://localhost:3300",
+      "env": {
+        "AGENCY_E2E": "1",
+        "AGENCY_DATA_DIR": ".agency-data/claude-ontwerp/postgres",
+        "BETTER_AUTH_URL": "http://localhost:3300",
+        "OWNER_EMAIL": "owner@example.test",
+        "BETTER_AUTH_SECRET": "agency-design-only-generated-fixture-secret-0123456789",
+        "ADMIN_SETUP_TOKEN": "agency-design-fixture-installation-token",
+        "AGENCY_PIN_HASH": "",
+        "OPENAI_API_KEY": "",
+        "DATABASE_URL": ""
+      }
+    },
+    {
+      "name": "punchsite-studio-test",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\6ef99b3d04073aa7\\bin\\node.exe",
+      "runtimeArgs": [
+        "node_modules/next/dist/bin/next",
+        "dev",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3310"
+      ],
+      "port": 3310,
+      "url": "http://localhost:3310",
+      "env": {
+        "AGENCY_E2E": "1",
+        "AGENCY_DATA_DIR": ".agency-data/claude-studio-test/postgres",
+        "AGENCY_DIST_DIR": ".next-studio-test",
+        "AGENCY_COMMUNICATION_KEY": "c3R1ZGlvLXRlc3QtZml4dHVyZS1rZXktMzJieXRlcyE=",
+        "BETTER_AUTH_URL": "http://localhost:3310",
+        "OWNER_EMAIL": "owner@example.test",
+        "BETTER_AUTH_SECRET": "agency-studio-test-only-generated-fixture-secret-0123456789",
+        "ADMIN_SETUP_TOKEN": "agency-studio-test-fixture-installation-token",
+        "AGENCY_PIN_HASH": "",
+        "OPENAI_API_KEY": "",
+        "MOLLIE_API_KEY": "",
+        "DATABASE_URL": ""
+      }
+    },
+    {
+      "name": "agency-werkplek",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\node-portable\\node-v26.13.1-win-x64\\node.exe",
+      "runtimeArgs": [
+        "--max-old-space-size=3072",
+        "node_modules/next/dist/bin/next",
+        "dev",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3320"
+      ],
+      "port": 3320,
+      "url": "http://localhost:3320",
+      "env": {
+        "AGENCY_E2E": "1",
+        "AGENCY_DATA_DIR": ".agency-data/claude-werkplek/postgres",
+        "AGENCY_DIST_DIR": ".next-werkplek",
+        "BETTER_AUTH_URL": "http://localhost:3320",
+        "OWNER_EMAIL": "owner@example.test",
+        "BETTER_AUTH_SECRET": "agency-werkplek-test-only-generated-fixture-secret-0123456789",
+        "ADMIN_SETUP_TOKEN": "agency-werkplek-fixture-installation-token",
+        "AGENCY_PIN_HASH": "",
+        "OPENAI_API_KEY": "",
+        "MOLLIE_API_KEY": "",
+        "DATABASE_URL": ""
+      }
+    },
+    {
+      "name": "agency-lokaal-nieuw",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\6ef99b3d04073aa7\\bin\\node.exe",
+      "runtimeArgs": [
+        "node_modules/next/dist/bin/next",
+        "dev",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3100"
+      ],
+      "port": 3100,
+      "url": "http://localhost:3100"
+    },
+    {
+      "name": "punchsite-bronproef",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\node-portable\\node-v26.13.1-win-x64\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\9783e6c3-5208-4f14-8ff0-7b7444e6c858\\scratchpad\\bronproef.mjs"
+      ],
+      "port": 4197
+    },
+    {
+      "name": "punchsite-sectoren-preview",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\node-portable\\node-v26.13.1-win-x64\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\03b0745d-4e0e-4c94-b7f4-70491382d4d9\\scratchpad\\serve.mjs",
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\03b0745d-4e0e-4c94-b7f4-70491382d4d9\\scratchpad\\preview\\punchsite",
+        "4199"
+      ],
+      "port": 4199
+    },
+    {
+      "name": "agency-voorbeeld",
+      "runtimeExecutable": "C:\\Users\\delil\\AppData\\Local\\node-portable\\node-v26.13.1-win-x64\\node.exe",
+      "runtimeArgs": [
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\3e1aba3c-1e59-4e74-9ee4-0461a28ffa2b\\scratchpad\\voorbeeld-app\\node_modules\\next\\dist\\bin\\next",
+        "dev",
+        "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\3e1aba3c-1e59-4e74-9ee4-0461a28ffa2b\\scratchpad\\voorbeeld-app",
+        "--hostname",
+        "127.0.0.1",
+        "--port",
+        "3300"
+      ],
+      "port": 3300,
+      "url": "http://localhost:3300",
+      "env": {
+        "AGENCY_DATA_DIR": "C:\\Users\\delil\\AppData\\Local\\Temp\\claude\\70ccd1ffaa628972\\3e1aba3c-1e59-4e74-9ee4-0461a28ffa2b\\scratchpad\\voorbeeld-data\\postgres",
+        "BETTER_AUTH_URL": "http://localhost:3300",
+        "OPENAI_API_KEY": "",
+        "AGENCY_COMMUNICATION_KEY": "",
+        "WHATSAPP_SERVICE_REPLIES_AUTHORIZED": ""
+      }
+    }
+  ]
+}

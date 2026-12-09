@@ -1,0 +1,61 @@
+{
+  "title": "Beschermende betoncoatings",
+  "eyebrow": "Afwerking van beoordeelde betondelen",
+  "description": "Betonnen balkonranden of geveldelen laten afwerken? GevelZorg bespreekt betoncoatings, kleur, ondergrondvoorbereiding en het noodzakelijke herstel.",
+  "intro": "Verzorgde balkonranden en betonnen geveldelen maken het gevelbeeld compleet. We beoordelen de ondergrond en eventueel herstel, en bespreken daarna een passende coating met de gewenste kleur en afwerking.",
+  "sections": [
+    {
+      "heading": "Eerst het beton beoordelen",
+      "text": "Losse delen, scheuren, roestsporen en oude coatings moeten voldoende bekeken zijn. Een afwerklaag vervangt geen noodzakelijk betonherstel en biedt geen oplossing voor een onbekende structurele oorzaak. Bij complexe schade is verder onderzoek nodig."
+    },
+    {
+      "heading": "Een passende laagopbouw",
+      "text": "Hechting, vochttoestand, bestaande lagen en blootstelling beïnvloeden de systeemkeuze. Voorbereiding en eventuele voorbehandeling moeten aansluiten bij de ondergrond en de productvoorwaarden. Producten worden niet willekeurig gecombineerd."
+    },
+    {
+      "heading": "Kleur en detaillering",
+      "text": "Een coating verandert ook het zichtbare oppervlak. We bespreken kleur, structuur en de delen die afzonderlijk behandeld worden. Aansluitingen, randen en waterafvoer blijven belangrijke aandachtspunten. Een staal kan helpen om de uitstraling te beoordelen."
+    },
+    {
+      "heading": "Offerte en controle",
+      "text": "Oppervlak, hoogte, benodigde reiniging, oude lagen en herstel bepalen de opdracht. De offerte onderscheidt voorbereidingen en afwerking. Er worden geen algemene levensduur, beloftes over waterdichtheid of scheurvrijheid gedaan zonder concrete technische onderbouwing."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kan betonrot met een coating worden gestopt?",
+      "answer": "Een coating is geen vervanging voor onderzoek en passend herstel. De oorzaak en toestand moeten eerst voldoende duidelijk zijn."
+    },
+    {
+      "question": "Is elke gevelverf ook geschikt voor beton?",
+      "answer": "Nee. Ondergrond, toepassing en systeemvoorwaarden bepalen welke producten in aanmerking komen."
+    }
+  ],
+  "related": [
+    "betonherstel",
+    "gevelcoatings",
+    "erker-renovatie-restauratie"
+  ],
+  "image": "/images/diensten/betoncoatings/resultaat.webp",
+  "imageAlt": "Residentiële gevel met verzorgde balkonranden in Oostende",
+  "imageCaption": "Residentie in Oostende, architectuurbeeld. Het gebruikte coatingsysteem is niet vastgesteld.",
+  "imageLayout": "split",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "gallery": [
+    {
+      "image": "/images/diensten/betoncoatings/hero.webp",
+      "alt": "Afbladderende witte verf op een betonnen ondergrond",
+      "caption": "Bestaande verf op beton. Een voorbeeld van de ondergrond die vóór een nieuwe coating beoordeeld wordt.",
+      "role": "detail"
+    }
+  ],
+  "highlights": [
+    "Ondergrond en herstel",
+    "Kleur en zichtbare afwerking",
+    "Passend coatingsysteem"
+  ],
+  "contactTitle": "Een verzorgde afwerking voor uw residentie?",
+  "contactText": "Geef aan welke betondelen u wilt laten behandelen. Foto’s en informatie over bestaande lagen helpen bij een afgebakend voorstel.",
+  "contactLabel": "Bespreek uw betonafwerking"
+}

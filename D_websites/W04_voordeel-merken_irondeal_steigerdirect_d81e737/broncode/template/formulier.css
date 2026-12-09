@@ -1,0 +1,14 @@
+form.quote .vangveld{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+form.quote [aria-invalid="true"]{border-color:#b3261e;outline:2px solid #b3261e}
+form.quote button:disabled{opacity:.65;cursor:wait}
+form.quote.verzonden{display:none}
+.quote-status:empty{display:none}
+.quote-status{max-width:640px;margin-top:16px;padding:16px 18px;border-radius:8px;border:1px solid #c8d2d4;background:#fff;color:#273f49}
+.quote-status p{margin:0 0 10px}.quote-status p:last-child{margin:0}
+.quote-status.gelukt{border-color:#2e7d4f;background:#eef7f0}
+.quote-status.mislukt{border-color:#b3261e;background:#fdf0ee}
+.toestemming{position:fixed;z-index:1000;left:12px;right:12px;bottom:12px;max-width:520px;max-height:80vh;overflow:auto;padding:18px 20px;border-radius:10px;border:1px solid #c8d2d4;background:#fff;color:#273f49;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.toestemming h2{font-size:18px;margin:0 0 8px;color:#273f49}.toestemming p{font-size:14px;margin:0 0 14px;color:#273f49}.toestemming a{color:#273f49}
+.toestemming-knoppen{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.toestemming-knoppen .button{justify-content:center;cursor:pointer;font-family:inherit}
+footer.foot button.voorkeuren{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}

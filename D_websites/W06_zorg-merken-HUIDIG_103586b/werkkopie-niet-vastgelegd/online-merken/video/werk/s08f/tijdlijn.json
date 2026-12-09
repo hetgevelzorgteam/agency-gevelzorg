@@ -1,0 +1,30 @@
+{
+ "id": "s08f",
+ "duur": 20.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.9624943310657597,
+   "toon": "Onze eigen site:\npunchsite.be",
+   "beeld": "laptop:punchsite-laptop"
+  },
+  {
+   "van": 3.51249433106576,
+   "tot": 8.345873015873016,
+   "toon": "Een bewegende film:\n€49 extra, bij elk pakket.",
+   "beeld": "film:punchsite-film"
+  },
+  {
+   "van": 8.895873015873015,
+   "tot": 11.206303854875282,
+   "toon": "Bestellen en betalen\nmeteen online.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 11.756303854875283,
+   "tot": 13.238390022675736,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

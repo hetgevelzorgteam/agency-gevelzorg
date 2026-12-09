@@ -1,0 +1,232 @@
+.consent-panel {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  max-width: 520px;
+  z-index: 100;
+  background: #fffdf6;
+  border: 1px solid #bdcbd0;
+  border-radius: 12px;
+  box-shadow: 0 16px 60px #18333d29;
+  padding: 26px;
+}
+.consent-panel h2 {
+  font-size: 24px;
+}
+.consent-panel p {
+  font-size: 14px;
+  margin-block: 15px;
+}
+.consent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.consent-actions button {
+  background: #e2ecee;
+  border: 1px solid #b1c5cc;
+  border-radius: 6px;
+  padding: 11px 14px;
+  font: inherit;
+  font-size: 13px;
+  color: #244657;
+  cursor: pointer;
+}
+@media (max-width: 700px) {
+  .consent-panel {
+    left: 12px;
+    right: 12px;
+    bottom: 75px;
+    padding: 22px;
+  }
+}
+.contact-strip {
+  background: #e7eceb;
+  color: #314e5b;
+  font-size: 12px;
+}
+.contact-strip > .wrap {
+  display: flex;
+  gap: 25px;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 35px;
+}
+.contact-strip span {
+  margin-right: auto;
+}
+.contact-strip a {
+  text-decoration: none;
+}
+.contact-strip a:hover {
+  text-decoration: underline;
+}
+.hero-image img {
+  object-position: 55% 55%;
+}
+.hero-scene.wrap {
+  margin-top: 26px;
+}
+.photograph {
+  position: relative;
+}
+.photograph .photo-source-link {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  margin: 0;
+  padding: 0;
+  min-height: 0;
+}
+.photo-source-link > a {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  background: #fffdf6e8;
+  border-radius: 50%;
+  font-size: 14px;
+  color: #304d5b;
+  text-decoration: none;
+}
+.result-preview-heading {
+  margin-top: 24px;
+}
+.credit-preview-link {
+  font-size: 13px;
+  color: var(--blue);
+}
+.service-region {
+  font-size: 13px;
+  line-height: 1.85;
+  margin-top: 22px;
+  max-width: 620px;
+}
+.service-region a {
+  color: var(--blue-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.compact-enquiry {
+  padding: 34px;
+  border-radius: 12px;
+  background: #e7eeec;
+  margin-block: 48px;
+  scroll-margin-top: 135px;
+}
+.prose .compact-enquiry > h2 {
+  font-size: 29px;
+}
+.compact-enquiry .form-grid {
+  gap: 19px 24px;
+}
+.compact-enquiry label {
+  font-size: 13px;
+}
+.compact-enquiry .form-intro {
+  font-size: 14px;
+  margin-block: 20px;
+}
+.compact-enquiry .form-check {
+  font-size: 12px;
+  line-height: 1.7;
+}
+.compact-enquiry .field input,
+.compact-enquiry .field select,
+.compact-enquiry textarea {
+  background: #fffdf8;
+}
+.compact-enquiry .notice {
+  font-size: 13px;
+}
+.compact-enquiry .mail-alternative {
+  font-size: 13px;
+  padding: 12px 0;
+  background: none;
+}
+.compact-enquiry small {
+  font-size: 12px;
+  line-height: 1.6;
+}
+.compact-extended {
+  margin-top: 24px;
+  font-size: 13px;
+}
+.detail-aside .direct-phone {
+  display: block;
+  color: var(--blue-dark);
+  font-weight: 600;
+  margin-top: 18px;
+}
+.detail-aside .direct-phone + a {
+  display: block;
+  font-size: 14px;
+}
+.test-banner {
+  background: #f3e5c4;
+  color: #4b421f;
+  font-size: 12px;
+  padding: 9px 24px;
+  text-align: center;
+  line-height: 1.6;
+}
+.test-banner a {
+  text-decoration: underline;
+}
+.test-notice {
+  margin-bottom: 24px;
+}
+.cookie-settings {
+  font: inherit;
+  border: 0;
+  background: none;
+  color: inherit;
+  padding: 0;
+  cursor: pointer;
+}
+@media (max-width: 1000px) {
+  .contact-strip span {
+    display: none;
+  }
+  .contact-strip > .wrap {
+    justify-content: space-between;
+  }
+}
+@media (max-width: 700px) {
+  .contact-strip > .wrap {
+    font-size: 11px;
+    gap: 12px;
+    min-height: 31px;
+  }
+  .contact-strip a {
+    white-space: nowrap;
+  }
+  .hero-image {
+    height: 320px;
+  }
+  .hero-image img {
+    object-position: 65% 55%;
+  }
+  .compact-enquiry {
+    padding: 24px 18px;
+    margin-inline: -4px;
+    scroll-margin-top: 115px;
+  }
+  .prose .compact-enquiry > h2 {
+    font-size: 26px;
+  }
+  .compact-enquiry .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .compact-enquiry .form-submit {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .compact-enquiry .mail-alternative {
+    overflow-wrap: anywhere;
+    gap: 9px;
+  }
+  .service-region {
+    font-size: 12px;
+  }
+}

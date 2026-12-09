@@ -1,0 +1,1183 @@
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+1
+
+Agency De Lille
+
+Uitgebreide masterprompt voor Claude
+
+Opdracht
+
+Los alle 27 problemen op in de bestaande Agency De Lille. Gebruik de gemelde online stand als
+startpunt. Controleer feiten in broncode, configuratie, productie en logboeken. Leg per punt eerst de
+feitelijke oorzaak vast. Implementeer daarna de kleinste oplossing die het hele probleem afdekt,
+werk de praktijktest af en bewaar bewijs zonder klantgegevens of geheimen. Neem een hoofdstuk
+pas als afgerond op wanneer het bijbehorende criterium aantoonbaar gehaald is.
+
+Volgorde en bevoegdheden
+
+Start met budget, contactcontrole en blokkades. Controleer vervolgens de merkaanvragen en
+PunchSite-bestellingen en bereid domeinondertekening, merkverzending en PunchSite-werving
+voor. Controleer herstelbaarheid en sessiecoördinatie voordat je productiegegevens aanpast of een
+nieuwe versie uitrolt. Rond onafhankelijk werk af terwijl je op toegang wacht. Werk in de bestaande
+privé Git repository, volg AGENTS.md en lees vóór Next.js wijzigingen de lokale versiehandleiding.
+
+Laat Brecht het resultaat vóór publicatie of uitrol beoordelen. Vraag expliciet akkoord voor echte
+betalingen, externe verzending, budgetverhogingen en betaalde diensten. Plan terugkerende taken
+uitsluitend volgens een afgesproken planning. Bewaar productiegegevens en het werk van andere
+sessies. Geef bij ontbrekende toegang het precieze account, de rol en de geblokkeerde test op.
+
+Inhoud
+
+1 t/m 3 Budget en blokkades
+
+4 t/m 6 Werkvoorraad en gegevens
+
+7 t/m 11 Koppelingen en meting
+
+12 t/m 13 Websites en bestellingen
+
+14 t/m 17 Vrijgave en organisatie
+
+18 t/m 26 Bedrijfszekerheid
+
+27 Betaalde opdrachten
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+2
+
+Budget en blokkades
+
+01. Budgetrem blokkeert ook kosteloos werk
+
+Diagnose
+
+Vergelijk per geblokkeerde taak het geraamde bedrag, de actieve reserveringen, de geboekte
+tokens en het gebruikte uurvenster. Controleer de twee gemelde blokkades tegen het beslislog
+voordat je de oorzaak vastlegt.
+
+Oplossing
+
+Splits kosteloze verwerking en betaalde calls. Laat iedere reservering een vaste sleutel, vervaltijd en
+status krijgen. Verreken werkelijke kosten één keer en hou onbekende kosten gereserveerd tot
+reconciliatie.
+
+Uitwerking binnen Agency De Lille
+
+Traceer de twee opdrachten op ‘wacht op budget’ naar hun beslislog, uurvenster en reservaties.
+Verklaar het verschil tussen USD 0,12 gemeld verbruik en de blokkades. Laat lokale stappen zonder
+AI kosten passeren. Handhaaf de bestaande limiet op werkelijk geprijsd verbruik plus tijdelijke
+reserveringen voor lopende betaalde calls, gebaseerd op model en maximale tokens. Reserveer
+atomair, verreken gemeten kosten zodra beschikbaar en ruim verlopen reserveringen aantoonbaar
+op. Behandel onbekende kosten conservatief en laat onbevestigde gebruiksrapporten niet als nul
+tellen. Behoud het uurplafond van USD 5 en maandplafond van USD 200 als ze bevestigd zijn. Test
+gelijktijdige calls, dubbele afrekening, timeouts, vensterwissel, gratis stappen en echte
+limietoverschrijding. Geef elk budgetbesluit een leesbare reden.
+
+Praktijktest
+
+Forceer twee gelijktijdige calls op de grens, een verlopen reservering, een crash na
+providerantwoord en een dubbel resultaat. Meet of gratis werk blijft doorgaan.
+
+Afgerond wanneer
+
+Het beslislog verklaart elke blokkade en het ingestelde plafond blijft afdwingbaar onder gelijktijdige
+belasting.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+3
+
+Budget en blokkades
+
+02. Contactcontrole zit vast aan de
+verzendschakelaar
+
+Diagnose
+
+Traceer voor een gekwalificeerde lead welke handler de verificatie plant en waarom introducties uit
+ook die handler stopt.
+
+Oplossing
+
+Geef verificatie eigen statussen voor te controleren, bevestigd, twijfel en ontbrekend. Bewaar land,
+bron en controledatum. Laat oude of tegenstrijdige gegevens opnieuw controleren vóór verzending.
+
+Uitwerking binnen Agency De Lille
+
+Maak een afzonderlijke taak die ook draait als introducties uitstaan. Controleer identiteit en
+rechtsvorm via de bevoegde bron, zoals KBO in België, en verifieer het algemene adres op de eigen
+website van het bedrijf. Bewaar bronlink, tijdstip, resultaat en reden bij twijfel. Gebruik voor andere
+landen een passende bron en controleer de nationale verzendregels afzonderlijk. Verwerk eerst de
+16 gemeld gekwalificeerde leads waar de bronnen beschikbaar zijn. Test met introducties uit dat
+contacten en concepten verschijnen en er nul berichten vertrekken. Controleer daarnaast dat
+omzetting naar verzending nog afmelding, beleid, goedkeuring en daglimiet afdwingt.
+
+Praktijktest
+
+Zet alle introducties uit. Verifieer een geldige testlead en voer ook een ontbrekend algemeen adres
+en een afwijkende bedrijfsnaam in.
+
+Afgerond wanneer
+
+Verificatie en concepten werken zelfstandig terwijl er bij uitgeschakelde introducties nul mails
+vertrekken.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+4
+
+Budget en blokkades
+
+03. Blokkades hebben geen bruikbare reden
+
+Diagnose
+
+Vergelijk dashboard, detailpagina en joblog voor de zeven gemelde blokkades en de mislukte
+opdracht. Zoek waar de reden verloren gaat.
+
+Oplossing
+
+Bewaar bij elke blokkade een foutcategorie, veilig bericht, tijdstip, eigenaar en mogelijke
+herstelactie. Toon de laatst bekende reden vanuit dezelfde opgeslagen status.
+
+Uitwerking binnen Agency De Lille
+
+Maak de redenen van de zeven gemelde blokkades en de mislukte opdracht zichtbaar in het
+bevoegde statusoverzicht. Toon reden, foutcategorie, laatste poging, eigenaar, volgende stap en
+waar passend een gecontroleerde retry. Gebruik dezelfde gegevensbron als de opdrachtstatus en
+filter geheimen uit foutmeldingen. Test tijdelijke fout, permanente fout en een herhaalde taak. Lever
+de concrete oorzaak per bestaande blokkade of vermeld welk log ontbreekt. B n Werkvoorraad en
+gegevens
+
+Praktijktest
+
+Dwing een ontbrekende koppeling, tijdelijk probleem en definitieve fout af. Test dat herhalen de
+oude poging bewaart en geen dubbel resultaat creëert.
+
+Afgerond wanneer
+
+Elke bestaande blokkade heeft een onderbouwde reden of een expliciete melding welk bewijs
+ontbreekt.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+5
+
+Werkvoorraad en gegevens
+
+04. Leads komen vrijwel uitsluitend bij
+GevelZorg terecht
+
+Diagnose
+
+Controleer merkconfiguraties, regio's, zoekopdrachten, kwalificatie en de laatste uitvoeringen per
+merk. Bepaal of nul leads door nul runs, filters of werkelijke resultaten komt.
+
+Oplossing
+
+Gebruik één herbruikbare zoekworkflow met eigen doelgroep en criteria per merk. Bewaar de relatie
+tussen onderneming en merk zodat één bedrijf kan passen bij meerdere merken zonder dubbel
+benaderd te worden.
+
+Uitwerking binnen Agency De Lille
+
+Voorzie zoekprofiel, doelgroep, kwalificatie en eigen wachtrij voor KeukensVoordeel,
+BadkamerVoordeel, BinnendeurenVoordeel, Ramen & Deuren Voordeel, SteigerDirect, PunchSite
+en IronDeal. Gebruik het bestaande profiel van elk merk en toets het aan het echte aanbod. Draai
+per merk één gecontroleerde ronde, toon herkomst en reden van kwalificatie en voer contacten door
+stap 2. Ontdubbel bestaande bedrijven en toon per merk de aantallen gevonden, gekwalificeerd en
+gecontroleerd. Een nulresultaat krijgt een verklaring. Toets ook de oorspronkelijke
+doelgroepvoorstellen. GevelZorg richt zich op syndici, renovatieaannemers en vastgoedbeheerders.
+Voor KeukensVoordeel bekijk je keukenplaatsers en ontwikkelaars. Voor BadkamerVoordeel bekijk
+je installateurs en badkamerrenoveerders. Voor BinnendeurenVoordeel bekijk je schrijnwerkers,
+interieuraannemers en projectbouwers. Voor Ramen & Deuren Voordeel bekijk je schrijnwerkers,
+renovatieaannemers en ontwikkelaars met buitenschrijnwerk. Voeg een merkgebonden
+introductieconcept en het juiste verzendadres toe.
+
+Praktijktest
+
+Voer voor elk merk een proefrun uit en doorloop een passende lead, een afwijzing en een bedrijf dat
+bij twee merken past.
+
+Afgerond wanneer
+
+De wachtrij en aantallen per merk zijn controleerbaar vanaf bron tot kwalificatie en contactverificatie.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+6
+
+Werkvoorraad en gegevens
+
+05. Lokaal onderzoek ontbreekt online
+
+Diagnose
+
+Inventariseer data en bestanden sinds 16 november met merk, bron, eigenaar, ouderdom en online
+tegenhanger. Geef vooraf zicht op botsende sleutels.
+
+Oplossing
+
+Maak een proefbatch met veldmapping, import-ID en een overzicht van toevoegen, samenvoegen
+en overslaan. Behoud nieuwere bevestigde waarden en registreer conflicten voor beoordeling.
+
+Uitwerking binnen Agency De Lille
+
+Inventariseer lokale leads, onderzoek, KBO gegevens en bijbehorende bronnen. Houd testdossiers
+buiten de import. Maak eerst een proefimport met veldmapping, aantallen, dubbels en conflicten per
+merk. Gebruik stabiele bronidentificaties en overschrijf geldige online gegevens alleen na een
+expliciete conflictkeuze. Controleer herstelbaarheid volgens punt 22. Voer een goedgekeurde import
+in kleine batches uit en bewijs dat een tweede run geen dubbels maakt. Toon steekproeven en een
+overzicht van ontbrekende of afgewezen rijen.
+
+Praktijktest
+
+Importeer een geautoriseerde proefbatch met een nieuwe rij, een dubbel, een conflict en een fout.
+Herhaal de batch en test herstel.
+
+Afgerond wanneer
+
+De aantallen sluiten aan, de herhaalde run voegt niets dubbel toe en elk afgewezen record heeft
+een controleerbare reden.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+7
+
+Werkvoorraad en gegevens
+
+06. Managers krijgen te weinig bruikbare
+werkvoorraad
+
+Diagnose
+
+Meet welke wachtrijen leeg zijn en welke door budget, werkuren, claimlimieten of ontbrekende
+toegang stilstaan.
+
+Oplossing
+
+Laat managers capaciteit sturen op passende taken, prioriteit en teamlimieten. Gebruik een
+exclusieve taakclaim met vervaltijd en een zichtbaar moment voor de volgende ronde.
+
+Uitwerking binnen Agency De Lille
+
+Controleer waarom medewerkers actief, reserve, geblokkeerd of zonder werk zijn. Meet wachttijd en
+afgerond werk per wachtrij. Maak het aantal rondes en gelijktijdige taken per team instelbaar binnen
+bestaande budgetten, werkuren en limieten. Geef managers werk op basis van beschikbare
+voorraad en capaciteit. Voorkom dat meerdere medewerkers tegelijk dezelfde taak claimen. Test
+met meerdere taken en een hervatting na onderbreking. Rapporteer het effect op doorlooptijd,
+wachtrij en kosten. De gemelde 3 van 91 is een uitgangsmeting, geen streefgetal. C n Koppelingen
+en meting
+
+Praktijktest
+
+Simuleer twee claims, een stilgevallen uitvoerder, lege voorraad en overschrijding van
+teamcapaciteit.
+
+Afgerond wanneer
+
+Werk stroomt door waar capaciteit bestaat. De reden waarom iemand reserve of geblokkeerd is, is
+navolgbaar.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+8
+
+Koppelingen en meting
+
+07. Google Ads staat los van de agency
+
+Diagnose
+
+Controleer account-ID, toegangsrol en campagneomgeving. Vergelijk de gemelde campagne en het
+budget met de accountinstellingen.
+
+Oplossing
+
+Voeg een uitleesbare koppeling toe per account, met datumbereik, valuta, campagne en
+conversiedefinitie. Label ontbrekende toegang of verouderde synchronisatie.
+
+Uitwerking binnen Agency De Lille
+
+Verifieer account, rechten en actieve GevelZorg campagne. Bouw eerst alleen lezen, met
+campagne, uitgaven, conversies, datum en valuta. Vergelijk dezelfde periode met Google Ads en
+bevestig welke conversies betrouwbaar zijn. Bereid beheerfuncties achter expliciete vrijgave voor.
+Bij ontbrekende API toegang lever je de exacte aanvraagstap en een bruikbare import uit een
+geautoriseerde export.
+
+Praktijktest
+
+Vergelijk een afgesloten periode met het platform. Test een ingetrokken recht en een importbestand
+als terugval.
+
+Afgerond wanneer
+
+Campagnegegevens zijn herleidbaar naar Google Ads en er zijn tijdens de proef geen campagne- of
+budgetwijzigingen.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+9
+
+Koppelingen en meting
+
+08. Facebook en Instagram missen een
+publicatieroute
+
+Diagnose
+
+Leg vast wie welke pagina of account beheert en welke bestaande berichten al ingepland staan.
+
+Oplossing
+
+Geef content een concept, revisie, goedkeuringsstatus en kanaalspecifieke preview. Bewaar na
+geautoriseerde publicatie de platformreferentie en voorkom dubbels.
+
+Uitwerking binnen Agency De Lille
+
+Inventariseer de juiste bedrijfspagina’s, Instagram accounts, advertentieaccounts, rollen en
+bestaande geplande posts. Controleer de actuele officiële vereisten per handeling. Bouw of herstel
+eerst de conceptworkflow met kanaal, beeld, tekst, meetlink en goedkeuringsstatus. Test preview en
+voorkom dubbel publiceren bij retries. Bereid bij ontbrekende toegang handmatige plaatsing via de
+platforminterface voor. Publicatie en betaalde advertenties vereisen akkoord.
+
+Praktijktest
+
+Test een concept met beeld en meetlink per kanaal. Simuleer een timeout na verzending en
+controleer eerst de platformstatus voor je opnieuw probeert.
+
+Afgerond wanneer
+
+Een goedgekeurd concept kan aantoonbaar via het gekozen kanaal worden verwerkt, of de
+ontbrekende platformrol is exact benoemd.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+10
+
+Koppelingen en meting
+
+09. Websiteaanvragen zijn niet aan herkomst
+te koppelen
+
+Diagnose
+
+Controleer per domein welke tags laden, of formulieren eigen bevestigingen hebben en wanneer het
+huidige systeem telt.
+
+Oplossing
+
+Gebruik een unieke aanvraag- of orderreferentie voor conversies, een aparte bron voor
+zoekstatistieken en een duidelijke categorie voor onbekende herkomst.
+
+Uitwerking binnen Agency De Lille
+
+Verifieer bestaande accounts en tags per domein. Gebruik Search Console voor zoekprestaties en
+indexatie. Meet met GA4 of het bestaande goedgekeurde systeem de geslaagde websiteaanvraag
+en bevestigde PunchSite betaling. Bewaar campagneherkomst waar toegestaan en registreer
+onbekende herkomst als onbekend. Stuur geen contactgegevens naar analysetools. Controleer
+toestemmingsgedrag, dubbele events en een gecontroleerde aanvraag per merk. Vergelijk de
+gemeten conversie met het echte dossier. Gebruik één overzicht voor de vijf oorspronkelijke merken
+en PunchSite met bron, medium, campagne en dossier- of betaalstatus. Test dat aanvragen werken
+bij geweigerde meetcookies.
+
+Praktijktest
+
+Test terugladen, dubbel formulier, geweigerde meetcookies en een betaalde testorder na
+bevestigde betaalstatus.
+
+Afgerond wanneer
+
+Aanvragen blijven bruikbaar zonder meettoestemming en de toegestane testconversie is één keer
+zichtbaar bij de verwachte bron.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+11
+
+Koppelingen en meting
+
+10. WhatsApp kan geen dossiers bereiken
+
+Diagnose
+
+Controleer welk zakelijk nummer, account en provider al beschikbaar is en hoe een team eigenaar
+van een gesprek wordt.
+
+Oplossing
+
+Bouw een wachtrij voor inkomende berichten, met uniek bericht-ID, dossierkoppeling en
+antwoordconcept. Gebruik gecontroleerde autorisatie voor uitgaande berichten.
+
+Uitwerking binnen Agency De Lille
+
+Inventariseer beschikbaar zakelijk account, telefoonnummer en goedgekeurde providers. Ontwerp
+een inboxkoppeling die berichten aan het juiste merk en dossier koppelt en dubbel aangeleverde
+berichten ontdubbelt. Maak antwoordconcepten en test inkomende en uitgaande verwerking met
+een beheerd testnummer. Verifieer de actuele platformvoorwaarden voor toestemming,
+berichtvensters en sjablonen. Activeer klantverkeer pas na akkoord.
+
+Praktijktest
+
+Gebruik een testnummer. Bied hetzelfde bericht twee keer aan en test een gesprek zonder
+bestaande klantkoppeling.
+
+Afgerond wanneer
+
+Berichten komen één keer bij het juiste team terecht en klantverkeer kan pas na vrijgave starten.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+12
+
+Koppelingen en meting
+
+11. YouTube mist een volledige
+productieketen
+
+Diagnose
+
+Inventariseer wat werkelijk bestaat voor zoeken, scripts, beeldrechten, renderen en kanaaltoegang.
+
+Oplossing
+
+Geef elke video een dossier met brononderzoek, versies, assetlicenties, script, voice-over,
+ondertitels, exportbestand en goedkeuring.
+
+Uitwerking binnen Agency De Lille
+
+Bouw één keten voor zoeken met officiële YouTube toegang, bronvermelding, origineel script, eigen
+of gelicentieerd beeld, stem, ondertitels, MP4 en metadata. Probeer Piper waar stemkwaliteit en
+licentie passen. Gebruik alleen de benodigde kanaalrechten. Lever één afspeelbare video, titel,
+beschrijving en thumbnailconcept op. Test na toestemming een privéupload. Bij ontbrekende
+toegang lever je de video uploadklaar op. D n Websites en bestellingen
+
+Praktijktest
+
+Maak een volledige proefvideo vanaf onderwerp tot MP4. Speel beeld, geluid en ondertitels af en
+voer bij verleende toegang een privéupload uit.
+
+Afgerond wanneer
+
+De video en metadata zijn klaar voor beoordeling. Alleen een werkelijk afgeronde upload telt als
+bewijs voor de koppeling.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+13
+
+Websites en bestellingen
+
+12. Merkaanvragen zijn nooit van begin tot
+eind bewezen
+
+Diagnose
+
+Controleer live formulierroute, transport, parser, merktoewijzing en antwoordconcept. Leg vast waar
+een gecontroleerde proef kan draaien.
+
+Oplossing
+
+Gebruik een herkenbare testreferentie en maak per transportstap zichtbaar of de aanvraag is
+geaccepteerd, verwerkt, doorgestuurd of mislukt.
+
+Uitwerking binnen Agency De Lille
+
+Inventariseer per site het actieve formulier en de route, waaronder de gemelde /api/aanvraag bij
+KeukensVoordeel. Test met gecontroleerde gegevens vanaf formulier via API of mailbox tot juiste
+merk, team, dossier en antwoordconcept. Zorg dat een dubbele inzending geen dubbel dossier
+oplevert en dat een mislukte verwerking zichtbaar en herstelbaar is. Leg per site omgeving, tijdstip
+en dossierreferentie vast. Als het live formulier naar externe ontvangers stuurt, gebruik een
+testomgeving of vraag gericht toestemming voor die stap. Test ten minste GevelZorg,
+KeukensVoordeel, BadkamerVoordeel, BinnendeurenVoordeel en Ramen & Deuren Voordeel.
+Controleer bij mailboxverwerking ook doorgestuurde berichten en reacties in hetzelfde gesprek. Laat
+onduidelijke aanvragen nakijken en gebruik de juiste merkstem in het antwoordconcept.
+
+Praktijktest
+
+Doorloop alle vijf oorspronkelijke merken. Test daarnaast een onvolledig formulier, dubbele
+inzending en downstream fout.
+
+Afgerond wanneer
+
+Per merk is een dossier met juiste team en antwoordconcept terug te vinden, met omgeving en
+tijdstip.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+14
+
+Websites en bestellingen
+
+13. PunchSite kan geen volledig bewezen
+bestelling tonen
+
+Diagnose
+
+Vergelijk de websiteversie, Mollie omgeving, studioversie en de koppeling tussen order, factuur en
+taak.
+
+Oplossing
+
+Laat orderstatus alleen vooruitgaan op geverifieerde betaalinformatie. Bewaar unieke sleutels per
+factuur, bevestiging en studiotaak. Geef uitzondering en herstelpad aan de medewerker.
+
+Uitwerking binnen Agency De Lille
+
+Traceer bestelknop, intake, Mollie betaling, webhook, bevestiging, factuur, studiotaak en oplevering
+aan dezelfde order. Gebruik Mollie testmodus en beheerde ontvangers. Controleer de betaalstatus
+bij Mollie en test succes, mislukking, annulering en een herhaald event. Bewijs dat er maximaal één
+factuur, bevestiging en studiotaak per bestelling ontstaan. Leg een eventuele echte productietest
+met precies bedrag en effecten vooraf aan Brecht voor. Werk ook websitecopy,
+productbeschrijvingen en herschrijven uit in de bestaande bestelroute. Hergebruik het werk uit de
+PunchSite sessie. Voorzie per dienst het klantresultaat, de intake, het prijsvoorstel,
+revisieafspraken, de verantwoordelijke en een voorbeeldoplevering. E n Vrijgave en
+organisatiestructuur
+
+Praktijktest
+
+Doorloop betaling, annulering, mislukking en opnieuw afgeleverd event in testmodus. Werk één site
+en één tekstproduct door tot bewijs van oplevering.
+
+Afgerond wanneer
+
+Dezelfde orderreferentie verbindt betaling, factuur, intake en oplevering zonder dubbele
+bijwerkingen.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+15
+
+Vrijgave en organisatie
+
+14. Domeinondertekening van e-mail is
+onbevestigd
+
+Diagnose
+
+Identificeer feitelijke verzendproviders en domeinen van de gemelde mailboxen. Lees
+gecontroleerde ontvangerheaders en vergelijk met DNS.
+
+Oplossing
+
+Bereid providergebonden DNS wijzigingen voor met huidige en voorgestelde waarde. Preserveer
+bestaande geldige verzendroutes en houd een herstelstap klaar.
+
+Uitwerking binnen Agency De Lille
+
+Bepaal wie werkelijk voor elk domein verzendt en controleer SPF, DKIM en DMARC. Bereid het
+juiste DKIM record en selectorgegevens voor bij provider en DNS beheerder. Vraag alleen de
+specifieke handeling die Brecht moet doen, zoals inloggen op admin.google.com wanneer Google
+Workspace de verzender is. Bevestig DNS publicatie en verifieer ondertekening en
+domeinafstemming in gecontroleerde testmails.
+
+Praktijktest
+
+Verstuur na geautoriseerde wijziging een gecontroleerde test per relevante verzendroute. Controleer
+ondertekening en domeinafstemming in de headers.
+
+Afgerond wanneer
+
+Per domein is de daadwerkelijke verzendroute gedocumenteerd en de resultaten zijn aantoonbaar.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+16
+
+Vrijgave en organisatie
+
+15. Introducties hebben per onderneming een
+beheerste vrijgave nodig
+
+Diagnose
+
+Controleer of de schakelaar alleen in het scherm zit, of ook in de verzendhandler wordt
+afgedwongen.
+
+Oplossing
+
+Handhaaf merk, limiet, verificatie, afmelding en goedkeuring vlak vóór verzending. Maak een pauze
+ingehouden werk zichtbaar en controleer opnieuw bij hervatting.
+
+Uitwerking binnen Agency De Lille
+
+Voorzie in het Postvak een afzonderlijke schakelaar en servermatig afgedwongen daglimiet per
+merk. Laat standaard uit. Leg een concreet voorstel per merk voor met doelgroep, afzender en
+daglimiet. Vereis de controles uit 2, 14 en 23 vóór vrijgave. Test parallelle verzending, retries,
+afmelding en pauzeren. Toon de gevolgen van een limietwijziging en zorg dat wachtende berichten
+de nieuwe instelling respecteren.
+
+Praktijktest
+
+Test gelijktijdige verzending op de laatste plaats binnen het dagmaximum en zet een merk uit terwijl
+taken wachten.
+
+Afgerond wanneer
+
+Een merk kan afzonderlijk aan of uit. Een herhaling, afmelding of wachtrij omzeilt de limiet nooit.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+17
+
+Vrijgave en organisatie
+
+16. PunchSite-werving wacht op een
+onduidelijke versiegoedkeuring
+
+Diagnose
+
+Vergelijk commit 78dd9b2, huidige productie en relevante latere wijzigingen.
+
+Oplossing
+
+Maak één controleerbaar voorstel met exacte versie, ontvangercriteria, template, afzender,
+daglimiet, conceptbewijs en rollback.
+
+Uitwerking binnen Agency De Lille
+
+Vergelijk 78dd9b2 met de huidige productieversie en huidig werk. Controleer wat al is uitgerold en
+welke template, afzender, doelgroep, afmeldingen, daglimiet en rollback van toepassing zijn. Test
+met beheerde ontvangers en leg de precieze versie en wijzigingsset aan Brecht voor. Vraag
+afzonderlijk akkoord voor uitrol en voor het daadwerkelijk starten van werving.
+
+Praktijktest
+
+Controleer een testcontact, een uitgesloten contact en een afmelding met interne ontvangers.
+
+Afgerond wanneer
+
+Brecht kan versie-uitrol en het starten van externe werving als twee afzonderlijke beslissingen
+beoordelen.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+18
+
+Vrijgave en organisatie
+
+17. Ventures, YouTube en aanbestedingsradar
+zijn niet afgebouwd
+
+Diagnose
+
+Inventariseer bewaard sessiewerk, routeboom, rollen en bestaande Ventures dossiers.
+
+Oplossing
+
+Maak YouTube navigeerbaar als eigen onderneming. Geef aanbestedingen bron-ID, deadline,
+matchreden, verantwoordelijke en mogelijkheid om te bewaren of af te wijzen.
+
+Uitwerking binnen Agency De Lille
+
+Verzamel bestaand werk uit de vastgelopen sessie. Richt YouTube in als eigen onderneming met
+taken, rollen, video-overzicht en kanaalinstellingen. Behoud Ventures dossiers en rechten. Geef de
+radar een eigen plek in de zijbalk, met relevante Belgische opdrachten, deadlines, officiële bronlinks
+en interne toewijzing. Ontdubbel aanbestedingen en verifieer een steekproef bij de bron. Test
+navigatie, toegangsrechten en bestaande Ventures functies. Toon in de radar ook opdrachtgever,
+regio, reden van de match en categorie. Begin met gevelrenovatie, gevelreiniging, betonherstel en
+restauratie. Maak bewaren, afwijzen en intern toewijzen mogelijk. F n Werkstation en
+bedrijfszekerheid
+
+Praktijktest
+
+Gebruik twee rollen en controleer een steekproef van aanbestedingen tegen de primaire publicatie,
+inclusief een dubbele publicatie.
+
+Afgerond wanneer
+
+YouTube en radar zijn bereikbaar, de resultaten zijn verifieerbaar en bestaande dossiers blijven
+bruikbaar.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+19
+
+Bedrijfszekerheid
+
+18. Lokaal RAM raakt op bij builds
+
+Diagnose
+
+Meet piekgebruik van normale test, build en actieve sessies. Controleer welke werkzaamheden
+online draaien.
+
+Oplossing
+
+Zet werk veilig weg, gebruik gerichte lokale tests en voer zware builds na elkaar of via bestaande CI
+uit. Leg een herhaalbare lichte werkwijze vast.
+
+Uitwerking binnen Agency De Lille
+
+Meet werkelijk RAM gebruik tijdens een normale build en bepaal welke processen het meeste
+geheugen nemen. Bewaar onafgewerkt werk voordat sessies sluiten. Gebruik maximaal drie
+sessies, gerichte tests en hoogstens één zware lokale build tegelijk als capaciteit dat vraagt.
+Gebruik een bestaande beschikbare CI omgeving voor volledige builds als dat binnen budget past.
+Controleer dat de online Agency blijft functioneren met de pc uit en documenteer welke
+ontwikkelstappen nog lokaal nodig zijn.
+
+Praktijktest
+
+Herhaal de lichte workflow en controleer de online agency via een andere omgeving zolang de
+ontwikkelcomputer offline is, zodra die test mogelijk is.
+
+Afgerond wanneer
+
+Ontwikkelwerk heeft een bruikbare herstelroute en de productieafhankelijkheid is feitelijk
+vastgesteld.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+20
+
+Bedrijfszekerheid
+
+19. Peppol-bestanden worden nog niet
+aantoonbaar afgeleverd
+
+Diagnose
+
+Controleer factuurtype, ondernemingsgegevens, gebruikte software en de werkelijk ondersteunde
+verzendstatussen. Laat toepasselijkheid verifiëren tegen officiële bronnen.
+
+Oplossing
+
+Gebruik een bevoegde bestaande provider waar mogelijk. Koppel afleverreferentie en foutstatus
+aan dezelfde definitieve factuur. Bied gecontroleerde handmatige verwerking als terugval.
+
+Uitwerking binnen Agency De Lille
+
+Verifieer de toepasselijke Belgische regels, uitzonderingen en ondernemingsgegevens bij officiële
+bronnen en stem twijfelpunten af met de boekhouder. Controleer of de bestaande Billit aansluiting of
+een andere reeds beschikbare provider Peppol kan verzorgen. Valideer de gestructureerde factuur,
+ontvanger-ID en afleverstatus. Bouw een wachtrij met foutmeldingen en herverwerking zonder
+dubbel factureren. Bewaar PDF en gestructureerd bestand bij dezelfde factuur. Test via een
+sandbox of geautoriseerde testontvanger en toon bewijs van afleverstatus. Bereid een
+gecontroleerde handmatige route via Billit voor zolang de koppeling ontbreekt. Vraag akkoord vóór
+een echte verzending of betaald abonnement.
+
+Praktijktest
+
+Valideer een representatieve testfactuur en test een onbereikbare ontvanger plus herverwerking.
+
+Afgerond wanneer
+
+Er is aflever- of sandboxbewijs voor de juiste ontvanger, met een apart overzicht van eventuele
+productieblokkades.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+21
+
+Bedrijfszekerheid
+
+20. Financiële totalen omvatten onvolledige
+bronnen
+
+Diagnose
+
+Leg per dashboardcijfer vast welke bronsystemen en documentstatussen meetellen. Vergelijk een
+afgesloten rapportperiode.
+
+Oplossing
+
+Maak onderscheiden totalen voor offertewaarde, facturen, creditnota's, ontvangen bedragen en
+advertentiekosten. Reconcilieer overlappende facturen op stabiele zakelijke sleutel.
+
+Uitwerking binnen Agency De Lille
+
+Importeer Billit en Google Ads via geautoriseerde koppeling of bestaande exports. Onderscheid
+offertes (inclusief Hydrofluxx), uitgereikte facturen, creditnota’s, betalingen en advertentie-uitgaven.
+Tel offertes afzonderlijk en ontdubbel PunchSite facturen die ook in Billit zitten. Maak bron, periode,
+valuta, btw-basis en synchronisatiestatus zichtbaar. Reconcileer dezelfde proefperiode met beide
+bronsystemen en verklaar elk verschil. Benoem ontbrekende bronnen expliciet.
+
+Praktijktest
+
+Gebruik een offerte, open factuur, betaalde factuur, creditnota en dubbele PunchSite factuur uit
+beide bronnen.
+
+Afgerond wanneer
+
+Elk totaal is navolgbaar tot de bron en verschillen zijn per periode expliciet verklaard.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+22
+
+Bedrijfszekerheid
+
+21. Stilstand wordt niet gemeld
+
+Diagnose
+
+Bepaal of de storing een onbereikbare website, falende datalaag of stilgevallen taakverwerking
+betrof.
+
+Oplossing
+
+Bereid onafhankelijke controles voor met incidentgroepering, vertraging vóór alarm, ontvanger en
+herstelmelding. Laat de status controleerbaar zonder klantgegevens.
+
+Uitwerking binnen Agency De Lille
+
+Bereid een controle buiten de applicatie voor die bereikbaarheid en een afgesproken signaal van de
+taakverwerking bewaakt. Gebruik een beheerde ontvanger. Groepeer herhaalde fouten per incident
+en voorzie zowel storingsmelding als herstelmelding. Simuleer uitval en herstel in een veilige
+omgeving. Leg controlefrequentie, drempel en ontvanger voor voordat je terugkerende monitoring
+activeert.
+
+Praktijktest
+
+Simuleer korte ruis, aanhoudende uitval en herstel in een testomgeving.
+
+Afgerond wanneer
+
+De aanhoudende storing levert één incidentmelding op en herstel levert één opvolgmelding op.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+23
+
+Bedrijfszekerheid
+
+22. De backup is niet aantoonbaar herstelbaar
+
+Diagnose
+
+Verifieer ‘voor-overstap’, werkelijke bewaring en beschikbare herstelmethoden bij Neon.
+
+Oplossing
+
+Maak een herstelprocedure met bevoegdheden, bewaartermijn, herstelpunt en controle van
+integriteit. Stel planning en kosten expliciet voor.
+
+Uitwerking binnen Agency De Lille
+
+Verifieer of de Neon back-up ‘voor-overstap’ bestaat en welke herstelperiode daadwerkelijk
+beschikbaar is. Behandel een branch, export en point-in-time herstel volgens hun eigen
+mogelijkheden. Stel dagelijkse of wekelijkse bewaring voor op basis van aanvaardbaar
+gegevensverlies, hersteltijd en bestaande kosten. Test herstel naar een geïsoleerde omgeving en
+controleer aantallen, structuur en een steekproef. Bewaar back-ups met beperkte toegang en
+activeer de afgesproken planning na akkoord.
+
+Praktijktest
+
+Herstel een recente kopie in een geïsoleerde omgeving. Vergelijk tabellen, aantallen en enkele
+representatieve relaties.
+
+Afgerond wanneer
+
+Het herstelverslag toont meetbare hersteltijd, gegevensverliesvenster en verificatie van het
+resultaat.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+24
+
+Bedrijfszekerheid
+
+23. Wervingsmails en afmeldingen zijn
+onvoldoende gecontroleerd
+
+Diagnose
+
+Controleer per markt, ontvangerstype en kanaal of verzending is toegestaan. Leg de officiële bron
+en templateversie vast.
+
+Oplossing
+
+Maak afmelding eenvoudig en blijvend. Zorg dat imports, nieuwe campagnes en retries de blokkade
+respecteren. Voorzie de vereiste afzender- en bedrijfsgegevens.
+
+Uitwerking binnen Agency De Lille
+
+Verifieer voor België en Nederland per type ontvanger en kanaal welke regels op directe marketing
+gelden. Controleer specifiek de Nederlandse PunchSite template en leg de relevante officiële
+bronnen vast. Voorzie correcte afzenderidentiteit, bedrijfsgegevens en werkende afmeldroute. Laat
+blijvende afmeldingen doorwerken over wachtrijen, imports en retries waar relevant. Test met een
+beheerde ontvanger, meld af en bewijs dat een nieuwe import of geplande taak geen verzending
+meer veroorzaakt. Geef alleen vrij als de toepasselijkheid en onderbouwing zijn bevestigd.
+
+Praktijktest
+
+Meld een testontvanger af en probeer die opnieuw te importeren, in te plannen en via een retry te
+verwerken.
+
+Afgerond wanneer
+
+De ontvanger blijft geblokkeerd en een medewerker kan de onderbouwing van de gekozen
+doelgroep en template raadplegen.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+25
+
+Bedrijfszekerheid
+
+24. Schermen tonen oude limieten en
+werkuren
+
+Diagnose
+
+Zoek waar bekende teksten hard gecodeerd zijn. Vergelijk alle verschillen met de instellingen die de
+runtime daadwerkelijk toepast.
+
+Oplossing
+
+Gebruik één bron van waarheid voor bedragen, vensters en werkuren. Maak ontbrekende
+configuratie zichtbaar en gebruik de juiste lokale tijdzone voor weergave.
+
+Uitwerking binnen Agency De Lille
+
+Zoek naar ‘dagplafond USD 4’, oude werkuren en andere labels die van actuele instellingen
+afwijken. Laat het scherm bevestigde limieten en werkuren uit dezelfde configuratie ophalen als de
+uitvoeringslogica, met juiste valuta, uurvenster en tijdzone. Wijzig beleidswaarden alleen na
+akkoord. Test dat het scherm en uitvoeringsgedrag overeenkomen na een configuratiewijziging.
+
+Praktijktest
+
+Verander een testinstelling en controleer scherm, taakbesluit en presentatie rond dagwisseling.
+
+Afgerond wanneer
+
+Weergave komt overeen met de server, zonder stilzwijgende beleidswijziging.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+26
+
+Bedrijfszekerheid
+
+25. Oude testmappen verhogen het risico op
+onbedoelde uitrol
+
+Diagnose
+
+Breng per map bron, eigenaar, afhankelijkheid, Git-status en opname in de build in beeld.
+
+Oplossing
+
+Maak een voorstel voor bewaren, uitsluiten of verplaatsen. Houd actieve wijzigingen bij de eigenaar
+en vraag akkoord op exacte paden vóór verwijdering.
+
+Uitwerking binnen Agency De Lille
+
+Inventariseer oude testmappen, gegenereerde bestanden, onafgewerkt werk en bijbehorende
+eigenaars. Controleer Git status en afhankelijkheden. Bereid een overzicht voor met pad, functie,
+risico en voorgestelde verplaatsing of uitsluiting uit de build. Bewaar lopend werk en verifieer dat
+bouw en tests slagen. Verwijder of verplaats oude bestanden pas na akkoord op de lijst.
+
+Praktijktest
+
+Vergelijk build- en testresultaten met een proef waarin kandidaatbestanden geïsoleerd zijn.
+
+Afgerond wanneer
+
+De opruimlijst is controleerbaar en een proefbuild bewijst welke bestanden veilig buiten de uitrol
+blijven.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+27
+
+Bedrijfszekerheid
+
+26. Parallelle sessies raken dezelfde
+bestanden
+
+Diagnose
+
+Inventariseer maximaal drie actieve werkstromen en teken afhankelijkheden voor gedeelde
+configuratie, schema en releases uit.
+
+Oplossing
+
+Gebruik aparte worktrees of branches wanneer beschikbaar. Reserveer gedeelde wijzigingen bij
+één eigenaar en archiveer voortgang voordat extra sessies pauzeren.
+
+Uitwerking binnen Agency De Lille
+
+Inventariseer actieve sessies en deel ze op in maximaal drie werkstromen. Wijs per stroom een
+verantwoordelijke, scope en zo mogelijk eigen worktree of branch toe. Coördineer wijzigingen aan
+gedeelde bestanden, database en uitrol. Archiveer voortgang van extra sessies voordat ze worden
+gepauzeerd. Laat vóór samenvoeging één integratietest draaien en toon welke sessie welk
+onderdeel beheert. G n Betaalde online opdrachten
+
+Praktijktest
+
+Doorloop twee onafhankelijke wijzigingen en één gedeelde wijziging tot een geïntegreerde testbuild.
+
+Afgerond wanneer
+
+Per onderdeel is een eigenaar bekend en de geïntegreerde kandidaat bevat uitsluitend bedoelde
+wijzigingen.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+28
+
+Betaalde opdrachten
+
+27. Betaalde online opdrachten missen een
+uitvoerbaar aanbod
+
+Diagnose
+
+Controleer welke dienst nu met bestaande middelen van verkoop tot afronding kan worden
+uitgevoerd. Controleer kosten en capaciteit.
+
+Oplossing
+
+Definieer klantresultaat, scope, intake, prijsbasis, revisie, betaalmoment, verantwoordelijke en
+acceptatiecriteria voor één concreet aanbod.
+
+Uitwerking binnen Agency De Lille
+
+Maak een commercieel overzicht voor de vijf oorspronkelijke merken en PunchSite met klantvraag,
+resultaat, inkomsten, uitvoeringskosten, verantwoordelijke, status en volgende stap. Beoordeel
+nieuwe opdrachten op vraag, vaardigheden, marge, oplevertijd, afhankelijkheden en betaalwijze.
+Werk één aanbod volledig uit, bijvoorbeeld een PunchSite website met websitecopy als optie. Test
+een voorbeeldopdracht vanaf kwalificatie en prijsvoorstel tot uitvoering en oplevering. Toon waar
+Brecht een beslissing moet nemen.
+
+Praktijktest
+
+Test een voorbeeldorder met een wijzigingsverzoek, interne overdracht en oplevercontrole.
+
+Afgerond wanneer
+
+Eén concreet aanbod heeft een aantoonbare commerciële en operationele flow met zichtbare
+beslismomenten.
+
+
+----
+
+
+Agency De Lille  |  Masterprompt voor Claude
+
+29
+
+Oplevering aan Brecht
+
+Lever één overzicht met 27 genummerde rijen. Geef per punt de oorspronkelijke oorzaak, wijziging,
+testomgeving, resultaat, bewijsreferentie, eigenaar en resterende beslissing. Gebruik de statussen
+klaar voor controle, getest in testomgeving, geverifieerd op productie of geblokkeerd. Onderbouw
+een live resultaat met een gecontroleerde test of waarneming uit de productieomgeving.
+
+Voeg per wijziging die productie raakt de herstelhandeling, bevoegde uitvoerder en controle na
+herstel toe. Bundel de handelingen die Brecht zelf moet doen en vermeld bij elke uitgave het
+bedrag. Begin nu met punt 1, 2 en 3 en ga door met alle onafhankelijke onderdelen.
+

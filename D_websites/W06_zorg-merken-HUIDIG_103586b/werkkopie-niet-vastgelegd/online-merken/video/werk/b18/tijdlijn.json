@@ -1,0 +1,30 @@
+{
+ "id": "b18",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.567981859410431,
+   "toon": "Tijd voor een\nnieuwe website?",
+   "beeld": "laptop:oud-laptop"
+  },
+  {
+   "van": 2.1179818594104307,
+   "tot": 3.7470068027210885,
+   "toon": "Zo kan hij er\nvandaag uitzien.",
+   "beeld": "laptop:hotel-laptop|gsm:hotel-gsm"
+  },
+  {
+   "van": 4.297006802721088,
+   "tot": 7.6775056689342405,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 8.22750566893424,
+   "tot": 9.738934240362811,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

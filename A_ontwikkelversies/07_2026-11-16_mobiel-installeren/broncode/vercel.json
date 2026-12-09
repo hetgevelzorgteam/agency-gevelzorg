@@ -1,0 +1,1 @@
+{ "framework": "nextjs", "regions": ["fra1"], "crons": [{"path":"/api/cron/commercial","schedule":"0 7 * * *"}] }

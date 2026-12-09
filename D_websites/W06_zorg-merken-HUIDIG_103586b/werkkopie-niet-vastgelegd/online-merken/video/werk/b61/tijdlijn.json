@@ -1,0 +1,30 @@
+{
+ "id": "b61",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.074784580498866,
+   "toon": "Kwaliteit hoeft\nniet duur te zijn.",
+   "beeld": "laptop:badkamervoordeel-laptop|gsm:badkamervoordeel-gsm"
+  },
+  {
+   "van": 2.624784580498866,
+   "tot": 5.883877551020408,
+   "toon": "Vaste prijs, 2 correctierondes,\nwerkt op gsm.",
+   "beeld": "rondes"
+  },
+  {
+   "van": 6.433877551020408,
+   "tot": 9.888390022675736,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.438390022675737,
+   "tot": 11.919569160997732,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

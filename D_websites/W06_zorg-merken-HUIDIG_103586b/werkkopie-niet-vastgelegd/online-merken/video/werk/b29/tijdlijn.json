@@ -1,0 +1,30 @@
+{
+ "id": "b29",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.857641723356009,
+   "toon": "Niet naar uw zin?\nTwee correctierondes inbegrepen.",
+   "beeld": "correctie"
+  },
+  {
+   "van": 4.407641723356009,
+   "tot": 6.291995464852608,
+   "toon": "Pas na uw akkoord\ngaat hij online.",
+   "beeld": "laptop:bakker-laptop|gsm:bakker-gsm"
+  },
+  {
+   "van": 6.841995464852608,
+   "tot": 10.148163265306122,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.698163265306123,
+   "tot": 12.075260770975056,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

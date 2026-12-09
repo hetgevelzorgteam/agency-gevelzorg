@@ -1,0 +1,14 @@
+.env*
+!.env.example
+node_modules/
+.next/
+.next-e2e/
+.next-studio-test/
+.agency-data/
+.workflow/
+.vercel/
+playwright-report/
+test-results/
+*.tsbuildinfo
+/.swc
+.workflow-data/

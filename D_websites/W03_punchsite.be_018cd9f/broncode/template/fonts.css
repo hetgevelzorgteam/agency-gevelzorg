@@ -1,0 +1,15 @@
+/* Zelf gehoste open-source lettertypes (SIL Open Font License, via Fontsource). Geen externe verbinding, geen cookies. */
+@font-face{font-family:"Inter";font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:800;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/playfair-display-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:700;font-style:normal;font-display:swap;src:url(/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:800;font-style:normal;font-display:swap;src:url(/fonts/barlow-condensed-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-style:normal;font-display:swap;src:url(/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.font-elegant h1,.font-elegant h2,.font-elegant .sr-style b{font-family:"Playfair Display",Georgia,serif;font-weight:500;letter-spacing:-.01em}
+.font-industrial h1,.font-industrial h2,.font-industrial h3,.font-industrial .sh-price,.font-industrial .sh-from{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;letter-spacing:0;text-transform:uppercase}
+.font-industrial h1{font-size:clamp(38px,5.2vw,66px);line-height:1}
+.font-modern h1,.font-modern h2{font-family:"Space Grotesk","Segoe UI",Arial,sans-serif;font-weight:700;letter-spacing:-.03em}

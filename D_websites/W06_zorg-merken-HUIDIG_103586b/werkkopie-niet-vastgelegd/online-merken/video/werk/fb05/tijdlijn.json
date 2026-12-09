@@ -1,0 +1,48 @@
+{
+ "id": "fb05",
+ "duur": 28.27,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.1511564625850337,
+   "toon": "Zo bestelt u uw website\nin drie stappen.",
+   "beeld": "haak"
+  },
+  {
+   "van": 3.7011564625850335,
+   "tot": 7.132494331065759,
+   "toon": "1. Kies Basic, Professional of Ultra.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 7.682494331065759,
+   "tot": 12.012471655328797,
+   "toon": "2. Beschrijf uw zaak\nen stuur foto's en logo door.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 12.562471655328796,
+   "tot": 17.67956916099773,
+   "toon": "3. Bestel en betaal online.\nVoorbeeld en 2 correctierondes.",
+   "beeld": "bestel"
+  },
+  {
+   "van": 18.22956916099773,
+   "tot": 21.52362811791383,
+   "toon": "Wij bouwen. U keurt goed,\nmet twee correctierondes.",
+   "beeld": "keur"
+  },
+  {
+   "van": 22.07362811791383,
+   "tot": 24.26922902494331,
+   "toon": "Na uw akkoord\ngaat uw website online.",
+   "beeld": "online"
+  },
+  {
+   "van": 24.81922902494331,
+   "tot": 26.070068027210887,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

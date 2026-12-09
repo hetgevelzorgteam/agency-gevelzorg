@@ -1,0 +1,30 @@
+{
+ "id": "b12",
+ "duur": 16.118,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.678140589569161,
+   "toon": "Gevel of schilderwerk?\nLaat uw werk spreken.",
+   "beeld": "laptop:gevelzorg-laptop|gsm:gevelzorg-gsm"
+  },
+  {
+   "van": 4.228140589569161,
+   "tot": 7.815578231292518,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:gevelzorg-gsm|laptop:gevelzorg-laptop"
+  },
+  {
+   "van": 8.365578231292517,
+   "tot": 11.707981859410431,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 12.257981859410432,
+   "tot": 13.918299319727891,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

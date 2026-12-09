@@ -1,0 +1,30 @@
+{
+ "id": "b46",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.2546031746031745,
+   "toon": "IronDeal,\neen eigen merk.",
+   "beeld": "laptop:irondeal-laptop"
+  },
+  {
+   "van": 2.8046031746031748,
+   "tot": 5.017755102040816,
+   "toon": "Zo'n website\nook voor uw zaak?",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 5.567755102040817,
+   "tot": 8.896326530612246,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.446326530612247,
+   "tot": 10.872494331065761,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

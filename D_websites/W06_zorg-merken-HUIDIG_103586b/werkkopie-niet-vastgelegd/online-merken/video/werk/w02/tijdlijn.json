@@ -1,0 +1,48 @@
+{
+ "id": "w02",
+ "duur": 27.481,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.56453514739229,
+   "toon": "Zo ziet een professionele\nwebsite eruit.",
+   "beeld": "laptop:keukensvoordeel-laptop"
+  },
+  {
+   "van": 3.1145351473922904,
+   "tot": 5.838888888888889,
+   "toon": "Strak op de laptop,\nvlot op elke gsm.",
+   "beeld": "gsm:badkamervoordeel-gsm"
+  },
+  {
+   "van": 6.388888888888889,
+   "tot": 11.063900226757369,
+   "toon": "Ultra: tot 35 pagina's,\n3D animatie inbegrepen.",
+   "beeld": "laptop:punchsite-websites-laptop"
+  },
+  {
+   "van": 11.61390022675737,
+   "tot": 16.999478458049886,
+   "toon": "Een bewegende film zoals deze?\n€49 extra, bij elk pakket.",
+   "beeld": "film:punchsite-filmdemo"
+  },
+  {
+   "van": 17.549478458049887,
+   "tot": 20.0756462585034,
+   "toon": "Bestellen en betalen\nonline op punchsite.be.",
+   "beeld": "formulier:bestelformulier-laptop"
+  },
+  {
+   "van": 20.6256462585034,
+   "tot": 23.49222222222222,
+   "toon": "Daarna uw voorbeeld,\nmet twee correctierondes.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 24.04222222222222,
+   "tot": 25.280725623582764,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "b02",
+ "duur": 15.892,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.544489795918367,
+   "toon": "Restaurant of bistro?\nToon wat u serveert.",
+   "beeld": "laptop:restaurant-laptop|gsm:restaurant-gsm"
+  },
+  {
+   "van": 4.094489795918367,
+   "tot": 7.8028344671201815,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:restaurant-gsm|laptop:restaurant-laptop"
+  },
+  {
+   "van": 8.352834467120182,
+   "tot": 11.733469387755102,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 12.283469387755103,
+   "tot": 13.692131519274378,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

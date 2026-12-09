@@ -1,0 +1,30 @@
+{
+ "id": "s06f",
+ "duur": 20.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.476734693877551,
+   "toon": "KeukensVoordeel,\neen eigen merk.",
+   "beeld": "laptop:keukensvoordeel-laptop"
+  },
+  {
+   "van": 3.0267346938775512,
+   "tot": 5.992267573696145,
+   "toon": "Mooie beelden, duidelijke tekst,\nvlot op de gsm.",
+   "beeld": "gsm:keukensvoordeel-gsm"
+  },
+  {
+   "van": 6.5422675736961455,
+   "tot": 11.28734693877551,
+   "toon": "Ultra: tot 35 pagina's,\n3D animatie inbegrepen.",
+   "beeld": "ultra3d"
+  },
+  {
+   "van": 11.83734693877551,
+   "tot": 13.189138321995465,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "b06",
+ "duur": 16.156,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.8401814058956916,
+   "toon": "Zakelijke dienst?\nStraal vertrouwen uit.",
+   "beeld": "laptop:boekhouder-laptop|gsm:boekhouder-gsm"
+  },
+  {
+   "van": 4.390181405895691,
+   "tot": 7.994263038548753,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:boekhouder-gsm|laptop:boekhouder-laptop"
+  },
+  {
+   "van": 8.544263038548753,
+   "tot": 11.928344671201813,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 12.478344671201814,
+   "tot": 13.956349206349206,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "ig01",
+ "duur": 18.535,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.570748299319728,
+   "toon": "Een website die beweegt.",
+   "beeld": "ultra3d"
+  },
+  {
+   "van": 2.120748299319728,
+   "tot": 5.346009070294785,
+   "toon": "Bij Ultra zit 3D animatie\ngratis inbegrepen.",
+   "beeld": "ultra3d"
+  },
+  {
+   "van": 5.8960090702947845,
+   "tot": 10.663854875283446,
+   "toon": "Tot 35 pagina's\nvoor €299 excl. btw.",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.213854875283445,
+   "tot": 14.607551020408161,
+   "toon": "Bij Basic en Professional:\n3D voor €50 extra.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 15.157551020408162,
+   "tot": 16.334648526077096,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

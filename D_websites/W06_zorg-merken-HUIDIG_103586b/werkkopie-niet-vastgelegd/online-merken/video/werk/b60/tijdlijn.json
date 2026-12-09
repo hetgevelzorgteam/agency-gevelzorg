@@ -1,0 +1,30 @@
+{
+ "id": "b60",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.9100226757369616,
+   "toon": "Kijk eens hoe strak\ndit eruitziet.",
+   "beeld": "laptop:hotel-laptop|laptop:kapper-laptop|laptop:restaurant-laptop"
+  },
+  {
+   "van": 2.4600226757369614,
+   "tot": 4.228412698412699,
+   "toon": "Zo kan uw website\ner ook uitzien.",
+   "beeld": "gsm:nagels-gsm|gsm:praktijk-gsm"
+  },
+  {
+   "van": 4.778412698412698,
+   "tot": 8.19814058956916,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 8.74814058956916,
+   "tot": 10.114444444444445,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

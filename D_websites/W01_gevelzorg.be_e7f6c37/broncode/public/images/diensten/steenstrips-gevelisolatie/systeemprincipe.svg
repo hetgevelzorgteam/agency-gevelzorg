@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<rect width="1280" height="900" fill="#eee7da"/>
+<g font-family="Arial,sans-serif" fill="#263e4c"><text x="80" y="88" font-size="20">Vandersanden E Board</text><text x="80" y="143" font-size="37">Isolatie en baksteenuitstraling</text><text x="80" y="181" font-size="21">Een samenhangende gevelopbouw</text></g>
+<g transform="translate(100 270)">
+<path d="M0 40 280 0 280 410 0 450Z" fill="#aa9f8d"/><path d="m280 0 28 20v410l-28-20Z" fill="#8c8275"/>
+<g stroke="#d1c9ba" stroke-width="3"><path d="m0 120 280-40M0 200l280-40M0 280l280-40M0 360l280-40"/><path d="M80 28v80m115-98v80M30 196v80m140-100v80M80 348v80m115-100v80"/></g>
+<path d="m330 40 250-36 22 19v410l-22-19-250 36Z" fill="#878f90"/><path d="m330 40 250-36v410l-250 36Z" fill="#b5bbba"/>
+<g stroke="#959e9e" stroke-width="3"><path d="m330 120 250-36m-250 112 250-36m-250 112 250-36m-250 112 250-36"/></g>
+<g fill="#e5e6df" stroke="#6b7c80" stroke-width="3"><ellipse cx="390" cy="132" rx="12" ry="14"/><ellipse cx="520" cy="112" rx="12" ry="14"/><ellipse cx="390" cy="340" rx="12" ry="14"/><ellipse cx="520" cy="320" rx="12" ry="14"/></g>
+<path d="m650 40 280-40v410l-280 40Z" fill="#d9c3a7"/>
+<g fill="#a97254" stroke="#d9c3a7" stroke-width="7"><path d="m650 40 130-19v66l-130 19Zm130-19 150-21v66L780 87ZM650 110l70-10v65l-70 10Zm70-10 140-20v65l-140 20Zm140-20 70-10v65l-70 10ZM650 180l130-19v66l-130 19Zm130-19 150-21v66l-150 21ZM650 250l70-10v65l-70 10Zm70-10 140-20v65l-140 20Zm140-20 70-10v65l-70 10ZM650 320l130-19v66l-130 19Zm130-19 150-21v66l-150 21ZM650 390l70-10v60l-70 10Zm70-10 140-20v60l-140 20Zm140-20 70-10v60l-70 10Z"/></g>
+</g>
+<g font-family="Arial,sans-serif" fill="#263e4c" font-size="20"><text x="100" y="780">Bestaande gevel</text><text x="420" y="780">E Board isolatiepanelen</text><text x="790" y="780">Vandersanden steenstrips</text><text x="100" y="824" font-size="17">Systeemlijm, mechanische bevestiging en aansluitdetails horen bij de gekozen opbouw.</text><text x="100" y="859" font-size="16" fill="#596b71">Principeillustratie. Geen projectfoto of uitvoeringstekening. De fabrikantvoorschriften zijn bepalend.</text></g>
+</svg>

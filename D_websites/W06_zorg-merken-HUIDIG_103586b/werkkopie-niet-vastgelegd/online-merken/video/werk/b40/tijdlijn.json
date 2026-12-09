@@ -1,0 +1,30 @@
+{
+ "id": "b40",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.749750566893424,
+   "toon": "Wat krijgt u\nvoor €175?",
+   "beeld": "laptop:bakker-laptop|gsm:bakker-gsm"
+  },
+  {
+   "van": 3.299750566893424,
+   "tot": 6.994308390022676,
+   "toon": "4 pagina's met teksten,\ncontactformulier, werkt op gsm.",
+   "beeld": "gsm:kapper-gsm|laptop:kapper-laptop"
+  },
+  {
+   "van": 7.5443083900226755,
+   "tot": 10.876371882086168,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.426371882086167,
+   "tot": 12.904421768707483,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

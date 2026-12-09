@@ -1,0 +1,30 @@
+{
+ "id": "b05",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.5979591836734692,
+   "toon": "Kinesist of praktijk?\nRustig en duidelijk online.",
+   "beeld": "laptop:praktijk-laptop|gsm:praktijk-gsm"
+  },
+  {
+   "van": 4.1479591836734695,
+   "tot": 7.723469387755102,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:praktijk-gsm|laptop:praktijk-laptop"
+  },
+  {
+   "van": 8.273469387755103,
+   "tot": 11.462494331065761,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 12.01249433106576,
+   "tot": 13.348004535147393,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

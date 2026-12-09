@@ -1,0 +1,17 @@
+1
+00:00:00,300 --> 00:00:04,655
+Haast? Met spoed: eerste voorbeeld
+binnen 1 werkdag, €39.
+
+2
+00:00:04,705 --> 00:00:06,878
+Gewoon aan te vinken
+bij het bestellen.
+
+3
+00:00:06,928 --> 00:00:10,826
+Vanaf €175 excl. btw
+
+4
+00:00:10,876 --> 00:00:15,400
+Bestel op punchsite.be

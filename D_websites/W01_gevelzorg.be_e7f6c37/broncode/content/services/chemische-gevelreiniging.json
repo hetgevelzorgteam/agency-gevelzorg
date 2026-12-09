@@ -1,0 +1,54 @@
+{
+  "title": "Chemische gevelreiniging",
+  "eyebrow": "Gerichte behandeling van vervuiling",
+  "description": "Chemische gevelreiniging voor geschikte ondergronden. GevelZorg beoordeelt vervuiling, productkeuze, bescherming en naspoeling voor uw gevel.",
+  "intro": "Bepaalde gevelvervuiling vraagt een gerichte productbehandeling. We bekijken welk reinigingsmiddel bij steen en voegen past en hoe omliggende materialen worden beschermd, met een realistische verwachting van het resultaat.",
+  "sections": [
+    {
+      "heading": "De vervuiling bepaalt de vraag",
+      "text": "Niet elke aanslag reageert op dezelfde behandeling. Eerdere verflagen, uitbloeiingen en materiaalgevoeligheid kunnen de keuze begrenzen. We bespreken welke vervuiling aangepakt moet worden en welk effect realistisch te beoordelen is."
+    },
+    {
+      "heading": "Geschiktheid vóór toepassing",
+      "text": "Een middel moet passen bij de steen, mortel en eventuele bestaande afwerking. Ramen, metaal, beplanting en andere oppervlakken in de omgeving kunnen bijkomende bescherming vragen. Een proefvlak kan helpen om de materiaalreactie te beoordelen."
+    },
+    {
+      "heading": "Verwerking met duidelijke afspraken",
+      "text": "Dosering, contacttijd, naspoeling en de verwerking van resten volgen de gekozen aanpak en productvoorwaarden. Afvoer of opvang van reinigingswater maakt waar nodig deel uit van de voorbereiding. Er wordt niet uitgegaan van één product voor elke gevel."
+    },
+    {
+      "heading": "Wat bepaalt de offerte?",
+      "text": "Ondergrond, vervuilingsgraad, oppervlak, beschermingsmaatregelen en toegang tellen mee. Mogelijk is een combinatie met een andere reinigingstechniek aangewezen. Een definitieve methode wordt pas vastgelegd na voldoende informatie of beoordeling ter plaatse."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kan chemische reiniging elke vlek verwijderen?",
+      "answer": "Dat kunnen we niet beloven. De aard en diepte van de vervuiling en de gevoeligheid van het materiaal begrenzen het resultaat."
+    },
+    {
+      "question": "Kan de behandeling rond ramen en groen gebeuren?",
+      "answer": "Dat vraagt passende afscherming en een beoordeling van het middel en de verwerking. Vermeld gevoelige aangrenzende zones bij de aanvraag."
+    }
+  ],
+  "related": [
+    "gevelreiniging-impregnatie",
+    "stoomreiniging",
+    "decaperen"
+  ],
+  "image": "/images/diensten/chemische-gevelreiniging/resultaat.webp",
+  "imageAlt": "Bakstenen gevels met verzorgde raamdetails in Brugge",
+  "imageCaption": "Gevelbeeld in Brugge. De foto documenteert geen chemische behandeling.",
+  "imageLayout": "panorama",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "gallery": [],
+  "highlights": [
+    "Gerichte productkeuze",
+    "Omgeving beschermen",
+    "Passende verwerking"
+  ],
+  "contactTitle": "Een specifieke aanslag of verkleuring aanpakken?",
+  "contactText": "Toon waar de vervuiling zit en vermeld eerdere behandelingen. Een goed beeld van de ondergrond helpt bij de voorbereiding.",
+  "contactLabel": "Bespreek uw gevelvervuiling"
+}

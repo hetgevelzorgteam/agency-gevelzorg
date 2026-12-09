@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420"><defs><linearGradient id="ka" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2b07f"/><stop offset="1" stop-color="#b8743f"/></linearGradient></defs>
+<rect width="1200" height="420" fill="#faf6f1"/>
+<g transform="translate(60 30)">
+<circle cx="180" cy="180" r="172" fill="none" stroke="url(#ka)" stroke-width="6"/>
+<circle cx="180" cy="180" r="152" fill="none" stroke="url(#ka)" stroke-width="2" opacity=".6"/>
+<path d="M150 70 h60 l26 52 h-112 z" fill="url(#ka)"/><path d="M180 40 v30" stroke="url(#ka)" stroke-width="8"/>
+<path d="M100 190 L270 190 L245 230 L75 230 Z" fill="url(#ka)"/>
+<path d="M75 230 h170 v42 h-170z" fill="#24160f" opacity=".9"/><path d="M245 230 l25 -40 v42 l-25 40z" fill="#24160f" opacity=".7"/>
+<path d="M105 251 h45 M175 251 h45" stroke="url(#ka)" stroke-width="5" stroke-linecap="round"/>
+<text x="180" y="318" font-family="Playfair Display, Georgia, serif" font-size="30" font-weight="700" fill="url(#ka)" text-anchor="middle" letter-spacing="8">K · V</text></g>
+<text x="470" y="210" font-family="Playfair Display, Georgia, serif" font-size="118" font-weight="700" fill="#24160f">Keukens</text>
+<text x="476" y="290" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="44" font-weight="600" fill="url(#ka)" letter-spacing="22">VOORDEEL</text>
+<path d="M476 320 h560" stroke="url(#ka)" stroke-width="2"/>
+<text x="476" y="362" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#24160f" opacity=".7" letter-spacing="6">KEUKENS OP MAAT</text></svg>

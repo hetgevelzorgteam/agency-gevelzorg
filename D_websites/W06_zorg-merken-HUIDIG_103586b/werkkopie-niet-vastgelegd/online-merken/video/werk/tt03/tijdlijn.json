@@ -1,0 +1,42 @@
+{
+ "id": "tt03",
+ "duur": 25.238,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.3295691609977323,
+   "toon": "Wat kost een website?\nBij ons weet u dat vooraf.",
+   "beeld": "haak"
+  },
+  {
+   "van": 3.8795691609977325,
+   "tot": 7.261065759637188,
+   "toon": "Basic, 4 pagina's: €175",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 7.811065759637188,
+   "tot": 10.294195011337868,
+   "toon": "Professional: €219",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.844195011337868,
+   "tot": 15.018299319727891,
+   "toon": "Ultra, tot 35 pagina's: €299",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 15.568299319727892,
+   "tot": 20.176009070294786,
+   "toon": "Alles excl. btw. Vaste prijs:\nu weet vooraf wat u krijgt.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 20.726009070294786,
+   "tot": 23.037528344671202,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

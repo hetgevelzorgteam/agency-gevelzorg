@@ -1,0 +1,5 @@
+steigerdirect-laptop: 5625 px
+steigerdirect-gsm: 5200 px
+irondeal-laptop: 6000 px
+binnendeurenvoordeel-laptop: 4942 px
+klaar: aannemer-boeken-gsm, aannemer-gsm, aannemer-laptop, badkamervoordeel-gsm, badkamervoordeel-laptop, bakker-gsm, bakker-laptop, bestelformulier-gsm, bestelformulier-laptop, binnendeurenvoordeel-laptop, boekhouder-gsm, boekhouder-laptop, gevelzorg-gsm, gevelzorg-laptop, hotel-boeken-gsm, hotel-gsm, hotel-laptop, irondeal-laptop, kapper-boeken-gsm, kapper-gsm, kapper-laptop, keukensvoordeel-gsm, keukensvoordeel-laptop, nagels-boeken-gsm, nagels-gsm, nagels-laptop, oud-laptop, praktijk-gsm, praktijk-laptop, punchsite-film, punchsite-filmdemo, punchsite-gsm, punchsite-laptop, punchsite-websites-laptop, ramen-en-deurenvoordeel-gsm, ramen-en-deurenvoordeel-laptop, restaurant-gsm, restaurant-laptop, steigerdirect-gsm, steigerdirect-laptop

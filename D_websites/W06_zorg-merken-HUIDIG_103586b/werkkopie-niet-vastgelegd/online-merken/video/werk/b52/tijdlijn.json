@@ -1,0 +1,30 @@
+{
+ "id": "b52",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.1087981859410427,
+   "toon": "Uw voorbeeld,\nop laptop en gsm.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 3.658798185941043,
+   "tot": 5.506507936507936,
+   "toon": "Pas na uw akkoord\ngaat hij online.",
+   "beeld": "live:praktijk-laptop|gsm:praktijk-gsm"
+  },
+  {
+   "van": 6.056507936507936,
+   "tot": 9.46453514739229,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.01453514739229,
+   "tot": 11.48859410430839,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

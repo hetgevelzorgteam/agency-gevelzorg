@@ -1,0 +1,30 @@
+{
+ "id": "s07v",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.386485260770975,
+   "toon": "BadkamerVoordeel,\neen eigen merk.",
+   "beeld": "laptop:badkamervoordeel-laptop"
+  },
+  {
+   "van": 2.936485260770975,
+   "tot": 5.252312925170068,
+   "toon": "Ramen & Deuren Voordeel,\nook van ons.",
+   "beeld": "laptop:ramen-en-deurenvoordeel-laptop"
+  },
+  {
+   "van": 5.802312925170068,
+   "tot": 9.311473922902495,
+   "toon": "Strak op elke gsm.\nOok voor uw zaak?",
+   "beeld": "gsm:ramen-en-deurenvoordeel-gsm"
+  },
+  {
+   "van": 9.861473922902494,
+   "tot": 11.225283446712018,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

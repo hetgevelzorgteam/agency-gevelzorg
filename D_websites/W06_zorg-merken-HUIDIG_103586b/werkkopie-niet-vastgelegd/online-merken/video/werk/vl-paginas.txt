@@ -1,0 +1,10 @@
+punchsite-laptop: 4252 px
+punchsite-gsm: 5200 px
+punchsite-websites-laptop: 4469 px
+keukensvoordeel-laptop: 6000 px
+keukensvoordeel-gsm: 5200 px
+badkamervoordeel-laptop: 6000 px
+badkamervoordeel-gsm: 5200 px
+ramen-en-deurenvoordeel-laptop: 6000 px
+ramen-en-deurenvoordeel-gsm: 5200 px
+steigerdirect-laptop: 5625 px

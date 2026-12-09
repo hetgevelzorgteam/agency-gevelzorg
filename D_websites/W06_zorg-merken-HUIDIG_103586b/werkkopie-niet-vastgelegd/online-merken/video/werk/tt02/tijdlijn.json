@@ -1,0 +1,42 @@
+{
+ "id": "tt02",
+ "duur": 15.748,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.7811791383219955,
+   "toon": "Een website in drie stappen.",
+   "beeld": "haak"
+  },
+  {
+   "van": 2.3311791383219953,
+   "tot": 3.9092290249433104,
+   "toon": "1. Kies uw pakket.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 4.45922902494331,
+   "tot": 7.20766439909297,
+   "toon": "2. Beschrijf uw zaak\nin een paar regels.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 7.75766439909297,
+   "tot": 9.267687074829931,
+   "toon": "3. Bestel online.",
+   "beeld": "bestel"
+  },
+  {
+   "van": 9.817687074829932,
+   "tot": 10.74281179138322,
+   "toon": "De rest doen wij.",
+   "beeld": "bouw"
+  },
+  {
+   "van": 11.292811791383219,
+   "tot": 13.54814058956916,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

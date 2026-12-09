@@ -1,0 +1,42 @@
+{
+ "id": "w09",
+ "duur": 16.378,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.3205895691609975,
+   "toon": "Uw domeinnaam en uw inhoud\nblijven van u.",
+   "beeld": "eigen"
+  },
+  {
+   "van": 2.8705895691609973,
+   "tot": 4.554217687074829,
+   "toon": "Zo kan uw website eruitzien.",
+   "beeld": "laptop:ramen-en-deurenvoordeel-laptop"
+  },
+  {
+   "van": 5.104217687074829,
+   "tot": 6.5023582766439905,
+   "toon": "Ook op elke gsm.",
+   "beeld": "gsm:steigerdirect-gsm"
+  },
+  {
+   "van": 7.05235827664399,
+   "tot": 8.657074829931972,
+   "toon": "U bestelt en betaalt online.",
+   "beeld": "betalen"
+  },
+  {
+   "van": 9.207074829931972,
+   "tot": 11.210068027210884,
+   "toon": "Twee correctierondes inbegrepen.",
+   "beeld": "correctie"
+  },
+  {
+   "van": 11.760068027210885,
+   "tot": 14.177981859410432,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

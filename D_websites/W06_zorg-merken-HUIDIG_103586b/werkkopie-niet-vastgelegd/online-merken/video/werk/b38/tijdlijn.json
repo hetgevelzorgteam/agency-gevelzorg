@@ -1,0 +1,30 @@
+{
+ "id": "b38",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.696190476190476,
+   "toon": "Een professionele website,\nvoor minder dan u denkt.",
+   "beeld": "laptop:restaurant-laptop|gsm:restaurant-gsm"
+  },
+  {
+   "van": 3.246190476190476,
+   "tot": 6.077891156462584,
+   "toon": "Met teksten, contactformulier,\nwerkt op gsm.",
+   "beeld": "laptop:nagels-laptop|gsm:nagels-gsm"
+  },
+  {
+   "van": 6.627891156462585,
+   "tot": 9.949160997732427,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.499160997732426,
+   "tot": 11.893764172335601,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

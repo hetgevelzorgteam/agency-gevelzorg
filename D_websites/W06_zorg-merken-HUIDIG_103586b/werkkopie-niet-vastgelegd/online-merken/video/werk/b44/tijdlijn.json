@@ -1,0 +1,30 @@
+{
+ "id": "b44",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.876734693877551,
+   "toon": "Ramen en Deuren Voordeel,\neen eigen merk.",
+   "beeld": "laptop:ramen-en-deurenvoordeel-laptop|gsm:ramen-en-deurenvoordeel-gsm"
+  },
+  {
+   "van": 3.4267346938775507,
+   "tot": 5.361791383219955,
+   "toon": "Zo'n website\nook voor uw zaak?",
+   "beeld": "gsm:ramen-en-deurenvoordeel-gsm|pakketten"
+  },
+  {
+   "van": 5.9117913832199545,
+   "tot": 9.340770975056689,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.89077097505669,
+   "tot": 11.375079365079365,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

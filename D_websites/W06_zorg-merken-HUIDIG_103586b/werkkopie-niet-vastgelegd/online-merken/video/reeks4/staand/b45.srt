@@ -1,0 +1,17 @@
+1
+00:00:00,300 --> 00:00:02,902
+SteigerDirect,
+een eigen merk.
+
+2
+00:00:02,952 --> 00:00:05,588
+Zo'n website
+ook voor uw zaak?
+
+3
+00:00:05,638 --> 00:00:09,406
+Vanaf €175 excl. btw
+
+4
+00:00:09,456 --> 00:00:15,400
+Bestel op punchsite.be

@@ -1,0 +1,30 @@
+{
+ "id": "b54",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.2513378684807255,
+   "toon": "Online afspraken\nvoor uw kapsalon? Op maat.",
+   "beeld": "laptop:kapper-laptop|formulier:kapper-boeken-gsm"
+  },
+  {
+   "van": 3.8013378684807257,
+   "tot": 5.301111111111111,
+   "toon": "Vraag een voorstel.",
+   "beeld": "gsm:kapper-gsm"
+  },
+  {
+   "van": 5.851111111111111,
+   "tot": 7.64485260770975,
+   "toon": "Strak op laptop en gsm.",
+   "beeld": "laptop:kapper-laptop"
+  },
+  {
+   "van": 8.19485260770975,
+   "tot": 10.07657596371882,
+   "toon": "Vraag uw voorstel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

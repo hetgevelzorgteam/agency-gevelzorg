@@ -1,0 +1,82 @@
+/* Agency De Lille: leesbare en aanraakvriendelijke bediening op Android. */
+@media (max-width: 720px) {
+  .office-content { padding: 20px 16px 24px; }
+  .office-content p,
+  .office-content .field-help,
+  .office-content .muted,
+  .office-content .employee-title,
+  .office-content .task-description > span,
+  .office-content .company-card p,
+  .office-content .department-card p,
+  .office-content .employee-card p,
+  .office-content .events p,
+  .office-content .events div > span,
+  .office-content .setting-row p,
+  .office-content .chat-explainer,
+  .office-content .profile-heading p,
+  .office-content .integration-card > p,
+  .office-content .integration-card details > p,
+  .office-content .proposal-card p { font-size: 13px; line-height: 1.6; }
+  .office-content .eyebrow,
+  .office-content .subtle-label,
+  .office-content .ai-label,
+  .office-content .field-help,
+  .office-content .status { font-size: 11px; }
+  .office-content .employee-card h3,
+  .office-content .task-description > strong,
+  .office-content .department-card h3 { font-size: 15px; }
+  .office-content .text-link,
+  .office-content .tabs > button,
+  .office-content .button { font-size: 13px; }
+  .office-content button,
+  .office-content .button,
+  .office-content a.icon-button { min-height: 44px; }
+  .office-content input,
+  .office-content select,
+  .office-content textarea { font-size: 16px; min-height: 44px; }
+  .office-content .task-row { gap: 10px; }
+  .office-content .task-description { min-width: 0; overflow-wrap: anywhere; }
+  .office-content .employee-grid { grid-template-columns: 1fr; }
+  .office-content .employee-card { padding: 19px; }
+  .office-content .employee-card p { margin: 10px 0 14px; }
+  .office-content .employee-card .employee-title { font-size: 12px; }
+  .office-content .stats-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .office-content .stat > div > span { font-size: 12px; }
+  .office-content .stat > small { font-size: 11px; }
+  .office-content .hero-copy p { font-size: 12px; }
+  .office-content .hero-label { font-size: 10px; white-space: normal; }
+  .office-content .hq-hero { grid-template-columns: 1fr; }
+  .office-content .office-art { display: none; }
+  .office-content .hero-copy { padding: 24px; }
+  .office-content .hero-link { font-size: 13px; min-height: 44px; }
+  .office-content .profile-heading > .button { margin-left: 0; }
+  .office-content .chat-compose textarea { font-size: 16px; }
+  .office-content .events p { overflow-wrap: anywhere; }
+}
+@media (max-width: 380px) {
+  .office-content .stats-grid { grid-template-columns: 1fr; }
+  .office-content .panel { padding: 16px; }
+}
+
+
+.staff-pulse{margin-bottom:26px}
+.staff-pulse-list{display:flex;flex-direction:column}
+.staff-pulse-row{display:grid;grid-template-columns:minmax(140px,1.1fr) minmax(130px,.8fr) minmax(200px,1.5fr) auto;align-items:center;gap:15px;border-top:1px solid #e7ebf0;padding:13px 0}
+.staff-pulse-person{display:flex;flex-direction:column;min-width:0}
+.staff-pulse-person a{font-size:13px;font-weight:600;color:#315e8b}
+.staff-pulse-person small{font-size:11px;color:#7c8798}
+.staff-pulse-status{font-size:11px;color:#416f9d}
+.staff-pulse-task{min-width:0;overflow-wrap:anywhere;font-size:12px}
+.staff-pulse-task a{color:#315e8b}
+.staff-pulse-task span{color:#7c8798}
+.staff-pulse-chat{min-height:44px;min-width:48px;display:inline-flex;align-items:center;justify-content:center;color:#315e8b;font-size:12px}
+@media(max-width:720px){
+.staff-pulse{padding:17px}
+.staff-pulse .section-heading{flex-wrap:wrap}
+.staff-pulse-row{grid-template-columns:1fr auto;gap:5px 10px;padding:13px 0}
+.staff-pulse-person a{font-size:15px}
+.staff-pulse-person small{font-size:12px}
+.staff-pulse-status{grid-column:2;grid-row:1;font-size:12px;text-align:right;max-width:125px}
+.staff-pulse-task{grid-column:1;font-size:13px}
+.staff-pulse-chat{grid-column:2;grid-row:2}
+}

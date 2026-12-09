@@ -1,0 +1,30 @@
+{
+ "id": "b33",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.9025850340136055,
+   "toon": "Bestellen en betalen?\nGewoon online.",
+   "beeld": "formulier:bestelformulier-laptop"
+  },
+  {
+   "van": 3.4525850340136053,
+   "tot": 6.34578231292517,
+   "toon": "Daarna uw voorbeeld,\nmet twee correctierondes.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 6.89578231292517,
+   "tot": 10.413197278911564,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.963197278911565,
+   "tot": 12.363287981859411,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

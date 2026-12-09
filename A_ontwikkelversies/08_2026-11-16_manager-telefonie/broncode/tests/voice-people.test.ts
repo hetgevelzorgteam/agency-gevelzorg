@@ -1,0 +1,48 @@
+import {after,before,test} from "node:test";
+import assert from "node:assert/strict";
+import {mkdtemp} from "node:fs/promises";
+import {tmpdir} from "node:os";
+import path from "node:path";
+import {database,closeDatabase,query} from "../src/lib/db";
+import {ensureSeed} from "../src/lib/seed";
+import {voiceContacts,voicePerson,voiceDepartments,contextForVoice,voiceRecord} from "../src/lib/voice-people";
+import {finishVoice} from "../src/lib/voice";
+before(async()=>{
+  delete process.env.DATABASE_URL;delete process.env.VERCEL;
+  process.env.AGENCY_DATA_DIR=path.join(await mkdtemp(path.join(tmpdir(),"agency-voice-team-")),"db");
+  await ensureSeed();
+});
+after(closeDatabase);
+test("owner directory, validated persona, scope and saved speaker",async()=>{
+  const db=await database();
+  const people=await voiceContacts(db);
+  assert.equal(people.filter(p=>p.company==="gevelzorg").length,4);
+  await assert.rejects(voicePerson(db,"unknown","marketing-manager"));
+  await assert.rejects(voicePerson(db,"gevelzorg","marketing-seo"));
+  const marketing=await voicePerson(db,"gevelzorg","marketing-manager");
+  const sales=await voicePerson(db,"gevelzorg","b2b-manager");
+  assert.deepEqual((await voiceDepartments(db,marketing)).map(d=>d.id),["marketing"]);
+  const call=await db.transaction(tx=>voiceRecord(tx,marketing,"owner","marketing"));
+  await db.transaction(tx=>voiceRecord(tx,sales,"owner","b2b"));
+  assert.doesNotMatch(await contextForVoice(db,marketing),/Mathieu/);
+  await query("INSERT INTO voice_sessions(id,user_id,company_id,agent_id,speaker_name,task_id,status,transcript) VALUES('call','owner','gevelzorg',$1,$2,$3,'active',$4::jsonb)",[marketing.id,marketing.name,call,JSON.stringify([{id:"one",role:"assistant",text:"Testgesprek"}])]);
+  await finishVoice("call");
+  const [report]=await query<{agent_id:string;body:string}>("SELECT agent_id,body FROM artifacts WHERE task_id=$1",[call]);
+  assert.equal(report.agent_id,marketing.id);assert.match(report.body,/Charlotte De Vos/);
+});
+test("Ventures director sees only own division and keeps ledger in Ventures",async()=>{
+  const db=await database();
+  await db.exec(`CREATE SCHEMA ventures;
+    CREATE TABLE ventures.departments(id text,division text,brand text);
+    CREATE TABLE ventures.people(id text,name text,title text,department text,instructions text);
+    CREATE TABLE ventures.tasks(id text,title text,status text,department text,updated_at timestamptz);
+    INSERT INTO ventures.departments VALUES('trading','handel','Trading'),('software','diensten','Software');
+    INSERT INTO ventures.people VALUES('handel','Elena Maes','Directeur Handel',NULL,'Beheer handel'),('trading-manager','Mira De Sutter','Manager Trading','trading','Beheer trading');
+    INSERT INTO ventures.tasks VALUES('one','Handelsdossier','queued','trading',now()),('two','Softwaredossier','queued','software',now());`);
+  const company="de-lille-ventures", p=await voicePerson(db,company,"handel");
+  assert.deepEqual((await voiceContacts(db)).filter(p=>p.company===company).map(p=>p.name),["Elena Maes","Mira De Sutter"]);
+  assert.deepEqual((await voiceDepartments(db,p)).map(d=>d.id),["trading"]);
+  assert.match(await contextForVoice(db,p),/Handelsdossier/);assert.doesNotMatch(await contextForVoice(db,p),/Softwaredossier/);
+  const id=await db.transaction(tx=>voiceRecord(tx,p,"owner","trading"));
+  assert.equal((await query<{company_id:string}>("SELECT company_id FROM assignments WHERE id=$1",[id]))[0].company_id,company);
+});

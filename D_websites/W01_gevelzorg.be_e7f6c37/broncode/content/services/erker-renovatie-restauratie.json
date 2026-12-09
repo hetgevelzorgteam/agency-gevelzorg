@@ -1,0 +1,63 @@
+{
+  "title": "Erkers renoveren en restaureren",
+  "eyebrow": "Geveldetails met karakter",
+  "description": "Uw erker renoveren of restaureren? GevelZorg bekijkt materialen, voegwerk, betonherstel en afwerking met aandacht voor het karakter van uw gevel.",
+  "intro": "Een mooie erker geeft een gevel karakter. We bekijken reiniging, herstel, voegwerk en afwerking in samenhang, zodat de bestaande materialen en architecturale details zorgvuldig kunnen worden behouden.",
+  "sections": [
+    {
+      "heading": "Het volledige geveldetail bekijken",
+      "text": "Scheurtjes, afbladderende verf, open aansluitingen en aantasting van betondelen kunnen gelijktijdig voorkomen. We bekijken ook de aansluiting met ramen, dakranden en onderliggende gevelvlakken. Alleen een nieuwe verflaag is niet altijd de juiste eerste stap."
+    },
+    {
+      "heading": "Herstel en behoud afstemmen",
+      "text": "Afhankelijk van het bestaande materiaal kan de opdracht bestaan uit reiniging, het verwijderen van verouderde lagen, voegwerk, betonherstel of een nieuwe afwerking. Onderdelen en details die behouden moeten blijven, leggen we vooraf vast. Bescherming en bereikbaarheid horen bij die voorbereiding."
+    },
+    {
+      "heading": "Bijzondere gebouwen vragen duidelijkheid",
+      "text": "Bij beschermde of beeldbepalende panden moeten de toepasselijke voorwaarden vooraf bekend zijn. We stemmen behoud, materiaalkeuze en afwerking daarop af. Vragen over draagkracht of constructieve schade vragen een bijkomende beoordeling door een bevoegde specialist."
+    },
+    {
+      "heading": "Een voorstel voor uw erker",
+      "text": "Bezorg overzichtsfoto’s, detailbeelden en informatie over eerdere werken. Materiaal, omvang, noodzakelijke herstellingen en toegang op hoogte bepalen de volgende stap. Kleur, structuur en de gewenste aansluiting bij de overige gevel bespreken we als onderdeel van het voorstel."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Moet de volledige erker vernieuwd worden?",
+      "answer": "Niet noodzakelijk. De toestand en samenhang van de onderdelen bepalen of gericht herstel zinvol is."
+    },
+    {
+      "question": "Kan de oorspronkelijke uitstraling behouden blijven?",
+      "answer": "Dat is een mogelijk uitgangspunt dat vooraf besproken wordt. De bestaande materialen, details en beschikbare afwerkingsmogelijkheden bepalen wat haalbaar is."
+    }
+  ],
+  "related": [
+    "betonherstel",
+    "decaperen",
+    "gevelcoatings"
+  ],
+  "image": "/images/diensten/erker-renovatie-restauratie/hero.webp",
+  "imageAlt": "Bakstenen stadsgevel met een erker en rode klimplant in Gent",
+  "imageCaption": "Erker in Gent, architecturaal referentiebeeld.",
+  "imageLayout": "portrait",
+  "imagePosition": "58% 38%",
+  "imagePositionMobile": "58% 38%",
+  "gallery": [
+    {
+      "image": "/images/diensten/erker-renovatie-restauratie/detail.webp",
+      "alt": "Detail van een Belgische erker met raamkaders en aansluitingen",
+      "caption": "Erkerdetail in Brussel, referentiebeeld.",
+      "position": "50% 48%",
+      "positionMobile": "50% 48%",
+      "role": "detail"
+    }
+  ],
+  "highlights": [
+    "Architecturale details",
+    "Materialen in samenhang",
+    "Herstel en afwerking"
+  ],
+  "contactTitle": "Het karakter van uw erker behouden?",
+  "contactText": "Bezorg een foto van de volledige erker en de details die u wilt laten herstellen. Vertel welke uitstraling u voor ogen hebt.",
+  "contactLabel": "Bespreek uw erker"
+}

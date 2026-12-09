@@ -1,0 +1,31 @@
+1
+00:00:00,300 --> 00:00:02,473
+Zo bestelt u uw website.
+
+2
+00:00:02,523 --> 00:00:03,991
+Pakket kiezen.
+
+3
+00:00:04,041 --> 00:00:05,555
+Zaak beschrijven.
+
+4
+00:00:05,605 --> 00:00:06,775
+Bestellen.
+
+5
+00:00:06,825 --> 00:00:09,164
+Wij bouwen. U keurt goed.
+
+6
+00:00:09,214 --> 00:00:11,092
+En uw site gaat online.
+
+7
+00:00:11,142 --> 00:00:13,681
+Twee correctierondes inbegrepen.
+
+8
+00:00:13,731 --> 00:00:17,071
+punchsite.be

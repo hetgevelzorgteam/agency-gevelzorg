@@ -1,0 +1,92 @@
+{
+  "title": "Dak, oprit en terras laten reinigen",
+  "eyebrow": "07 / Ook rondom uw gebouw",
+  "description": "Dakreiniging, opritreiniging en terrasreiniging in Oost Vlaanderen. GevelZorg beoordeelt per oppervlak het materiaal, de vervuiling en de aanpak.",
+  "intro": "Een verzorgde buitenkant begint bij meer dan de gevel alleen. We bekijken dak, oprit en terras elk op hun eigen materiaal, vervuiling en bereikbaarheid, met een passende reiniging voor ieder oppervlak.",
+  "sections": [
+    {
+      "heading": "Daken: eerst de bedekking bekijken",
+      "text": "Materiaal, ouderdom, bevestiging en bereikbaarheid bepalen of en hoe een dak gereinigd kan worden. Bij vermoedelijk asbesthoudende of beschadigde bedekking reinigen we niet voordat de situatie correct beoordeeld is. Dakreiniging vervangt geen herstel van lekken of kapotte elementen."
+    },
+    {
+      "heading": "Opritten: aandacht voor voegen en afwatering",
+      "text": "Bij klinkers of andere bestrating bekijken we vervuiling, voegvulling, stabiliteit en de route van het reinigingswater. Bestaande verzakkingen of loszittende delen bespreken we apart. Eventueel opnieuw aanvullen van voegen moet expliciet deel uitmaken van het voorstel."
+    },
+    {
+      "heading": "Terrassen: materiaal maakt het verschil",
+      "text": "Natuursteen, beton en keramiek reageren verschillend op druk en producten. Ook aansluitingen op de woning, tuin en afvoer vragen bescherming. Een proefvlak kan helpen wanneer de gevoeligheid of het eerdere onderhoud onduidelijk is."
+    },
+    {
+      "heading": "Een praktische voorbereiding",
+      "text": "We bespreken toegang, verplaatsbare voorwerpen, watervoorziening en afvoer. De werkzone moet bruikbaar vrijgemaakt kunnen worden. We controleren na afloop het afgesproken oppervlak en melden zichtbare aandachtspunten."
+    },
+    {
+      "heading": "Wat is nodig voor een voorstel?",
+      "text": "Bezorg foto’s, het vermoedelijke materiaal, de oppervlakte en informatie over toegang. Voor dakwerk spelen hoogte en veilige bereikbaarheid een belangrijke rol. Nabehandeling is een afzonderlijke keuze en wordt niet automatisch als noodzakelijk voorgesteld."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kunnen alle dakpannen gereinigd worden?",
+      "answer": "Nee. De toestand en het materiaal moeten eerst voldoende duidelijk zijn. Bij een vermoeden van asbest of schade is eerst een passende beoordeling nodig."
+    },
+    {
+      "question": "Worden mijn terrasvoegen mee hersteld?",
+      "answer": "Alleen als dit is beoordeeld en opgenomen in de offerte. Reiniging en voegherstel of stabiliteitsherstel zijn verschillende werkzaamheden."
+    },
+    {
+      "question": "Blijft mos daarna voorgoed weg?",
+      "answer": "Dat beloven we niet. Ligging, schaduw, vocht en gebruik beïnvloeden nieuwe aangroei en de behoefte aan onderhoud."
+    }
+  ],
+  "related": [
+    "gevelreiniging-impregnatie",
+    "industriele-reiniging"
+  ],
+  "image": "/images/diensten/dak-oprit-terrasreiniging/resultaat.webp",
+  "imageAlt": "Verzorgde pannendaken in Brugge",
+  "imageCaption": "Pannendaken in Brugge, architectuurbeeld. De foto documenteert geen specifieke dakreiniging.",
+  "imageLayout": "panorama",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "gallery": [
+    {
+      "image": "/images/diensten/dak-oprit-terrasreiniging/bestrating-resultaat.webp",
+      "alt": "Verzorgde bestrating bij een woning als voorbeeld van een buitenruimte",
+      "caption": "Verzorgde bestrating als contextbeeld. De foto bewijst geen uitgevoerde opritreiniging.",
+      "role": "resultaat"
+    },
+    {
+      "image": "/images/diensten/dak-oprit-terrasreiniging/hero.webp",
+      "alt": "Reiniging van een hellend pannendak vanuit een hoogtewerker",
+      "caption": "Reiniging van dakpannen, gelicentieerd referentiebeeld.",
+      "role": "uitvoering",
+      "position": "50% 45%",
+      "positionMobile": "50% 45%"
+    },
+    {
+      "image": "/images/diensten/dak-oprit-terrasreiniging/oprit.webp",
+      "alt": "Reiniging van een oprit met klinkers en een reinigingslans",
+      "caption": "Reiniging van klinkerverharding, gelicentieerd referentiebeeld.",
+      "role": "uitvoering",
+      "position": "50% 50%",
+      "positionMobile": "50% 50%"
+    },
+    {
+      "image": "/images/diensten/dak-oprit-terrasreiniging/terras.webp",
+      "alt": "Terrasverharding naast een bakstenen woning",
+      "caption": "Buitenverharding bij een woning, eigen materiaalbeeld. Geen afzonderlijk gedocumenteerde terrasreiniging.",
+      "role": "detail",
+      "position": "50% 85%",
+      "positionMobile": "50% 85%"
+    }
+  ],
+  "highlights": [
+    "Dakbedekking",
+    "Oprit en bestrating",
+    "Terras en aansluitingen"
+  ],
+  "contactTitle": "Wat wilt u buiten laten opfrissen?",
+  "contactText": "Vermeld of het om uw dak, oprit, terras of een combinatie gaat. Foto’s en een geschatte oppervlakte maken uw vraag concreet.",
+  "contactLabel": "Bespreek uw buitenonderhoud"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "b42",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.5096598639455783,
+   "toon": "KeukensVoordeel,\neen eigen merk.",
+   "beeld": "laptop:keukensvoordeel-laptop|gsm:keukensvoordeel-gsm"
+  },
+  {
+   "van": 3.059659863945578,
+   "tot": 5.062380952380952,
+   "toon": "Zo'n website\nook voor uw zaak?",
+   "beeld": "gsm:keukensvoordeel-gsm|pakketten"
+  },
+  {
+   "van": 5.612380952380953,
+   "tot": 8.923628117913832,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.473628117913833,
+   "tot": 10.962380952380954,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

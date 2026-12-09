@@ -1,0 +1,10 @@
+import {status} from "../trial/acceptance";
+export const dynamic="force-dynamic";
+export default async function Page(){
+  let report;try{report=await status();}catch{return <main><h1>Ventures-acceptatie</h1><p>Het rapport is nog niet beschikbaar.</p></main>;}
+  return <main style={{maxWidth:900,margin:"3rem auto",fontFamily:"system-ui",padding:"0 1rem"}}><h1>Ventures-acceptatie</h1>
+  <p>Technische serverproef met uitsluitend testgegevens. Alle metingen komen uit de afzonderlijke PostgreSQL-testdatabase.</p>
+  <h2>{report.verdict==="running"?"Duurtest loopt":report.verdict==="passed"?"Duurtest geslaagd":"Duurtest afgekeurd"}</h2>
+  <a href="/api/report">Volledig technisch rapport (JSON)</a>
+  <pre style={{whiteSpace:"pre-wrap",overflowWrap:"anywhere"}}>{JSON.stringify(report,null,2)}</pre></main>;
+}

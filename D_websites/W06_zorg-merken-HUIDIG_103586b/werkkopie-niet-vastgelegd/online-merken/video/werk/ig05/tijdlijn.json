@@ -1,0 +1,36 @@
+{
+ "id": "ig05",
+ "duur": 16.726,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.1192743764172337,
+   "toon": "Net gestart als zelfstandige?",
+   "beeld": "haak"
+  },
+  {
+   "van": 2.6692743764172335,
+   "tot": 6.891315192743765,
+   "toon": "Begin met Basic: 4 pagina's\nmet teksten en contactformulier.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 7.4413151927437635,
+   "tot": 10.645260770975057,
+   "toon": "Voor €175 excl. btw.",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.195260770975057,
+   "tot": 12.736439909297053,
+   "toon": "Werkt op elke gsm.",
+   "beeld": "gsm"
+  },
+  {
+   "van": 13.286439909297053,
+   "tot": 14.52607709750567,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

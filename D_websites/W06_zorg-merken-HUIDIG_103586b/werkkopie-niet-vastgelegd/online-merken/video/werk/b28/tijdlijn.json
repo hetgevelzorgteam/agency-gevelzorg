@@ -1,0 +1,30 @@
+{
+ "id": "b28",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.220453514739229,
+   "toon": "Uw klanten kijken op hun gsm.\nUw website ook?",
+   "beeld": "gsm:nagels-gsm|gsm:restaurant-gsm|gsm:hotel-gsm"
+  },
+  {
+   "van": 3.770453514739229,
+   "tot": 5.719977324263038,
+   "toon": "Elke PunchSite\nwerkt vlot op gsm.",
+   "beeld": "gsm:kapper-gsm|gsm:aannemer-gsm"
+  },
+  {
+   "van": 6.2699773242630386,
+   "tot": 9.405034013605443,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.955034013605442,
+   "tot": 11.403696145124716,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

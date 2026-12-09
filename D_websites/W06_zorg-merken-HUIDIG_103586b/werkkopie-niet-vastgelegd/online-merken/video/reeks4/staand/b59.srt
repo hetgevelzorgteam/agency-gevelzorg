@@ -1,0 +1,17 @@
+1
+00:00:00,300 --> 00:00:02,837
+Dit is geen site
+van een groot bureau.
+
+2
+00:00:02,887 --> 00:00:05,639
+Het is een PunchSite,
+met een vaste prijs.
+
+3
+00:00:05,689 --> 00:00:09,453
+Vanaf €175 excl. btw
+
+4
+00:00:09,503 --> 00:00:15,400
+Bestel op punchsite.be

@@ -1,0 +1,42 @@
+{
+ "id": "w08",
+ "duur": 20.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.3464399092970523,
+   "toon": "Wilt u opvallen?",
+   "beeld": "film:punchsite-film"
+  },
+  {
+   "van": 1.8964399092970523,
+   "tot": 5.577800453514739,
+   "toon": "Een bewegende film zoals deze,\nmet uw naam, kleuren en foto's.",
+   "beeld": "film:punchsite-filmdemo"
+  },
+  {
+   "van": 6.127800453514739,
+   "tot": 10.140181405895692,
+   "toon": "€49 extra bij elk pakket,\nexcl. btw.",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.690181405895691,
+   "tot": 13.844149659863945,
+   "toon": "Bij Ultra zit 3D animatie\ngratis inbegrepen.",
+   "beeld": "laptop:punchsite-websites-laptop"
+  },
+  {
+   "van": 14.394149659863945,
+   "tot": 15.946122448979592,
+   "toon": "U bestelt en betaalt online.",
+   "beeld": "formulier:bestelformulier-laptop"
+  },
+  {
+   "van": 16.49612244897959,
+   "tot": 17.72034013605442,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

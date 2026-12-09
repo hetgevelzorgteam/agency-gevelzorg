@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><title>Controle</title></head>
+<body><video id="v" muted playsinline></video><canvas id="c"></canvas>
+<script>
+// Controleert een opgenomen video: echte duur, formaat, beelden op gekozen tijden, en of er stem klinkt waar een ondertitel staat (en stilte ertussen).
+const q = new URLSearchParams(location.search), id = q.get("id"), pad = q.get("pad"), tijden = (q.get("t") || "").split(",").filter(Boolean).map(Number);
+const v = document.getElementById("v"), c = document.getElementById("c"), x = c.getContext("2d");
+const meld = (p, d) => fetch(p, { method: "POST", body: d });
+const wacht = (el, ev) => new Promise((ok) => el.addEventListener(ev, ok, { once: true }));
+(async () => {
+  const tl = await (await fetch(`/werk/${id}/tijdlijn.json`)).json();
+  v.src = pad; await wacht(v, "loadedmetadata");
+  if (!isFinite(v.duration)) { v.currentTime = 1e6; await wacht(v, "seeked"); }
+  const duur = v.duration, w = v.videoWidth, h = v.videoHeight;
+  c.width = w / 2; c.height = h / 2;
+  // afspelen (niet springen) en beelden nemen zodra de gevraagde tijd voorbij komt; tellen hoeveel beelden echt verschillen
+  if (isFinite(v.duration) && v.currentTime) { v.currentTime = 0; await wacht(v, "seeked"); }
+  const rest = [...tijden].sort((a, b) => a - b); let vorige = null, anders = 0, beelden = 0;
+  const klein = document.createElement("canvas"); klein.width = 32; klein.height = 32; const kx = klein.getContext("2d", { willReadFrequently: true });
+  await new Promise((klaar) => {
+    const kijk = async (_, meta) => {
+      beelden++; kx.drawImage(v, 0, 0, 32, 32); const p = kx.getImageData(0, 0, 32, 32).data;
+      if (vorige) { let d = 0; for (let i = 0; i < p.length; i += 4) d += Math.abs(p[i] - vorige[i]); if (d > 200) anders++; } vorige = p;
+      while (rest.length && meta.mediaTime >= rest[0]) { const t = rest.shift(); x.drawImage(v, 0, 0, c.width, c.height); await meld(`/beeld/${id}/${t}`, await new Promise((ok) => c.toBlob(ok, "image/jpeg", 0.85))); }
+      if (v.ended || !rest.length && meta.mediaTime > duur - 0.3) return klaar(); v.requestVideoFrameCallback(kijk);
+    };
+    v.requestVideoFrameCallback(kijk); v.onended = () => klaar(); v.play();
+  });
+  window.beweging = { beelden, anders };
+  // geluid: gemiddelde sterkte binnen elke gesproken regel tegenover de stiltes ertussen
+  const ctx = new OfflineAudioContext(1, 48000, 48000);
+  const buf = await ctx.decodeAudioData(await (await fetch(pad)).arrayBuffer());
+  const d = buf.getChannelData(0), hz = buf.sampleRate;
+  const rms = (a, b) => { let s = 0, n = 0; for (let i = Math.max(0, Math.floor(a * hz)); i < Math.min(d.length, Math.floor(b * hz)); i++) { s += d[i] * d[i]; n++; } return n ? Math.sqrt(s / n) : 0; };
+  // verschuiving: waar begint de eerste stem in de opname tegenover de tijdlijn
+  let eerste = 0; for (let i = 0; i < d.length; i += 48) if (Math.abs(d[i]) > 0.02) { eerste = i / hz; break; }
+  const regels = tl.regels.map((r, i) => ({ i: i + 1, stem: +rms(r.van + 0.1, r.tot - 0.1).toFixed(4), stilte: +(i + 1 < tl.regels.length ? rms(r.tot + 0.08, tl.regels[i + 1].van - 0.08) : rms(r.tot + 0.2, r.tot + 1)).toFixed(4) }));
+  await meld(`/rapport/${id}`, JSON.stringify({ duur, w, h, beweging: window.beweging, audioDuur: buf.duration, verwachteDuur: tl.duur, eersteStemOpname: eerste, eersteStemTijdlijn: tl.regels[0].van, regels }));
+})().catch((e) => meld("/fout", `${id}: ${e.stack || e}`));
+</script></body></html>

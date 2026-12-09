@@ -1,0 +1,30 @@
+{
+ "id": "b56",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.419863945578231,
+   "toon": "Online reserveren?\nOp maat.",
+   "beeld": "laptop:restaurant-laptop|gsm:restaurant-gsm"
+  },
+  {
+   "van": 3.969863945578231,
+   "tot": 5.372539682539682,
+   "toon": "Vraag een voorstel.",
+   "beeld": "laptop:restaurant-laptop"
+  },
+  {
+   "van": 5.922539682539682,
+   "tot": 7.876507936507936,
+   "toon": "Strak op laptop en gsm.",
+   "beeld": "gsm:restaurant-gsm"
+  },
+  {
+   "van": 8.426507936507935,
+   "tot": 10.439569160997731,
+   "toon": "Vraag uw voorstel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

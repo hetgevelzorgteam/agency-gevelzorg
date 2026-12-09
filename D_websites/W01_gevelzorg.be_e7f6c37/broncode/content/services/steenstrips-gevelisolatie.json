@@ -1,0 +1,69 @@
+{
+  "title": "Steenstrips op gevelisolatie",
+  "eyebrow": "05 / Een nieuwe gevelopbouw",
+  "description": "Gevelisolatie met steenstrips in Oost Vlaanderen. GevelZorg werkt uitsluitend met Vandersanden E Board en beoordeelt de volledige opbouw en details.",
+  "intro": "Uw gevel isoleren en een nieuwe baksteenuitstraling geven in één samenhangende opbouw. GevelZorg werkt hiervoor uitsluitend met Vandersanden E Board en bekijkt vooraf de ondergrond, steenstrips en aansluitdetails van uw woning.",
+  "sections": [
+    {
+      "heading": "Uitsluitend Vandersanden E Board",
+      "text": "E Board vormt één samenhangend systeem met isolatiepanelen, daarvoor toegelaten Vandersanden steenstrips, systeemlijm en bevestigingen. Volgens de plaatsingsvoorschriften worden de panelen zowel verlijmd als mechanisch bevestigd. Ook aansluitdetails horen bij de gekozen uitvoering. We combineren geen willekeurige componenten uit andere isolatiesystemen."
+    },
+    {
+      "heading": "Aansluitingen bepalen de haalbaarheid",
+      "text": "Raamdieptes, dorpels, dakranden, plinten en perceelsgrenzen verdienen aandacht. Extra geveldikte kan gevolgen hebben voor bestaande details. Ook leidingen en bevestigingen aan de gevel moeten in de voorbereiding meegenomen worden."
+    },
+    {
+      "heading": "Eerst beoordelen en afstemmen",
+      "text": "We bekijken draagkracht en vlakheid van de ondergrond en bespreken de gewenste uitstraling. Afhankelijk van het gebouw kunnen een ontwerper, systeemleverancier of andere specialist nodig zijn. Eventuele vergunningen en voorwaarden moeten vóór de uitvoering duidelijk zijn."
+    },
+    {
+      "heading": "De gevel als samenhangend systeem",
+      "text": "De voorbereiding, verlijming en mechanische bevestiging worden afgestemd op de ondergrond en de systeemvoorschriften. We werken raamopeningen, plinten en dakranden zorgvuldig uit. Het steenformaat, verband en voegbeeld bepalen mee de uitstraling. Losse onderdelen van andere isolatiesystemen worden niet willekeurig gecombineerd met E Board."
+    },
+    {
+      "heading": "Een offerte na voldoende informatie",
+      "text": "Oppervlakte, isolatieopbouw, gekozen strips, gebouwhoogte en aanpassingen aan details beïnvloeden de raming. We geven geen algemene isolatiewaarde of premiebelofte zonder een concrete, bevestigde opbouw en actuele beoordeling."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kan dit op elke bestaande gevel?",
+      "answer": "Nee. Draagkracht, vocht, details, hoogte en de eigenschappen van het gekozen systeem bepalen de mogelijkheden. Een beoordeling ter plaatse is nodig."
+    },
+    {
+      "question": "Zijn vergunningen of premies van toepassing?",
+      "answer": "Dat verschilt per gebouw, locatie en ingreep. Laat de toepasselijke voorwaarden vóór bestelling controleren bij de bevoegde instantie of adviseur."
+    },
+    {
+      "question": "Kunnen bestaande dorpels blijven?",
+      "answer": "Dat hangt af van de nieuwe geveldikte en de aansluiting. Soms zijn aangepaste dorpels of andere details nodig."
+    }
+  ],
+  "related": [
+    "kalei",
+    "gevelcoatings",
+    "uitslijpen-hervoegen"
+  ],
+  "gallery": [
+    {
+      "image": "/images/diensten/steenstrips-gevelisolatie/systeemprincipe.svg",
+      "alt": "Eigen principeillustratie van een bestaande gevel, E Board isolatiepanelen en Vandersanden steenstrips",
+      "caption": "Eigen principeillustratie op basis van de fabrikantdocumentatie. Geen projectfoto of uitvoeringstekening.",
+      "role": "detail"
+    }
+  ],
+  "image": "/images/diensten/steenstrips-gevelisolatie/eboard-borgloon.webp",
+  "imageAlt": "Woning in Borgloon afgewerkt met Vandersanden E Board en Lithium steenstrips",
+  "imageCaption": "Vandersanden E Board referentie in Borgloon. Leveranciersbeeld, geen GevelZorg project.",
+  "imageLayout": "panorama",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "highlights": [
+    "Vandersanden E Board",
+    "Baksteenuitstraling met isolatie",
+    "Ramen, dorpels en dakranden"
+  ],
+  "contactTitle": "Hoe kan E Board bij uw woning passen?",
+  "contactText": "Toon alle betrokken gevels en de aansluitingen bij ramen en dakranden. Vertel welke baksteenuitstraling u voor ogen hebt.",
+  "contactLabel": "Bespreek uw gevelisolatie"
+}

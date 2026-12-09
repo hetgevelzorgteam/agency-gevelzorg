@@ -1,0 +1,30 @@
+{
+ "id": "b37",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.639455782312925,
+   "toon": "Wat kost een website?\nBij ons weet u dat vooraf.",
+   "beeld": "laptop:boekhouder-laptop|gsm:boekhouder-gsm"
+  },
+  {
+   "van": 4.189455782312925,
+   "tot": 7.303424036281179,
+   "toon": "Basic, Professional of Ultra.\nU kiest.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 7.853424036281179,
+   "tot": 11.31764172335601,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.867641723356009,
+   "tot": 13.380113378684808,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

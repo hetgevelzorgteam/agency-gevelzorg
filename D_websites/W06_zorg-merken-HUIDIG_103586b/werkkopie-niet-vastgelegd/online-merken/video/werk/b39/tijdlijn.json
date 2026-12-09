@@ -1,0 +1,30 @@
+{
+ "id": "b39",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.2691609977324263,
+   "toon": "Duizenden euro voor een website?\nHoeft niet.",
+   "beeld": "laptop:hotel-laptop|gsm:hotel-gsm"
+  },
+  {
+   "van": 3.8191609977324266,
+   "tot": 5.870634920634921,
+   "toon": "Kies een pakket\nmet een vaste prijs.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 6.420634920634921,
+   "tot": 9.603174603174603,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.153174603174604,
+   "tot": 11.647052154195011,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

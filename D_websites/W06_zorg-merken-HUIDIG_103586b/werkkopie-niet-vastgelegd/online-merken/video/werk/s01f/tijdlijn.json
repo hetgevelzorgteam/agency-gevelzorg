@@ -1,0 +1,30 @@
+{
+ "id": "s01f",
+ "duur": 20.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.640725623582766,
+   "toon": "Een hotel met online boeken?\nZo kan uw website eruitzien.",
+   "beeld": "laptop:hotel-laptop"
+  },
+  {
+   "van": 4.190725623582766,
+   "tot": 7.366643990929705,
+   "toon": "Gasten kiezen kamer en data,\ngewoon op de gsm.",
+   "beeld": "formulier:hotel-boeken-gsm"
+  },
+  {
+   "van": 7.916643990929705,
+   "tot": 11.612063492063491,
+   "toon": "Boeken op uw site? Dat maken we op maat.\nVraag een voorstel.",
+   "beeld": "gsm:hotel-gsm"
+  },
+  {
+   "van": 12.162063492063492,
+   "tot": 13.545192743764172,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

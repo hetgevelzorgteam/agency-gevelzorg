@@ -1,0 +1,30 @@
+{
+  "title": "Zo bereidt u een gevelaanvraag voor",
+  "eyebrow": "Een bruikbare eerste stap",
+  "description": "Welke foto’s en informatie helpen bij een aanvraag voor gevelwerken? Een praktische voorbereiding voor eigenaars, bedrijven en syndici.",
+  "intro": "U hoeft de technische oplossing nog niet te kennen. Met een paar gerichte gegevens kan een gevelbedrijf uw vraag beter begrijpen en een passende volgende stap voorstellen.",
+  "sections": [
+    {
+      "heading": "Begin met een overzicht",
+      "text": "Fotografeer de volledige betrokken gevel vanaf een veilige plaats. Voeg daarna detailfoto’s toe van losse voegen, scheuren of verkleuring. Klim niet op ladders of daken voor de aanvraag en vermijd herkenbare personen, nummerplaten en documenten in beeld."
+    },
+    {
+      "heading": "Beschrijf wat u merkt",
+      "text": "Vermeld wanneer een probleem zichtbaar wordt, of er binnen vocht is en welke behandeling eerder is uitgevoerd voor zover u dat weet. Een vermoedelijke oorzaak mag u noemen als vermoeden; de beoordeling gebeurt afzonderlijk."
+    },
+    {
+      "heading": "Geef praktische informatie",
+      "text": "Postcode, gebouwtype, toegang en gewenste timing helpen om de omvang af te bakenen. Een indicatieve oppervlakte is welkom, maar hoeft niet exact opgemeten te zijn. Vermeld als steigers op gedeelde of openbare ruimte zouden moeten komen."
+    },
+    {
+      "heading": "Voor een bedrijf of VME",
+      "text": "Noteer wie de contactpersoon is, welke werkzones betrokken zijn en in welke beslissingsfase het project zit. Vermeld of een lastenboek of technisch verslag beschikbaar is; spreek de veilige uitwisseling daarvan apart af."
+    },
+    {
+      "heading": "Wat een aanvraag nog niet is",
+      "text": "Een aanvraag is een begin van afstemming en levert geen automatische prijs of bindende offerte op. Voor materiaalkeuze, omvang en risico’s kan een plaatsbezoek of bijkomend onderzoek nodig zijn."
+    }
+  ],
+  "faqs": [],
+  "related": ["/offerte", "/werkwijze"]
+}

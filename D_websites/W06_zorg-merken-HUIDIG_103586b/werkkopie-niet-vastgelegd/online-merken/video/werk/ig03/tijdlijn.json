@@ -1,0 +1,54 @@
+{
+ "id": "ig03",
+ "duur": 17.271,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.9726984126984128,
+   "toon": "Zo bestelt u uw website.",
+   "beeld": "haak"
+  },
+  {
+   "van": 2.5226984126984124,
+   "tot": 3.4913605442176867,
+   "toon": "Pakket kiezen.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 4.041360544217687,
+   "tot": 5.0554648526077095,
+   "toon": "Zaak beschrijven.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 5.60546485260771,
+   "tot": 6.274716553287982,
+   "toon": "Bestellen.",
+   "beeld": "bestel"
+  },
+  {
+   "van": 6.824716553287982,
+   "tot": 8.664081632653062,
+   "toon": "Wij bouwen. U keurt goed.",
+   "beeld": "keur"
+  },
+  {
+   "van": 9.214081632653063,
+   "tot": 10.591768707482995,
+   "toon": "En uw site gaat online.",
+   "beeld": "online"
+  },
+  {
+   "van": 11.141768707482994,
+   "tot": 13.181043083900228,
+   "toon": "Twee correctierondes inbegrepen.",
+   "beeld": "rondes"
+  },
+  {
+   "van": 13.731043083900229,
+   "tot": 15.070680272108845,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

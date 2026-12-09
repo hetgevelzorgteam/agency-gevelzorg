@@ -1,0 +1,30 @@
+{
+ "id": "b17",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.8693424036281179,
+   "toon": "Werkt uw site niet\nop de gsm?",
+   "beeld": "laptop:oud-laptop"
+  },
+  {
+   "van": 2.419342403628118,
+   "tot": 4.117845804988662,
+   "toon": "Zo kan hij er\nvandaag uitzien.",
+   "beeld": "laptop:praktijk-laptop|gsm:praktijk-gsm"
+  },
+  {
+   "van": 4.667845804988662,
+   "tot": 7.8434920634920635,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 8.393492063492063,
+   "tot": 9.842108843537416,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

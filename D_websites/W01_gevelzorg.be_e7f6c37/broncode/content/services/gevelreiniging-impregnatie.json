@@ -1,0 +1,73 @@
+{
+  "title": "Professionele gevelreiniging",
+  "eyebrow": "Een frisse gevel begint bij de ondergrond",
+  "description": "Uw gevel laten reinigen in Oost Vlaanderen? Ontdek gevelreiniging op maat van baksteen, natuursteen en voegwerk. Impregnering wordt afzonderlijk beoordeeld.",
+  "intro": "De kleur van baksteen of natuursteen opnieuw laten spreken. We kiezen een gevelreiniging die past bij het materiaal, de vervuiling en de voegen. Een eventuele impregnering bespreken we als afzonderlijke behandeling.",
+  "sections": [
+    {
+      "heading": "De juiste methode voor uw gevel",
+      "text": "Vervuiling kan bestaan uit aanslag, atmosferisch vuil of resten van een eerdere behandeling. Het soort steen, de voegen en de toestand van het oppervlak bepalen welke aanpak geschikt is. We beoordelen de gevel en bespreken waar nodig een proefvlak voordat we de volledige oppervlakte behandelen."
+    },
+    {
+      "heading": "Verschillende technieken, gericht gekozen",
+      "text": "Stoomreiniging, chemische reiniging, minerale wassing, zandstralen en luchtgommen hebben elk hun eigen toepassingen en beperkingen. We kiezen de instellingen en behandeling op basis van de ondergrond. Een zachte steen of kwetsbare voeg vraagt een andere benadering dan een stevig, geschikt oppervlak."
+    },
+    {
+      "heading": "Wanneer is impregnatie een optie?",
+      "text": "Een geschikte impregnering kan de opname van slagregen door bepaalde poreuze minerale gevels beperken. De gevel moet daarvoor voldoende droog, coherent en geschikt zijn. Scheuren, open voegen, opstijgend vocht of een verkeerde bouwkundige aansluiting worden niet verholpen door een waterwerend product."
+    },
+    {
+      "heading": "Drogen, beoordelen en controleren",
+      "text": "Na de reiniging beoordelen we het resultaat en de toestand van de gevel opnieuw. Een eventuele impregnatie plannen we volgens ondergrond, weersomstandigheden en productvoorwaarden. Reiniging en impregnering blijven twee afzonderlijke keuzes in het voorstel."
+    },
+    {
+      "heading": "Een offerte met duidelijke grenzen",
+      "text": "Oppervlakte, steensoort, vervuilingsgraad, bereikbaarheid, wateropvang en bescherming bepalen mee de prijs. Foto’s en een beschrijving zijn een goed begin. Voor kwetsbare gevels of vochtproblemen is een beoordeling ter plaatse belangrijk."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is hogedrukreiniging geschikt voor elke gevel?",
+      "answer": "Nee. Een te agressieve methode kan steen en voegen aantasten. De techniek moet passen bij het materiaal en de bestaande toestand."
+    },
+    {
+      "question": "Is impregneren altijd nodig na het reinigen?",
+      "answer": "Nee. We bekijken apart of het materiaal en de blootstelling een behandeling verantwoorden. Niet elke gevel is geschikt of heeft er baat bij."
+    },
+    {
+      "question": "Verdwijnen alle verkleuringen?",
+      "answer": "Dat kunnen we vooraf niet beloven. Materiaalveroudering, eerdere behandelingen en diep ingetrokken vervuiling kunnen zichtbaar blijven. Een proefvlak kan meer duidelijkheid geven."
+    }
+  ],
+  "related": [
+    "stoomreiniging",
+    "chemische-gevelreiniging",
+    "minerale-wassing",
+    "zandstralen-luchtgommen",
+    "impregneren-hydrofoberen"
+  ],
+  "image": "/images/diensten/gevelreiniging-impregnatie/hero.webp",
+  "imageAlt": "Verzorgde bakstenen woning met een hellend pannendak en terras",
+  "imageCaption": "Eigen gevelreinigingsbeeld van GevelZorg.",
+  "imageLayout": "panorama",
+  "imagePosition": "50% 45%",
+  "imagePositionMobile": "50% 45%",
+  "gallery": [
+    {
+      "image": "/images/diensten/gevelreiniging-impregnatie/uitvoering.webp",
+      "alt": "Werkzaamheden voor de reiniging van een stenen gevel",
+      "caption": "Reiniging van een stenen gevel, referentiebeeld. Er wordt geen specifieke reinigingsmethode aan dit beeld verbonden.",
+      "position": "50% 15%",
+      "positionMobile": "50% 15%",
+      "role": "uitvoering"
+    }
+  ],
+  "highlights": [
+    "Materiaalgericht reinigen",
+    "Aandacht voor steen en voeg",
+    "Nabehandeling apart afwegen"
+  ],
+  "contactTitle": "Ook de mogelijkheden voor uw gevel ontdekken?",
+  "contactText": "Bezorg een overzichtsfoto en een detail van de vervuiling. Geef de gemeente en eventuele eerdere behandelingen mee.",
+  "contactLabel": "Vraag naar gevelreiniging"
+}

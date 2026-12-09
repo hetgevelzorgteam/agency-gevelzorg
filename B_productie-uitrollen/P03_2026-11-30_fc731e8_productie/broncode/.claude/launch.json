@@ -1,0 +1,28 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "agency-lokaal",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": ["node_modules/next/dist/bin/next", "start", "--hostname", "127.0.0.1", "--port", "3100"],
+      "port": 3100,
+      "url": "http://localhost:3100"
+    },
+    {
+      "name": "agency-verificatie",
+      "runtimeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe",
+      "runtimeArgs": ["node_modules/next/dist/bin/next", "start", "--hostname", "127.0.0.1", "--port", "3200"],
+      "port": 3200,
+      "url": "http://localhost:3200",
+      "env": {
+        "AGENCY_DATA_DIR": ".agency-data/claude-verificatie/postgres",
+        "BETTER_AUTH_URL": "http://localhost:3200",
+        "OWNER_EMAIL": "owner@example.test",
+        "BETTER_AUTH_SECRET": "agency-verification-only-generated-fixture-secret-0123456789",
+        "ADMIN_SETUP_TOKEN": "agency-verification-fixture-installation-token",
+        "OPENAI_API_KEY": "",
+        "DATABASE_URL": ""
+      }
+    }
+  ]
+}

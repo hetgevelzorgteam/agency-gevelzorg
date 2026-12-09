@@ -1,0 +1,343 @@
+/* 24 eigen stijlen voor de voorbeeldsites van PunchSite (eigenaar 8 dec: niet elke site in dezelfde stijl).
+   Elke site krijgt op <body> één klasse stijl-<naam>. Kleuren blijven per site (--donker, --accent, --zacht, --grond);
+   hier verandert de uitstraling: letters, hoeken, randen, schaduwen, knoppen, achtergronden en decoratie. */
+
+/* 1 Industrieel (dakwerker): hard, hoekig, waarschuwingsstrepen, hoofdletters */
+body.stijl-industrieel{--kopfont:"Barlow Condensed","Arial Narrow",sans-serif!important}
+.stijl-industrieel h1,.stijl-industrieel h2,.stijl-industrieel h3{text-transform:uppercase;letter-spacing:.01em}
+.stijl-industrieel :is(.scene-kader,.film-kader,.drie-d,.sfeer,.kaartje,.lijst,.formulier,.stappen li,.vraag,.glas,.contact-kaarten div,.merk-ic,.bol,.nr,.vinkjes li){border-radius:0}
+.stijl-industrieel .knop{border-radius:0;text-transform:uppercase;letter-spacing:.08em;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);padding-right:34px}
+.stijl-industrieel .held.split{background:repeating-linear-gradient(-45deg,transparent 0 46px,color-mix(in srgb,var(--donker) 4%,transparent) 46px 92px),var(--grond)}
+.stijl-industrieel .held::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(-45deg,var(--accent) 0 22px,var(--donker) 22px 44px)}
+.stijl-industrieel .loopband{background:var(--accent);color:var(--donker);text-transform:uppercase}.stijl-industrieel .loopband .ic{color:var(--donker)}
+.stijl-industrieel .kaartje{border-top:6px solid var(--accent);box-shadow:none;outline:1px solid color-mix(in srgb,var(--donker) 14%,transparent)}
+.stijl-industrieel .kaartje::before{display:none}
+.stijl-industrieel .label::before{width:12px;height:12px;background:var(--accent)}
+
+/* 2 Blauwdruk (aannemer): technisch raster, lijnen, monospace labels */
+body.stijl-blauwdruk{--kopfont:"Space Grotesk",sans-serif!important;background-image:linear-gradient(color-mix(in srgb,var(--donker) 5%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--donker) 5%,transparent) 1px,transparent 1px);background-size:32px 32px}
+.stijl-blauwdruk .held.vol{background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/40px 40px,#173a63}
+.stijl-blauwdruk :is(.label,.held .soort,.nr-klein,.vb-mono,.lijst b){font-family:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace;letter-spacing:.06em}
+.stijl-blauwdruk :is(.scene-kader,.film-kader,.drie-d,.sfeer,.kaartje,.lijst,.formulier,.stappen li,.vraag,.glas,.contact-kaarten div,.vinkjes li){border-radius:4px}
+.stijl-blauwdruk .kaartje,.stijl-blauwdruk .stappen li,.stijl-blauwdruk .vraag{background:var(--grond);box-shadow:none;border:1.5px solid var(--donker)}
+.stijl-blauwdruk .kaartje::before{inset:auto;top:10px;left:10px;width:14px;height:14px;border-radius:0;background:none;border-left:2px solid var(--accent);border-top:2px solid var(--accent)}
+.stijl-blauwdruk .knop{border-radius:4px;box-shadow:inset 0 0 0 2px var(--donker)}
+.stijl-blauwdruk .bol{border-radius:4px;background:none;color:var(--donker);box-shadow:inset 0 0 0 2px var(--donker)}
+.stijl-blauwdruk .sectie.donker,.stijl-blauwdruk .slot,.stijl-blauwdruk .voet,.stijl-blauwdruk .loopband{background-color:#173a63}
+
+/* 3 Krijtbord (bistro): donker bord, krijtletters, stippellijnen */
+body.stijl-krijtbord{--kopfont:"Segoe Print","Bradley Hand","Chalkboard SE","Comic Sans MS",cursive!important;background:#f4efe6}
+.stijl-krijtbord .held.magazine{background:radial-gradient(ellipse at 30% 20%,#3a3f3b,#232624);color:#f3efe2}
+.stijl-krijtbord .held.magazine .soort{color:var(--accent);opacity:1}
+.stijl-krijtbord h1,.stijl-krijtbord h2{font-weight:700;letter-spacing:0}
+.stijl-krijtbord .held h1{text-shadow:0 0 1px rgba(255,255,255,.6),0 0 12px rgba(255,255,255,.15)}
+.stijl-krijtbord .knop{border-radius:6px;background:#f3efe2;color:#232624}.stijl-krijtbord .knop.tweede{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor;border:0}
+.stijl-krijtbord :is(.kaartje,.lijst,.stappen li,.vraag,.formulier){border-radius:6px;box-shadow:none;border:2px dashed color-mix(in srgb,#232624 35%,transparent);background:#fffdf8}
+.stijl-krijtbord .kaartje::before{display:none}
+.stijl-krijtbord .sectie.zacht,.stijl-krijtbord .sectie.donker,.stijl-krijtbord .slot,.stijl-krijtbord .voet,.stijl-krijtbord .loopband{background:#232624;color:#f3efe2}
+.stijl-krijtbord .sectie.zacht .lijst{background:transparent;border-color:rgba(243,239,226,.35);color:#f3efe2}.stijl-krijtbord .sectie.zacht .lijst b{color:var(--accent)}
+.stijl-krijtbord .lijst i{border-bottom-style:dashed}
+
+/* 4 Retro (koffiebar): dikke lijnen, harde schaduw, ronde vormen */
+body.stijl-retro{--kopfont:"Space Grotesk",sans-serif!important;background:#fff3e2}
+.stijl-retro h1{font-weight:700;letter-spacing:-.03em}
+.stijl-retro :is(.scene-kader,.film-kader,.drie-d,.kaartje,.lijst,.formulier,.stappen li,.vraag,.glas,.sfeer,.contact-kaarten div){border:3px solid #2b1b17;box-shadow:7px 7px 0 #2b1b17;border-radius:28px}
+.stijl-retro .knop{border:3px solid #2b1b17;box-shadow:5px 5px 0 #2b1b17}.stijl-retro .knop:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #2b1b17}.stijl-retro .knop::after{display:none}
+.stijl-retro .held.kaart{background:radial-gradient(circle at 85% 20%,var(--accent) 0 120px,transparent 121px),radial-gradient(circle at 85% 20%,#ffd166 0 200px,transparent 201px),var(--donker)}
+.stijl-retro .loopband{background:#ffd166;color:#2b1b17;border-block:3px solid #2b1b17}.stijl-retro .loopband .ic{color:var(--accent)}
+.stijl-retro .kaartje::before{background:#ffd166;opacity:.6}
+.stijl-retro .bol{border:3px solid #2b1b17;box-shadow:3px 3px 0 #2b1b17;border-radius:50%}
+.stijl-retro .sectie.donker{background:var(--accent);color:#2b1b17}.stijl-retro .sectie.donker .vinkjes li{background:#fff3e2;border:3px solid #2b1b17}.stijl-retro .sectie.donker .label{color:#2b1b17}
+
+/* 5 Luxe (hotel): veel ruimte, dunne gouden lijnen, gecentreerd, verfijnd */
+body.stijl-luxe{--kopfont:"Playfair Display",Georgia,serif!important;background:#fbf8f2;letter-spacing:.01em}
+.stijl-luxe h1,.stijl-luxe h2{font-weight:500;letter-spacing:.005em}
+.stijl-luxe .menu .rij{justify-content:center;flex-direction:column;gap:6px;padding:14px 0}
+.stijl-luxe .merk{font-weight:500;letter-spacing:.24em;text-transform:uppercase;font-size:1.05rem}.stijl-luxe .merk-ic{background:none;color:#b8955a;border:1px solid #b8955a;border-radius:50%}
+.stijl-luxe .links{gap:34px;font-size:.78rem;text-transform:uppercase;letter-spacing:.22em}
+.stijl-luxe .held .twee{grid-template-columns:1fr;text-align:center;justify-items:center}.stijl-luxe .held .sub{margin-inline:auto}.stijl-luxe .knoppen{justify-content:center}
+.stijl-luxe .held.vol .twee>div:last-child{justify-items:center;width:min(760px,100%)}
+.stijl-luxe .knop{border-radius:0;background:#b8955a;color:#fff;text-transform:uppercase;letter-spacing:.2em;font-size:.8rem;font-weight:600;padding:17px 34px}
+.stijl-luxe .knop.tweede{color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.stijl-luxe :is(.scene-kader,.film-kader,.drie-d,.sfeer,.kaartje,.lijst,.formulier,.stappen li,.vraag,.glas,.contact-kaarten div,.vinkjes li,.bol,.nr){border-radius:0}
+.stijl-luxe .kaartje,.stijl-luxe .stappen li,.stijl-luxe .vraag{box-shadow:none;border:1px solid #e3d6bf;text-align:center}.stijl-luxe .kaartje::before{display:none}
+.stijl-luxe .bol{background:none;color:#b8955a;box-shadow:none;border:1px solid #b8955a;border-radius:50%}
+.stijl-luxe .label{color:#b8955a;letter-spacing:.3em;justify-content:center;width:100%}.stijl-luxe .label::before{width:40px;height:1px}
+.stijl-luxe .sectie h2{text-align:center}.stijl-luxe #diensten .binnen>.label{display:flex}
+.stijl-luxe .loopband{background:#fbf8f2;color:var(--donker);border-block:1px solid #e3d6bf;font-style:italic}.stijl-luxe .loopband>div{font-weight:500}.stijl-luxe .loopband .ic{color:#b8955a}
+
+/* 6 Mode (kapsalon): redactioneel, zwart wit roze, enorme letters, cursief */
+body.stijl-mode{--kopfont:"Playfair Display",Georgia,serif!important;background:#fff}
+.stijl-mode .held.magazine h1{font-size:clamp(3.6rem,10vw,8.4rem);font-style:italic;font-weight:500;letter-spacing:-.04em;line-height:.92}
+.stijl-mode h2{font-style:italic;font-weight:500;font-size:clamp(2.2rem,5vw,4rem)}
+.stijl-mode .held.magazine{border-bottom:1px solid #111}
+.stijl-mode .menu{background:#fff;border-bottom:1px solid #111}.stijl-mode .merk{font-style:italic;font-weight:700}.stijl-mode .merk-ic{border-radius:50%;background:var(--accent);color:#111}
+.stijl-mode .knop{border-radius:0;background:#111;color:#fff;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem}.stijl-mode .knop.tweede{background:none;color:#111;box-shadow:none;text-decoration:underline;text-underline-offset:6px}
+.stijl-mode :is(.scene-kader,.film-kader,.drie-d,.sfeer,.sfeer-beeld.tegel,.lijst,.formulier,.vraag,.glas,.contact-kaarten div){border-radius:0}
+.stijl-mode .kaarten{gap:0;border-top:1px solid #111}.stijl-mode .kaartje{border-radius:0;box-shadow:none;border-right:1px solid #111;border-bottom:1px solid #111;background:#fff}.stijl-mode .kaartje::before{display:none}
+.stijl-mode .nr-klein{position:static;display:block;font-size:4rem;font-style:italic;opacity:1;color:var(--accent);line-height:1;margin-bottom:10px}
+.stijl-mode .bol{display:none}
+.stijl-mode .loopband{background:var(--accent);color:#111}.stijl-mode .loopband>div{font-style:italic;font-size:2.2rem}.stijl-mode .loopband .ic{color:#111}
+.stijl-mode .sectie.donker,.stijl-mode .slot,.stijl-mode .voet{background:#111}
+
+/* 7 Vintage (barbier): donker, goud, dubbele lijnen, embleem */
+body.stijl-vintage{--kopfont:"Playfair Display",Georgia,serif!important;background:#f4ede1}
+.stijl-vintage h1,.stijl-vintage h2{text-transform:uppercase;letter-spacing:.06em}
+.stijl-vintage .held.vol{background:radial-gradient(circle at 50% 0,#2b2620,#111);text-align:center}
+.stijl-vintage .held .twee{grid-template-columns:1fr;justify-items:center}.stijl-vintage .held .sub{margin-inline:auto}.stijl-vintage .knoppen{justify-content:center}
+.stijl-vintage .held.vol .twee>div:last-child{grid-template-columns:auto auto;justify-items:center;align-items:center}
+.stijl-vintage .held .soort::before,.stijl-vintage .held .soort::after{content:" ★ ";color:var(--accent)}
+.stijl-vintage .held h1{border-block:3px double var(--accent);padding:18px 0;display:inline-block}
+.stijl-vintage .knop{border-radius:2px;outline:1px solid var(--accent);outline-offset:4px;text-transform:uppercase;letter-spacing:.14em}
+.stijl-vintage :is(.kaartje,.lijst,.formulier,.stappen li,.vraag,.contact-kaarten div,.glas){border-radius:2px;box-shadow:none;border:3px double #8a6d3b;background:#fbf7ef}
+.stijl-vintage .kaartje{text-align:center}.stijl-vintage .kaartje::before{display:none}
+.stijl-vintage .bol{border-radius:50%;background:#111;color:var(--accent);box-shadow:0 0 0 3px #fbf7ef,0 0 0 5px var(--accent)}
+.stijl-vintage .merk-ic{border-radius:50%;box-shadow:0 0 0 2px var(--accent)}
+.stijl-vintage .loopband{background:#111;color:var(--accent);border-block:3px double var(--accent);text-transform:uppercase;letter-spacing:.1em}
+.stijl-vintage :is(.sfeer,.scene-kader){border-radius:50% 50% 4px 4px/30% 30% 4px 4px}
+
+/* 8 Pastel (nagelstudio): zacht, speels, blobvormen, bubbels */
+body.stijl-pastel{--kopfont:"Space Grotesk",sans-serif!important;background:linear-gradient(180deg,#fff7fb,#f6f0ff)}
+.stijl-pastel .held.kaart{background:radial-gradient(circle at 10% 20%,#ffd6e8,transparent 40%),radial-gradient(circle at 90% 80%,#e3d7ff,transparent 45%),radial-gradient(circle at 70% 10%,#d6f4ff,transparent 35%),#fff7fb;color:var(--donker)}
+.stijl-pastel .held.kaart .knop.tweede{color:var(--donker)}
+.stijl-pastel :is(.scene-kader,.film-kader,.drie-d){border-radius:58% 42% 48% 52%/46% 52% 48% 54%;animation:blob 14s ease-in-out infinite}
+@keyframes blob{50%{border-radius:42% 58% 55% 45%/55% 45% 55% 45%}}
+.stijl-pastel .knop{background:linear-gradient(120deg,var(--accent),#c084fc);color:#fff;box-shadow:0 12px 26px -10px #c084fc}
+.stijl-pastel :is(.kaartje,.lijst,.formulier,.stappen li,.vraag,.contact-kaarten div){border-radius:36px;box-shadow:0 20px 50px -30px #c084fc;border:0}
+.stijl-pastel .kaartje:nth-child(2n){background:#fdf2ff}.stijl-pastel .kaartje:nth-child(3n){background:#f0f9ff}
+.stijl-pastel .bol{border-radius:50%;background:linear-gradient(140deg,#ffd6e8,#e3d7ff);color:var(--donker)}
+.stijl-pastel .sfeer{border-radius:999px 999px 36px 36px}
+.stijl-pastel .loopband{background:linear-gradient(90deg,#ffd6e8,#e3d7ff,#d6f4ff);color:var(--donker)}.stijl-pastel .loopband .ic{color:var(--accent)}
+.stijl-pastel .sectie.donker,.stijl-pastel .slot{background:linear-gradient(135deg,var(--donker),#7c3aed)}
+
+/* 9 Spa (schoonheidssalon): rust, bogen, zand en salie, dunne letters */
+body.stijl-spa{--kopfont:"Playfair Display",Georgia,serif!important;background:#f6f3ec}
+.stijl-spa h1,.stijl-spa h2{font-weight:500}
+.stijl-spa .held.split{background:#efe9dc}
+.stijl-spa .aurora,.stijl-spa .deeltjes{opacity:.25}
+.stijl-spa :is(.scene-kader,.film-kader,.drie-d){border-radius:999px 999px 24px 24px;aspect-ratio:4/5;max-width:460px;margin-left:auto}
+.stijl-spa .sfeer{border-radius:999px 999px 18px 18px;min-height:380px}
+.stijl-spa .knop{background:var(--donker);color:#f6f3ec;font-weight:500;letter-spacing:.06em}.stijl-spa .knop::after{display:none}
+.stijl-spa :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){box-shadow:none;background:#fffdf8;border:1px solid #e2dccd;border-radius:18px}
+.stijl-spa .kaartje{text-align:center;padding:40px 26px}.stijl-spa .kaartje::before{display:none}
+.stijl-spa .bol{background:#e7eedd;color:var(--donker);box-shadow:none;border-radius:50%}
+.stijl-spa .loopband{background:#e7eedd;color:var(--donker)}.stijl-spa .loopband>div{font-weight:500;font-style:italic}
+.stijl-spa .sectie.donker,.stijl-spa .slot,.stijl-spa .voet{background:#4b5b52}
+
+/* 10 Zwitsers (kinesist): strak raster, grote cijfers, lijnen, geen versiering */
+body.stijl-zwitsers{--kopfont:Inter,system-ui,sans-serif!important;background:#fff}
+.stijl-zwitsers h1{font-weight:800;letter-spacing:-.045em}.stijl-zwitsers h2{font-weight:800;letter-spacing:-.03em}
+.stijl-zwitsers .aurora,.stijl-zwitsers .deeltjes{display:none}
+.stijl-zwitsers .held.split{border-bottom:2px solid var(--donker)}
+.stijl-zwitsers :is(.scene-kader,.film-kader,.drie-d,.sfeer,.lijst,.formulier,.vraag,.glas,.contact-kaarten div,.vinkjes li){border-radius:8px}
+.stijl-zwitsers .knop{border-radius:8px;background:var(--donker);color:#fff}.stijl-zwitsers .knop::after{display:none}
+.stijl-zwitsers .kaarten{gap:0;border-top:2px solid var(--donker)}
+.stijl-zwitsers .kaartje{border-radius:0;box-shadow:none;background:none;border-bottom:1px solid color-mix(in srgb,var(--donker) 20%,transparent);padding:28px 20px 28px 0}.stijl-zwitsers .kaartje::before{display:none}
+.stijl-zwitsers .nr-klein{position:static;display:block;font-size:3.2rem;font-weight:800;opacity:1;color:var(--accent);margin-bottom:10px;line-height:1}
+.stijl-zwitsers .bol{display:none}
+.stijl-zwitsers .label::before{display:none}.stijl-zwitsers .label{color:var(--donker);border-bottom:2px solid var(--accent);padding-bottom:4px}
+.stijl-zwitsers .loopband{background:var(--accent);color:var(--donker)}.stijl-zwitsers .loopband .ic{color:var(--donker)}
+
+/* 11 Glas (tandarts): matglas, zachte kleurvlakken, zwevend */
+body.stijl-glas{--kopfont:Inter,system-ui,sans-serif!important;background:radial-gradient(circle at 0 0,#dbeafe,transparent 40%),radial-gradient(circle at 100% 30%,#e0f2fe,transparent 40%),radial-gradient(circle at 30% 100%,#ede9fe,transparent 40%),#f8fcff;background-attachment:fixed}
+.stijl-glas h1{font-weight:800;letter-spacing:-.035em;background:linear-gradient(120deg,var(--donker),#2563eb);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stijl-glas .held.kaart{background:transparent;color:var(--donker)}.stijl-glas .held.kaart .knop.tweede{color:var(--donker)}
+.stijl-glas :is(.kaartje,.lijst,.formulier,.stappen li,.vraag,.contact-kaarten div){background:rgba(255,255,255,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.9);box-shadow:0 20px 50px -30px rgba(37,99,235,.45);border-radius:28px}
+.stijl-glas .kaartje::before{background:radial-gradient(closest-side,#bae6fd,transparent)}
+.stijl-glas .knop{background:linear-gradient(120deg,#38bdf8,#2563eb);color:#fff;box-shadow:0 14px 30px -12px #2563eb}
+.stijl-glas .menu{background:rgba(255,255,255,.5)}
+.stijl-glas .loopband{background:rgba(255,255,255,.6);color:var(--donker);backdrop-filter:blur(10px)}
+.stijl-glas .sectie.zacht{background:transparent}
+.stijl-glas .sectie.donker,.stijl-glas .slot{background:linear-gradient(135deg,#0c2d48,#1e40af)}
+
+/* 12 Botanisch (bloemist): papier, cursieve schreef, bladvormen */
+body.stijl-botanisch{--kopfont:"Playfair Display",Georgia,serif!important;background:#fbf6ee}
+.stijl-botanisch h1,.stijl-botanisch h2{font-style:italic;font-weight:500}
+.stijl-botanisch .held.magazine{background:radial-gradient(circle at 90% 10%,#fde2d6,transparent 40%),#fbf6ee}
+.stijl-botanisch :is(.film-kader,.scene-kader,.drie-d,.sfeer-beeld.tegel,.sfeer){border-radius:0 120px 0 120px}
+.stijl-botanisch :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){border-radius:0 40px 0 40px;box-shadow:none;border:1px solid #e8d8c6;background:#fffdf8}
+.stijl-botanisch .kaartje::before{background:#e9f2e1;border-radius:0 100% 0 100%}
+.stijl-botanisch .bol{border-radius:0 50% 0 50%;background:#4d7c4a;box-shadow:none}
+.stijl-botanisch .knop{border-radius:0 22px 0 22px;background:#4d7c4a;color:#fff}
+.stijl-botanisch .label{color:#4d7c4a;font-style:italic;text-transform:none;letter-spacing:.02em;font-family:var(--kopfont);font-size:1.05rem}.stijl-botanisch .label::before{content:"❀";width:auto;height:auto;background:none}
+.stijl-botanisch .loopband{background:#4d7c4a}.stijl-botanisch .loopband>div{font-style:italic;font-weight:500}
+.stijl-botanisch .sectie.donker,.stijl-botanisch .slot,.stijl-botanisch .voet{background:#2f4a2d}
+
+/* 13 Ambacht (bakker): kraftpapier, stempels, stippellijnen */
+body.stijl-ambacht{--kopfont:Georgia,"Times New Roman",serif!important;background:#efe2cc;background-image:radial-gradient(rgba(62,42,20,.06) 1px,transparent 1px);background-size:6px 6px}
+.stijl-ambacht h1,.stijl-ambacht h2{font-weight:700;letter-spacing:-.01em}
+.stijl-ambacht .held.kaart{background:#3e2a14;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:6px 6px}
+.stijl-ambacht .held .soort{display:inline-block;border:2px solid var(--accent);padding:6px 14px;border-radius:999px;transform:rotate(-3deg)}
+.stijl-ambacht :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){background:#fbf4e6;border:2px dashed #b68a4e;box-shadow:none;border-radius:10px}
+.stijl-ambacht .kaartje::before{display:none}
+.stijl-ambacht .kaartje:nth-child(odd){transform:rotate(-.8deg)}.stijl-ambacht .kaartje:nth-child(even){transform:rotate(.8deg)}
+.stijl-ambacht .bol{border-radius:50%;background:none;color:#a0441c;border:2px solid #a0441c;box-shadow:none;transform:rotate(-10deg)}
+.stijl-ambacht .knop{border-radius:8px;background:#a0441c;color:#fff8ec}
+.stijl-ambacht .loopband{background:#a0441c}.stijl-ambacht .loopband .ic{color:#efe2cc}
+.stijl-ambacht .sectie.zacht{background:#e4d2b3}.stijl-ambacht .sectie.donker,.stijl-ambacht .slot,.stijl-ambacht .voet{background:#3e2a14}
+
+/* 14 Zakelijk (boekhouder): strak marineblauw, cijfers, betrouwbaar */
+body.stijl-zakelijk{--kopfont:Inter,system-ui,sans-serif!important;background:#f4f6fa}
+.stijl-zakelijk h1{font-weight:800;letter-spacing:-.03em;font-size:clamp(2.4rem,5.4vw,4.2rem)}
+.stijl-zakelijk .held.split{background:linear-gradient(90deg,#fff 58%,var(--donker) 58%)}
+.stijl-zakelijk .aurora,.stijl-zakelijk .deeltjes{display:none}
+.stijl-zakelijk :is(.scene-kader,.film-kader,.drie-d,.sfeer,.kaartje,.lijst,.formulier,.stappen li,.vraag,.glas,.contact-kaarten div,.vinkjes li){border-radius:6px}
+.stijl-zakelijk .knop{border-radius:6px;background:var(--donker);color:#fff}.stijl-zakelijk .knop::after{display:none}
+.stijl-zakelijk .kaartje{box-shadow:0 1px 3px rgba(15,23,42,.12);border-left:4px solid var(--accent)}.stijl-zakelijk .kaartje::before{display:none}
+.stijl-zakelijk .bol{border-radius:6px;background:var(--zacht);color:var(--donker);box-shadow:none}
+.stijl-zakelijk .loopband{background:#fff;color:var(--donker);border-block:1px solid #dbe2ee}.stijl-zakelijk .loopband>div{font-size:1.15rem;font-weight:600}
+.stijl-zakelijk .label{color:#2563eb}.stijl-zakelijk .label::before{display:none}
+
+/* 15 Minimaal (architect): zwart wit, dunne lijnen, veel wit, geen schaduw */
+body.stijl-minimaal{--kopfont:"Space Grotesk",sans-serif!important;background:#fff;color:#111}
+.stijl-minimaal h1{font-weight:500;letter-spacing:-.05em}.stijl-minimaal h2{font-weight:500;letter-spacing:-.03em}
+.stijl-minimaal .aurora,.stijl-minimaal .deeltjes{display:none}
+.stijl-minimaal *{box-shadow:none!important}
+.stijl-minimaal :is(.scene-kader,.film-kader,.drie-d,.sfeer,.sfeer-beeld.tegel,.kaartje,.lijst,.formulier,.stappen li,.vraag,.glas,.contact-kaarten div,.vinkjes li,.merk-ic,.bol,.nr){border-radius:0}
+.stijl-minimaal :is(.film-kader,.scene-kader,.sfeer,.sfeer-beeld.tegel){filter:grayscale(1) contrast(1.1)}
+.stijl-minimaal .kaartje,.stijl-minimaal .stappen li,.stijl-minimaal .vraag,.stijl-minimaal .lijst,.stijl-minimaal .formulier{border:1px solid #111;background:#fff}.stijl-minimaal .kaartje::before{display:none}
+.stijl-minimaal .knop{border-radius:0;background:#111;color:#fff;font-weight:500}.stijl-minimaal .knop::after{display:none}.stijl-minimaal .knop.tweede{background:none;color:#111;box-shadow:inset 0 0 0 1px #111!important}
+.stijl-minimaal .bol{background:none;color:#111;font-size:1.3rem;width:auto;height:auto;margin-bottom:24px}
+.stijl-minimaal .label{color:#111;font-weight:500}.stijl-minimaal .label::before{width:40px;height:1px}
+.stijl-minimaal .loopband{background:#fff;color:#111;border-block:1px solid #111}.stijl-minimaal .loopband>div{font-weight:400}.stijl-minimaal .loopband .ic{color:#111}
+.stijl-minimaal .sectie.donker,.stijl-minimaal .slot,.stijl-minimaal .voet{background:#111}.stijl-minimaal .sectie.donker .vinkjes li{background:none;border-bottom:1px solid rgba(255,255,255,.2)}
+
+/* 16 Race (garage): donker, rood neon, schuine vormen, snelheid */
+body.stijl-race{--kopfont:"Barlow Condensed","Arial Narrow",sans-serif!important;background:#0b0f19;color:#e5e7eb}
+.stijl-race h1,.stijl-race h2,.stijl-race h3{font-style:italic;text-transform:uppercase;font-weight:800;letter-spacing:.01em}
+.stijl-race .menu{background:rgba(11,15,25,.85);border-color:rgba(239,68,68,.3)}.stijl-race .merk{color:#fff;font-style:italic}
+.stijl-race .held.vol{background:linear-gradient(105deg,#0b0f19 55%,#1b0a0d)}
+.stijl-race .held.vol::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(105deg,transparent 0 80px,rgba(239,68,68,.06) 80px 84px);z-index:-1}
+.stijl-race .knop{transform:skewX(-12deg);border-radius:2px;box-shadow:0 0 24px -4px var(--accent)}.stijl-race .knop:hover{transform:skewX(-12deg) translateY(-3px)}
+.stijl-race :is(.scene-kader,.film-kader,.drie-d,.sfeer){border-radius:4px;box-shadow:0 0 0 1px rgba(239,68,68,.5),0 0 50px -10px rgba(239,68,68,.5)}
+.stijl-race :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){background:#121826;color:#e5e7eb;border-radius:4px;border:1px solid #1f2937;box-shadow:none;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%)}
+.stijl-race .kaartje::before{background:rgba(239,68,68,.12)}.stijl-race .kaartje:hover{border-color:var(--accent)}
+.stijl-race .meer,.stijl-race .lijst b,.stijl-race .open strong,.stijl-race .glas-kop{color:#fff}
+.stijl-race .bol{border-radius:4px;transform:skewX(-10deg)}
+.stijl-race .formulier input,.stijl-race .formulier textarea{background:#0b0f19;color:#fff;border-color:#1f2937}
+.stijl-race .sectie.zacht{background:#121826}.stijl-race .sectie.donker,.stijl-race .slot,.stijl-race .voet,.stijl-race .loopband{background:#05070d}
+.stijl-race .loopband>div{font-style:italic;text-transform:uppercase}
+.stijl-race .melding{background:#1f2937}
+
+/* 17 Brutaal (taxi): fel geel, dikke zwarte randen, grote letters, dambord */
+body.stijl-brutaal{--kopfont:Impact,"Haettenschweiler","Arial Narrow Bold","Barlow Condensed",sans-serif!important;background:#fffbea}
+.stijl-brutaal h1,.stijl-brutaal h2{text-transform:uppercase;font-weight:400;letter-spacing:.01em;line-height:.95}
+.stijl-brutaal .held.kaart{background:var(--accent);color:#111}.stijl-brutaal .held .soort{color:#111;background:#fff;display:inline-block;padding:4px 10px;border:3px solid #111}
+.stijl-brutaal .held.kaart::after{content:"";position:absolute;left:0;right:0;bottom:0;height:28px;background:conic-gradient(#111 25%,#fff 0 50%,#111 0 75%,#fff 0) 0 0/28px 28px}
+.stijl-brutaal .aurora,.stijl-brutaal .deeltjes{display:none}
+.stijl-brutaal :is(.scene-kader,.film-kader,.drie-d,.sfeer,.kaartje,.lijst,.formulier,.stappen li,.vraag,.glas,.contact-kaarten div,.vinkjes li,.merk-ic,.bol,.nr){border-radius:0;border:3px solid #111;box-shadow:8px 8px 0 #111}
+.stijl-brutaal .knop{border-radius:0;background:#111;color:var(--accent);border:3px solid #111;text-transform:uppercase}.stijl-brutaal .knop.tweede{background:#fff;color:#111}.stijl-brutaal .knop::after{display:none}
+.stijl-brutaal .kaartje::before{display:none}.stijl-brutaal .kaartje:hover{background:var(--accent)}
+.stijl-brutaal .loopband{background:#111;color:var(--accent)}.stijl-brutaal .loopband>div{font-size:2rem;text-transform:uppercase;font-weight:400}
+.stijl-brutaal .menu{background:#fff;border-bottom:3px solid #111}
+.stijl-brutaal .sectie.donker,.stijl-brutaal .slot,.stijl-brutaal .voet{background:#111}.stijl-brutaal .sectie.donker .vinkjes li{border-color:var(--accent);box-shadow:6px 6px 0 var(--accent);background:#111}
+
+/* 18 Hout (schrijnwerker): houtnerf, warm, ingelijste kaders */
+body.stijl-hout{--kopfont:"Playfair Display",Georgia,serif!important;background:#f7efe5}
+.stijl-hout .held.magazine{background:repeating-linear-gradient(92deg,#3a2c22 0 3px,#43332700 3px 18px),repeating-linear-gradient(88deg,rgba(255,255,255,.03) 0 1px,transparent 1px 9px),linear-gradient(180deg,#3a2c22,#2a1f18);color:#f7efe5}
+.stijl-hout .held.magazine .soort{color:var(--accent);opacity:1}
+.stijl-hout :is(.film-kader,.scene-kader,.drie-d,.sfeer-beeld.tegel,.sfeer){border-radius:6px;border:10px solid #8b5e3c;box-shadow:inset 0 0 0 2px #c08552,0 30px 60px -30px rgba(0,0,0,.6)}
+.stijl-hout :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){border-radius:6px;background:#fffaf3;box-shadow:inset 0 0 0 6px #f3e3d3,inset 0 0 0 7px #c08552}
+.stijl-hout .kaartje{padding:34px}.stijl-hout .kaartje::before{display:none}
+.stijl-hout .bol{border-radius:6px;background:repeating-linear-gradient(95deg,#8b5e3c 0 4px,#a06d46 4px 9px)}
+.stijl-hout .knop{border-radius:6px}
+.stijl-hout .loopband{background:#8b5e3c}.stijl-hout .loopband>div{font-style:italic}
+.stijl-hout .sectie.zacht{background:#efe0cd}.stijl-hout .sectie.donker,.stijl-hout .slot,.stijl-hout .voet{background:#2a1f18}
+
+/* 19 Water (loodgieter): fris, golvende overgangen, druppelvormen */
+body.stijl-water{--kopfont:"Space Grotesk",sans-serif!important;background:#f3fcff}
+.stijl-water .held.split{background:linear-gradient(180deg,#e0f7ff,#f3fcff);padding-bottom:150px}
+.stijl-water .held.split::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-2px;height:90px;background:var(--donker);-webkit-mask:radial-gradient(60px 46px at 50% 0,transparent 98%,#000) 0 0/120px 100% repeat-x;mask:radial-gradient(60px 46px at 50% 0,transparent 98%,#000) 0 0/120px 100% repeat-x;animation:golfje 9s linear infinite}
+@keyframes golfje{to{transform:translateX(120px)}}
+.stijl-water :is(.scene-kader,.film-kader,.drie-d){border-radius:50% 50% 50% 8px}
+.stijl-water .bol{border-radius:50% 50% 50% 4px;transform:rotate(-45deg)}.stijl-water .bol .ic{transform:rotate(45deg)}
+.stijl-water .knop{background:linear-gradient(120deg,#22d3ee,#0284c7);color:#fff}
+.stijl-water :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){border-radius:30px;box-shadow:0 18px 40px -28px #0284c7;border:1px solid #cdf2fb}
+.stijl-water .kaartje::before{background:linear-gradient(180deg,#cffafe,#a5f3fc)}
+.stijl-water .sfeer{border-radius:30px 30px 120px 30px}
+.stijl-water .loopband{background:#0284c7}
+
+/* 20 Neon (elektricien): donker, lichtgevende randen, raster, monospace */
+body.stijl-neon{--kopfont:"Space Grotesk",sans-serif!important;background:#0d0b24;color:#e2e8f0}
+.stijl-neon h1{text-shadow:0 0 30px color-mix(in srgb,var(--accent) 50%,transparent)}
+.stijl-neon .held.vol{background:linear-gradient(rgba(163,230,53,.06) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(163,230,53,.06) 1px,transparent 1px) 0 0/44px 44px,#0d0b24}
+.stijl-neon .menu{background:rgba(13,11,36,.85);border-color:rgba(163,230,53,.25)}.stijl-neon .merk{color:#fff}
+.stijl-neon :is(.label,.held .soort,.nr-klein,.lijst b){font-family:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace}
+.stijl-neon :is(.scene-kader,.film-kader,.drie-d,.sfeer){border-radius:14px;box-shadow:0 0 0 1px var(--accent),0 0 40px -6px var(--accent)}
+.stijl-neon :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){background:#15123a;color:#e2e8f0;border-radius:14px;border:1px solid rgba(163,230,53,.35);box-shadow:none}
+.stijl-neon .kaartje:hover{box-shadow:0 0 30px -6px var(--accent)}.stijl-neon .kaartje::before{background:radial-gradient(closest-side,rgba(163,230,53,.18),transparent)}
+.stijl-neon .meer,.stijl-neon .lijst b,.stijl-neon .open strong,.stijl-neon .glas-kop{color:#fff}
+.stijl-neon .knop{box-shadow:0 0 24px -2px var(--accent);border-radius:10px}.stijl-neon .knop.tweede{box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent)}
+.stijl-neon .formulier input,.stijl-neon .formulier textarea{background:#0d0b24;color:#fff;border-color:rgba(163,230,53,.3)}
+.stijl-neon .sectie.zacht{background:#15123a}.stijl-neon .sectie.donker,.stijl-neon .slot,.stijl-neon .voet,.stijl-neon .loopband{background:#07061a}
+.stijl-neon .melding{background:#1f1b4d}
+
+/* 21 Natuur (tuinaannemer): aardetinten, organische vormen, lagen */
+body.stijl-natuur{--kopfont:"Space Grotesk",sans-serif!important;background:#f5f1e8}
+.stijl-natuur .held.split{background:radial-gradient(ellipse 70% 60% at 100% 100%,#dfe8c9,transparent),radial-gradient(ellipse 50% 50% at 0 0,#ecf3dc,transparent),#f5f1e8}
+.stijl-natuur h1{font-weight:700;letter-spacing:-.03em}
+.stijl-natuur :is(.scene-kader,.film-kader,.drie-d){border-radius:160px 24px 160px 24px}
+.stijl-natuur .sfeer{border-radius:100px 20px}
+.stijl-natuur :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){border-radius:40px 12px;background:#fffdf7;box-shadow:0 20px 40px -32px #14532d}
+.stijl-natuur .kaartje::before{background:#e5efd2;border-radius:60% 40% 70% 30%}
+.stijl-natuur .bol{border-radius:50% 0;background:#14532d;color:#d9f99d}
+.stijl-natuur .knop{background:#14532d;color:#f5f1e8;border-radius:30px 6px}
+.stijl-natuur .loopband{background:#6b4f2e}
+.stijl-natuur .sectie.donker,.stijl-natuur .slot,.stijl-natuur .voet{background:#1f3b24}
+
+/* 22 Sport (personal trainer): energiek, schuine sneden, zwaar cursief */
+body.stijl-sport{--kopfont:"Barlow Condensed","Arial Narrow",sans-serif!important;background:#f7f7f7}
+.stijl-sport h1,.stijl-sport h2{text-transform:uppercase;font-style:italic;font-weight:800;letter-spacing:-.01em;line-height:.92}
+.stijl-sport .held.vol h1{font-size:clamp(3.4rem,9vw,7.4rem)}
+.stijl-sport .held.vol{clip-path:polygon(0 0,100% 0,100% 88%,0 100%);padding-bottom:170px;background:linear-gradient(115deg,#0a0a0a 60%,var(--accent) 60.2%)}
+.stijl-sport .sectie.donker,.stijl-sport .slot{clip-path:polygon(0 6%,100% 0,100% 94%,0 100%);padding:140px 0}
+.stijl-sport .knop{border-radius:0;transform:skewX(-10deg);text-transform:uppercase;font-style:italic}.stijl-sport .knop:hover{transform:skewX(-10deg) translateY(-3px)}
+.stijl-sport :is(.scene-kader,.film-kader,.drie-d,.sfeer,.kaartje,.lijst,.formulier,.stappen li,.vraag,.contact-kaarten div){border-radius:0}
+.stijl-sport .kaartje{border-bottom:6px solid var(--accent);box-shadow:0 20px 40px -30px #000}.stijl-sport .kaartje::before{display:none}
+.stijl-sport .kaartje:hover{background:#0a0a0a;color:#fff}.stijl-sport .kaartje:hover .meer{color:var(--accent)}
+.stijl-sport .bol{border-radius:0;transform:skewX(-10deg)}
+.stijl-sport .loopband{background:var(--accent);color:#0a0a0a;transform:rotate(-1.5deg);margin:20px -10px}.stijl-sport .loopband>div{text-transform:uppercase;font-style:italic;font-size:2rem}.stijl-sport .loopband .ic{color:#0a0a0a}
+
+/* 23 Cartoon (trimsalon): vrolijk, dikke omlijning, schuin, stippen */
+body.stijl-cartoon{--kopfont:"Arial Rounded MT Bold","Trebuchet MS","Segoe UI",sans-serif!important;background:#fff8ef;background-image:radial-gradient(#ffd8b0 2px,transparent 2px);background-size:26px 26px}
+.stijl-cartoon h1,.stijl-cartoon h2{font-weight:800;letter-spacing:-.01em}
+.stijl-cartoon .held.kaart{background:#ffe0c2;color:var(--donker)}.stijl-cartoon .held.kaart .knop.tweede{color:var(--donker)}
+.stijl-cartoon .held h1 .w:nth-child(odd){color:var(--accent)}
+.stijl-cartoon :is(.scene-kader,.film-kader,.drie-d,.sfeer,.kaartje,.lijst,.formulier,.stappen li,.vraag,.glas,.contact-kaarten div){border:3px solid var(--donker);border-radius:26px;box-shadow:0 6px 0 var(--donker)}
+.stijl-cartoon .kaartje:nth-child(1){transform:rotate(-2deg)}.stijl-cartoon .kaartje:nth-child(2){transform:rotate(1.5deg)}.stijl-cartoon .kaartje:nth-child(3){transform:rotate(-1deg)}.stijl-cartoon .kaartje:nth-child(4){transform:rotate(2deg)}
+.stijl-cartoon .kaartje:hover{transform:rotate(0) scale(1.03)}
+.stijl-cartoon .knop{border:3px solid var(--donker);box-shadow:0 5px 0 var(--donker)}.stijl-cartoon .knop:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--donker)}.stijl-cartoon .knop::after{display:none}
+.stijl-cartoon .bol{border-radius:50%;border:3px solid var(--donker);animation:wiebel 2.4s ease-in-out infinite}
+@keyframes wiebel{50%{transform:rotate(-12deg)}}
+.stijl-cartoon .loopband{background:var(--accent);color:var(--donker);border-block:3px solid var(--donker)}.stijl-cartoon .loopband .ic{color:#fff}
+.stijl-cartoon .sectie.donker,.stijl-cartoon .slot,.stijl-cartoon .voet{background:var(--donker)}
+
+/* 24 Galerij (fotograaf): zwart, beeld eerst, filmstrook, dunne letters */
+body.stijl-galerij{--kopfont:"Playfair Display",Georgia,serif!important;background:#0a0a0a;color:#e7e5e4}
+.stijl-galerij h1,.stijl-galerij h2{font-weight:500;letter-spacing:-.02em}
+.stijl-galerij .menu{background:rgba(10,10,10,.85);border-color:#262626}.stijl-galerij .merk{color:#fff;font-weight:500}.stijl-galerij .merk-ic{background:none;border:1px solid #444;border-radius:50%}
+.stijl-galerij .held.magazine{background:#0a0a0a;color:#fff}.stijl-galerij .held.magazine .soort{color:var(--accent);opacity:1}
+.stijl-galerij .aurora{opacity:.18}
+.stijl-galerij :is(.film-kader,.scene-kader,.drie-d,.sfeer-beeld.tegel,.sfeer){border-radius:2px;border-block:18px solid #000;background-clip:padding-box;outline:1px solid #262626}
+.stijl-galerij :is(.film-kader,.sfeer-beeld.tegel,.sfeer)::before{content:"";position:absolute;left:0;right:0;top:-14px;height:10px;background:repeating-linear-gradient(90deg,#3a3a3a 0 10px,transparent 10px 22px);z-index:5}
+.stijl-galerij :is(.kaartje,.stappen li,.vraag,.lijst,.formulier,.contact-kaarten div){background:#141414;color:#e7e5e4;border-radius:2px;box-shadow:none;border:1px solid #262626}
+.stijl-galerij .kaartje::before{display:none}.stijl-galerij .meer,.stijl-galerij .lijst b,.stijl-galerij .open strong,.stijl-galerij .glas-kop{color:#fff}
+.stijl-galerij .bol{background:none;border:1px solid var(--accent);color:var(--accent);border-radius:50%;box-shadow:none}
+.stijl-galerij .knop{border-radius:2px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.84rem}.stijl-galerij .knop.tweede{color:#fff}
+.stijl-galerij .formulier input,.stijl-galerij .formulier textarea{background:#0a0a0a;color:#fff;border-color:#333}
+.stijl-galerij .sectie.zacht{background:#111}.stijl-galerij .sectie.donker,.stijl-galerij .slot,.stijl-galerij .voet,.stijl-galerij .loopband{background:#000}
+.stijl-galerij .melding{background:#1c1c1c}
+
+/* Mobiel: brede decoraties terugschroeven */
+@media (max-width:860px){
+  .stijl-zakelijk .held.split{background:#fff}
+  .stijl-sport .held.vol{background:#0a0a0a}
+  .stijl-spa :is(.scene-kader,.film-kader,.drie-d){margin-inline:auto}
+  .stijl-luxe .menu .rij{flex-direction:row;justify-content:space-between}
+  .stijl-vintage .held.vol .twee>div:last-child{grid-template-columns:1fr}
+}
+
+/* Donkere knop op donkere slotband: omdraaien zodat de knop zichtbaar blijft */
+:is(.stijl-brutaal,.stijl-zwitsers,.stijl-zakelijk,.stijl-mode) .slot .knop{background:var(--accent);color:#111}
+.stijl-minimaal .slot .knop{background:#fff;color:#111}
+.stijl-spa .slot .knop{background:#f6f3ec;color:var(--donker)}

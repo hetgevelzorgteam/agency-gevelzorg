@@ -1,0 +1,30 @@
+{
+ "id": "b21",
+ "duur": 16.912,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 4.550975056689342,
+   "toon": "Professional: 7 tot 12 pagina's,\n€219 excl. btw",
+   "beeld": "laptop:boekhouder-laptop|gsm:boekhouder-gsm"
+  },
+  {
+   "van": 5.100975056689342,
+   "tot": 8.574716553287981,
+   "toon": "Basis voor vindbaarheid.\n3D: €50 extra.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 9.124716553287982,
+   "tot": 12.501315192743764,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 13.051315192743765,
+   "tot": 14.712448979591837,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

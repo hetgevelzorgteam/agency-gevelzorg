@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420"><rect width="1200" height="420" fill="#faf6f1"/>
+<g transform="translate(80 40)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170 0 L330 0 L330 250 C330 310 250 340 170 350 C90 340 10 310 10 250 L10 0 Z" fill="#24160f" stroke="#b8743f" stroke-width="6"/>
+<path d="M170 40 V80 M120 80 H220 L248 130 H92 Z" stroke="#e2b07f" stroke-width="10"/>
+<path d="M60 200 H280 M80 200 V270 M260 200 V270 M60 270 H280" stroke="#f3e6d8" stroke-width="10"/>
+<path d="M140 180 a26 14 0 0 0 52 0 M192 176 h22" stroke="#e2b07f" stroke-width="8"/>
+<path d="M150 150 q8 -12 0 -24 M172 150 q8 -12 0 -24" stroke="#f3e6d8" stroke-width="5" opacity=".7"/></g>
+<text x="470" y="215" font-family="Playfair Display, Georgia, serif" font-size="112" font-weight="700" fill="#24160f" font-style="italic">Keukens</text>
+<text x="476" y="300" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#b8743f" letter-spacing="14">VOORDEEL</text></svg>

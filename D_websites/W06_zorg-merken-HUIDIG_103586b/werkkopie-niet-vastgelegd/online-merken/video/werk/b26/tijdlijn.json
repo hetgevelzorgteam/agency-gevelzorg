@@ -1,0 +1,30 @@
+{
+ "id": "b26",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 4.250385487528344,
+   "toon": "Google Bedrijfsprofiel\ninstellen: €39.",
+   "beeld": "laptop:restaurant-laptop|gsm:restaurant-gsm"
+  },
+  {
+   "van": 4.800385487528344,
+   "tot": 6.0180272108843536,
+   "toon": "Gewoon mee te bestellen.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 6.568027210884353,
+   "tot": 9.970612244897959,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.520612244897958,
+   "tot": 11.859478458049885,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

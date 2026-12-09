@@ -1,0 +1,70 @@
+{
+  "title": "Gevel hervoegen en voegen uitslijpen",
+  "eyebrow": "04 / Aandacht voor het metselwerk",
+  "description": "Uw gevel hervoegen in Oost Vlaanderen? GevelZorg bekijkt oude voegen, passende mortel, kleur en voegprofiel voor een verzorgde bakstenen gevel.",
+  "intro": "Een verzorgd voegbeeld brengt de kleur en structuur van baksteen opnieuw tot hun recht. We stemmen het uitslijpen, de voegmortel en de afwerking af op uw metselwerk en de gewenste uitstraling.",
+  "sections": [
+    {
+      "heading": "Meer dan een kwestie van kleur",
+      "text": "Versleten voegwerk kan plaatselijk water vasthouden of laten binnendringen. We bekijken ook stenen, scheuren en aansluitingen. Bij bewegende scheuren of mogelijke constructieve problemen is bijkomend onderzoek nodig voordat we hervoegen."
+    },
+    {
+      "heading": "De oude voeg gecontroleerd verwijderen",
+      "text": "We bepalen hoe diep en met welke werkwijze het oude voegwerk verwijderd kan worden. Kwetsbare baksteen en smalle voegen vragen extra zorg. Daarna maken we de voegen voldoende schoon om een nieuwe opbouw mogelijk te maken."
+    },
+    {
+      "heading": "Mortel afstemmen op het gebouw",
+      "text": "Hardheid, samenstelling, kleur en voegprofiel horen bij het metselwerk te passen. Bij oudere gevels is een te harde mortel niet vanzelfsprekend een verbetering. We bespreken een proefstaal wanneer het voegbeeld belangrijk is voor de uitstraling."
+    },
+    {
+      "heading": "Uitvoering en controle",
+      "text": "We plannen de werken met aandacht voor stof, bescherming, weer en toegang. Tijdens het voegen letten we op voldoende vulling en een consistente afwerking. Ook de randen rond ramen, dorpels en andere materialen krijgen een afzonderlijke controle."
+    },
+    {
+      "heading": "Wat bepaalt de offerte?",
+      "text": "Geveloppervlakte, voegbreedte, hardheid van de oude mortel, steenherstel en de steigeropstelling beïnvloeden de kost. Een plaatsbezoek helpt om risico’s en inbegrepen voorbereidingen vast te leggen."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Moet de hele gevel opnieuw gevoegd worden?",
+      "answer": "Dat hangt af van de verdeling en oorzaak van de schade. Plaatselijk herstel kan soms volstaan; kleurverschil en de toestand van aangrenzende voegen bespreken we daarbij."
+    },
+    {
+      "question": "Kunnen beschadigde stenen meteen mee aangepakt worden?",
+      "answer": "We beoordelen het steenherstel samen met het voegwerk en nemen de afgesproken werken afzonderlijk op in de offerte."
+    },
+    {
+      "question": "Kan de woning bewoond blijven?",
+      "answer": "Dat is vaak mogelijk. Stof, toegang, raamgebruik en eventuele steigers bespreken we vooraf met u en de betrokken bewoners."
+    }
+  ],
+  "related": [
+    "elastisch-voegwerk",
+    "gevelreiniging-impregnatie"
+  ],
+  "image": "/images/diensten/uitslijpen-hervoegen/hero.webp",
+  "imageAlt": "Bakstenen woning met verzorgd metselwerk uit de GevelZorg renovatiecollectie",
+  "imageCaption": "Eigen renovatiebeeld van GevelZorg.",
+  "imageLayout": "panorama",
+  "imagePosition": "50% 43%",
+  "imagePositionMobile": "50% 43%",
+  "gallery": [
+    {
+      "image": "/images/diensten/uitslijpen-hervoegen/detail.webp",
+      "alt": "Detail van opnieuw gevoegd metselwerk",
+      "caption": "Opnieuw gevoegd baksteenmetselwerk, referentiebeeld.",
+      "position": "50% 85%",
+      "positionMobile": "50% 85%",
+      "role": "detail"
+    }
+  ],
+  "highlights": [
+    "Passende mortel",
+    "Kleur en voegprofiel",
+    "Zorgvuldige aansluitdetails"
+  ],
+  "contactTitle": "Welk voegbeeld past bij uw woning?",
+  "contactText": "Deel een overzichtsfoto en enkele details van de bestaande voegen. Zo kunnen we de voorbereiding en uw afwerkingswensen bespreken.",
+  "contactLabel": "Vertel ons over uw gevel"
+}

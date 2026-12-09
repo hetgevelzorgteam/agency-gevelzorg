@@ -1,0 +1,1070 @@
+{
+ "cleanUrls": true,
+ "trailingSlash": true,
+ "headers": [
+  {
+   "source": "/img/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=2592000"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    }
+   ]
+  }
+ ],
+ "redirects": [
+  {
+   "source": "/werkgebied/dendermonde/",
+   "destination": "/werkgebied/oost-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-dendermonde/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-dendermonde/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-dendermonde/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-dendermonde/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-dendermonde/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-dendermonde/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-dendermonde/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-dendermonde/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-dendermonde/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-dendermonde/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/lokeren/",
+   "destination": "/werkgebied/oost-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-lokeren/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-lokeren/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-lokeren/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-lokeren/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-lokeren/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-lokeren/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-lokeren/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-lokeren/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-lokeren/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-lokeren/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/oudenaarde/",
+   "destination": "/werkgebied/oost-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-oudenaarde/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-oudenaarde/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-oudenaarde/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-oudenaarde/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-oudenaarde/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-oudenaarde/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-oudenaarde/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-oudenaarde/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-oudenaarde/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-oudenaarde/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/ninove/",
+   "destination": "/werkgebied/oost-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-ninove/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-ninove/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-ninove/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-ninove/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-ninove/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-ninove/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-ninove/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-ninove/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-ninove/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-ninove/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/wetteren/",
+   "destination": "/werkgebied/oost-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-wetteren/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-wetteren/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-wetteren/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-wetteren/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-wetteren/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-wetteren/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-wetteren/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-wetteren/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-wetteren/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-wetteren/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/eeklo/",
+   "destination": "/werkgebied/oost-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-eeklo/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-eeklo/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-eeklo/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-eeklo/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-eeklo/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-eeklo/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-eeklo/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-eeklo/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-eeklo/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-eeklo/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/kortrijk/",
+   "destination": "/werkgebied/west-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-kortrijk/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-kortrijk/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-kortrijk/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-kortrijk/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-kortrijk/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-kortrijk/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-kortrijk/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-kortrijk/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-kortrijk/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-kortrijk/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/oostende/",
+   "destination": "/werkgebied/west-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-oostende/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-oostende/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-oostende/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-oostende/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-oostende/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-oostende/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-oostende/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-oostende/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-oostende/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-oostende/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/roeselare/",
+   "destination": "/werkgebied/west-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-roeselare/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-roeselare/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-roeselare/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-roeselare/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-roeselare/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-roeselare/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-roeselare/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-roeselare/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-roeselare/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-roeselare/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/waregem/",
+   "destination": "/werkgebied/west-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-waregem/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-waregem/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-waregem/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-waregem/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-waregem/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-waregem/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-waregem/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-waregem/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-waregem/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-waregem/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/knokke-heist/",
+   "destination": "/werkgebied/west-vlaanderen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-knokke-heist/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-knokke-heist/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-knokke-heist/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-knokke-heist/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-knokke-heist/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-knokke-heist/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-knokke-heist/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-knokke-heist/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-knokke-heist/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-knokke-heist/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/mechelen/",
+   "destination": "/werkgebied/provincie-antwerpen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-mechelen/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-mechelen/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-mechelen/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-mechelen/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-mechelen/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-mechelen/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-mechelen/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-mechelen/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-mechelen/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-mechelen/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/lier/",
+   "destination": "/werkgebied/provincie-antwerpen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-lier/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-lier/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-lier/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-lier/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-lier/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-lier/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-lier/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-lier/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-lier/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-lier/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/turnhout/",
+   "destination": "/werkgebied/provincie-antwerpen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-turnhout/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-turnhout/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-turnhout/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-turnhout/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-turnhout/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-turnhout/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-turnhout/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-turnhout/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-turnhout/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-turnhout/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/leuven/",
+   "destination": "/werkgebied/vlaams-brabant/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-leuven/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-leuven/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-leuven/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-leuven/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-leuven/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-leuven/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-leuven/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-leuven/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-leuven/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-leuven/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/vilvoorde/",
+   "destination": "/werkgebied/vlaams-brabant/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-vilvoorde/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-vilvoorde/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-vilvoorde/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-vilvoorde/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-vilvoorde/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-vilvoorde/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-vilvoorde/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-vilvoorde/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-vilvoorde/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-vilvoorde/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/halle/",
+   "destination": "/werkgebied/vlaams-brabant/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-halle/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-halle/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-halle/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-halle/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-halle/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-halle/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-halle/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-halle/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-halle/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-halle/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/werkgebied/asse/",
+   "destination": "/werkgebied/vlaams-brabant/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-asse/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-asse/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-asse/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-asse/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-asse/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-asse/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-asse/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-asse/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-asse/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-asse/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelreiniging-brussel/",
+   "destination": "/diensten/gevelreiniging/",
+   "permanent": true
+  },
+  {
+   "source": "/uitslijpen-hervoegen-brussel/",
+   "destination": "/diensten/uitslijpen-hervoegen/",
+   "permanent": true
+  },
+  {
+   "source": "/elastisch-voegwerk-brussel/",
+   "destination": "/diensten/elastisch-voegwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/betonherstel-brussel/",
+   "destination": "/diensten/betonherstel/",
+   "permanent": true
+  },
+  {
+   "source": "/impregneren-hydrofoberen-brussel/",
+   "destination": "/diensten/impregneren-hydrofoberen/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelschilderwerk-brussel/",
+   "destination": "/diensten/gevelschilderwerk/",
+   "permanent": true
+  },
+  {
+   "source": "/gevelcoatings-brussel/",
+   "destination": "/diensten/gevelcoatings/",
+   "permanent": true
+  },
+  {
+   "source": "/totale-gevelrenovatie-brussel/",
+   "destination": "/diensten/totale-gevelrenovatie/",
+   "permanent": true
+  },
+  {
+   "source": "/steenstrips-gevelisolatie-brussel/",
+   "destination": "/diensten/steenstrips-gevelisolatie/",
+   "permanent": true
+  },
+  {
+   "source": "/industriele-reiniging-brussel/",
+   "destination": "/diensten/industriele-reiniging/",
+   "permanent": true
+  }
+ ]
+}

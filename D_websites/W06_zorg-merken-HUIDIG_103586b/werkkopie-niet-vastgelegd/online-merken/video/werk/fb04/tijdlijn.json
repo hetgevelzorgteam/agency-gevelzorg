@@ -1,0 +1,42 @@
+{
+ "id": "fb04",
+ "duur": 22.219,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.1475283446712017,
+   "toon": "Een restaurant, café of frituur?",
+   "beeld": "sector:horeca"
+  },
+  {
+   "van": 2.697528344671202,
+   "tot": 6.2840589569161,
+   "toon": "Met een eigen website ziet iedereen\nwie u bent en wat u serveert.",
+   "beeld": "sector:horeca"
+  },
+  {
+   "van": 6.8340589569161,
+   "tot": 10.729569160997732,
+   "toon": "Kies een pakket,\nvanaf €175 excl. btw.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 11.279569160997733,
+   "tot": 15.305419501133787,
+   "toon": "Beschrijf uw zaak en stuur foto's door.\nWij bouwen de rest.",
+   "beeld": "bouw"
+  },
+  {
+   "van": 15.855419501133788,
+   "tot": 18.213287981859413,
+   "toon": "U keurt goed,\nen uw website gaat online.",
+   "beeld": "online"
+  },
+  {
+   "van": 18.763287981859413,
+   "tot": 20.018752834467122,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

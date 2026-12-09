@@ -1,0 +1,30 @@
+{
+ "id": "b03",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.2610430839002267,
+   "toon": "Kapsalon?\nUw klanten kijken op hun gsm.",
+   "beeld": "laptop:kapper-laptop|gsm:kapper-gsm"
+  },
+  {
+   "van": 3.811043083900227,
+   "tot": 7.575034013605443,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:kapper-gsm|laptop:kapper-laptop"
+  },
+  {
+   "van": 8.125034013605443,
+   "tot": 11.43451247165533,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.98451247165533,
+   "tot": 13.377256235827666,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

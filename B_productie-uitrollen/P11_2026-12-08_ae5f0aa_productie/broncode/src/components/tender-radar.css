@@ -1,0 +1,14 @@
+.tr-wrap { display: grid; gap: 18px; max-width: 980px; }
+.tr-head { display: flex; gap: 14px; align-items: flex-start; }
+.tr-head h2 { margin: 2px 0 6px; }
+.tr-head p { margin: 0; opacity: .8; max-width: 70ch; }
+.tr-team { display: flex; flex-wrap: wrap; gap: 10px; }
+.tr-person { display: grid; gap: 2px; padding: 10px 14px; border: 1px solid rgba(127, 127, 127, .25); border-radius: 12px; text-decoration: none; color: inherit; }
+.tr-person span { font-size: 12px; opacity: .7; }
+.tr-results { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.tr-results li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 12px 14px; border: 1px solid rgba(127, 127, 127, .25); border-radius: 12px; }
+.tr-results a { display: grid; gap: 2px; text-decoration: none; color: inherit; min-width: 0; }
+.tr-results small { opacity: .7; }
+.tr-use { display: flex; gap: 8px; align-items: center; }
+.tr-use button { display: inline-flex; gap: 6px; align-items: center; }
+@media (max-width: 640px) { .tr-results li, .tr-use { flex-direction: column; align-items: stretch; } }

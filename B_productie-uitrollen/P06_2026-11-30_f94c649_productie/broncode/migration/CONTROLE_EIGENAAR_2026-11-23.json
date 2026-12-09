@@ -1,0 +1,43 @@
+{
+  "verifiedAt": "2026-11-23T01:29:57.000Z",
+  "base": "http://localhost:3100",
+  "ownerLoginVerified": true,
+  "employees": 23,
+  "tasks": 33,
+  "artifacts": 41,
+  "leads": 8,
+  "historicalOnly": true,
+  "sourceBackupDate": "2026-11-16T15:48:06.236Z",
+  "fullResultAndDownload": true,
+  "fullExport": true,
+  "paused": true,
+  "mailboxes": [
+    {
+      "email": "info@gevelzorg.be",
+      "status": "planned"
+    },
+    {
+      "email": "marie@gevelzorg.be",
+      "status": "planned"
+    },
+    {
+      "email": "simon@gevelzorg.be",
+      "status": "planned"
+    },
+    {
+      "email": "victor@gevelzorg.be",
+      "status": "planned"
+    }
+  ],
+  "whatsappConfigured": false,
+  "productionTouched": false,
+  "browserVerifiedAt": "2026-11-23T01:41:18.990Z",
+  "browser": {
+    "desktop": "1440x1000",
+    "mobile": "390x844",
+    "historicalBannerVisible": true,
+    "horizontalOverflow": false,
+    "pageErrors": 0,
+    "screenshots": ".agency-data/migration/screenshots"
+  }
+}

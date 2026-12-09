@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420"><rect width="1200" height="420" fill="#faf6f1"/>
+<g transform="translate(70 50)">
+<rect x="0" y="0" width="320" height="320" rx="36" fill="#24160f"/>
+<rect x="44" y="44" width="70" height="232" rx="8" fill="#b8743f"/>
+<path d="M132 160 L250 44 L292 44 L292 86 L196 170 Z" fill="#f3e6d8"/>
+<path d="M132 176 L292 254 L292 276 L132 276 Z" fill="#f3e6d8"/>
+<rect x="44" y="282" width="248" height="14" rx="4" fill="#e2b07f"/>
+<rect x="82" y="120" width="6" height="64" rx="3" fill="#f3e6d8"/></g>
+<text x="440" y="200" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="120" font-weight="800" fill="#24160f" letter-spacing="-2">KEUKENS</text>
+<text x="444" y="290" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="80" font-weight="300" fill="#b8743f" letter-spacing="4">voordeel</text>
+<rect x="444" y="318" width="120" height="8" rx="4" fill="#b8743f"/></svg>

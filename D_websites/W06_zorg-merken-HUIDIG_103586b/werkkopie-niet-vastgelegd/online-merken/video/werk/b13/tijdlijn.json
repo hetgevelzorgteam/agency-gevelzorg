@@ -1,0 +1,30 @@
+{
+ "id": "b13",
+ "duur": 15.739,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.304263038548753,
+   "toon": "Steigers of materiaal?\nDuidelijk en zakelijk.",
+   "beeld": "laptop:steigerdirect-laptop|gsm:steigerdirect-gsm"
+  },
+  {
+   "van": 3.854263038548753,
+   "tot": 7.61498866213152,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:steigerdirect-gsm|laptop:steigerdirect-laptop"
+  },
+  {
+   "van": 8.16498866213152,
+   "tot": 11.449160997732427,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.999160997732428,
+   "tot": 13.538752834467122,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

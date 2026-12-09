@@ -1,0 +1,30 @@
+{
+ "id": "b57",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.9628571428571426,
+   "toon": "Een webwinkel?\nDie maken we op maat.",
+   "beeld": "laptop:bakker-laptop|gsm:bakker-gsm"
+  },
+  {
+   "van": 4.5128571428571425,
+   "tot": 5.950680272108843,
+   "toon": "Vraag een voorstel.",
+   "beeld": "laptop:bakker-laptop"
+  },
+  {
+   "van": 6.500680272108843,
+   "tot": 8.353741496598639,
+   "toon": "Strak op laptop en gsm.",
+   "beeld": "gsm:bakker-gsm"
+  },
+  {
+   "van": 8.903741496598638,
+   "tot": 10.788367346938774,
+   "toon": "Vraag uw voorstel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

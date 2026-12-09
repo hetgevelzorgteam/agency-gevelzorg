@@ -1,0 +1,30 @@
+{
+ "id": "b58",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 4.005714285714285,
+   "toon": "Offertes via uw site?\nContactformulier inbegrepen.",
+   "beeld": "laptop:aannemer-laptop|formulier:aannemer-boeken-gsm"
+  },
+  {
+   "van": 4.555714285714285,
+   "tot": 6.292131519274376,
+   "toon": "Zo komen aanvragen\ngewoon binnen.",
+   "beeld": "gsm:aannemer-gsm"
+  },
+  {
+   "van": 6.842131519274376,
+   "tot": 10.203673469387754,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.753673469387754,
+   "tot": 12.19,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

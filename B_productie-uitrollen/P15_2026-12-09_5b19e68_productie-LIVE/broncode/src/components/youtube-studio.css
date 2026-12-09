@@ -1,0 +1,80 @@
+.yt-wrap { display: grid; gap: 22px; max-width: 1240px; }
+.yt-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.yt-title { display: flex; gap: 14px; align-items: flex-start; max-width: 780px; }
+.yt-title svg { color: #e5484d; flex: none; margin-top: 4px; }
+.yt-title h2 { margin: 2px 0 6px; }
+.yt-title p { margin: 0; opacity: .8; }
+.yt-controls { display: flex; gap: 8px; flex-wrap: wrap; }
+.yt-controls .button { display: inline-flex; gap: 6px; align-items: center; }
+.yt-controls .button.danger { border-color: #e5484d; color: #e5484d; }
+
+.yt-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.yt-kpis > div { padding: 14px 16px; border-radius: 14px; border: 1px solid rgba(127, 127, 127, .22); display: grid; gap: 2px; }
+.yt-kpis b { font-size: 26px; line-height: 1.1; }
+.yt-kpis span { font-size: 12px; opacity: .7; }
+.yt-kpis .good b { color: #30a46c; }
+.yt-kpis .bad b { color: #e5484d; }
+
+.yt-lines { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+.yt-line { display: flex; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(127, 127, 127, .22); }
+.yt-line div { display: grid; gap: 1px; min-width: 0; }
+.yt-line small { opacity: .65; font-size: 12px; }
+.yt-line em { font-style: normal; font-size: 12px; opacity: .85; }
+.yt-line.stand-werkt svg { color: #30a46c; }
+.yt-line.stand-getest svg { color: #3e63dd; }
+.yt-line.stand-koppeling svg, .yt-line.stand-eigenaar svg { color: #f5a524; }
+
+.yt-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+.yt-wrap h3 { display: flex; gap: 8px; align-items: center; margin: 0 0 10px; }
+.yt-bar h3 { margin: 0; }
+.yt-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.yt-tabs button { border: 1px solid rgba(127, 127, 127, .3); background: transparent; color: inherit; border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+.yt-tabs button.on { background: #e5484d; border-color: #e5484d; color: #fff; }
+.yt-tabs small { opacity: .75; margin-left: 4px; }
+
+.yt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.yt-card { border: 1px solid rgba(127, 127, 127, .22); border-radius: 16px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+.yt-card.st-geblokkeerd { border-color: rgba(229, 72, 77, .5); }
+.yt-media { position: relative; background: #111; aspect-ratio: 16 / 9; }
+.yt-media.portrait { aspect-ratio: 9 / 16; max-height: 420px; }
+.yt-media video, .yt-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.yt-poster { all: unset; cursor: pointer; position: absolute; inset: 0; display: grid; place-items: center; }
+.yt-poster img { position: absolute; inset: 0; }
+.yt-poster svg { position: relative; color: #fff; filter: drop-shadow(0 2px 8px rgba(0, 0, 0, .6)); }
+.yt-noimg { position: absolute; inset: 0; background: linear-gradient(135deg, #2b2b2b, #111); }
+.yt-chip { position: absolute; top: 8px; left: 8px; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px; color: #fff; background: rgba(0, 0, 0, .6); }
+.yt-chip.line-kids { background: #30a46c; }
+.yt-chip.line-verhaal { background: #6e56cf; }
+.yt-chip.line-clip { background: #e5484d; }
+.yt-body { padding: 12px; display: grid; gap: 6px; align-content: start; }
+.yt-vtitle { line-height: 1.3; }
+.yt-body small { opacity: .7; font-size: 12px; }
+.yt-status { font-size: 12px; font-weight: 600; }
+.yt-status.st-klaar { color: #3e63dd; }
+.yt-status.st-gepubliceerd { color: #30a46c; }
+.yt-status.st-geblokkeerd, .yt-status.st-mislukt { color: #e5484d; }
+.yt-block { margin: 0; padding-left: 16px; font-size: 12px; color: #e5484d; }
+.yt-posts { display: flex; flex-wrap: wrap; gap: 4px; }
+.yt-post { font-size: 11px; padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(127, 127, 127, .3); }
+.yt-post.geplaatst { border-color: #30a46c; color: #30a46c; }
+.yt-post.koppeling_nodig { border-color: #f5a524; color: #b07400; }
+.yt-post.fout { border-color: #e5484d; color: #e5484d; }
+.yt-tags { word-break: break-word; }
+
+.yt-two { display: grid; grid-template-columns: 1fr 1.4fr; gap: 22px; }
+.yt-platforms, .yt-camps, .yt-moments { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 8px; }
+.yt-platforms li { display: grid; gap: 2px; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(245, 165, 36, .5); }
+.yt-platforms li.ready { border-color: rgba(48, 164, 108, .5); }
+.yt-platforms span { font-size: 13px; }
+.yt-platforms small { font-size: 11px; opacity: .7; word-break: break-word; }
+.yt-moments li { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; padding: 8px 12px; border-radius: 10px; border: 1px solid rgba(127, 127, 127, .22); }
+.yt-camps li { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; padding: 10px 12px; border-radius: 12px; border: 1px solid rgba(127, 127, 127, .22); }
+.yt-camps li > div { display: grid; gap: 1px; }
+.yt-camps a { color: inherit; }
+.yt-camps small { font-size: 12px; opacity: .75; }
+.yt-cnote { grid-column: 1 / -1; }
+.yt-cstatus { font-size: 11px; font-weight: 600; text-transform: uppercase; align-self: start; padding: 2px 8px; border-radius: 999px; background: rgba(127, 127, 127, .15); }
+.cs-actief .yt-cstatus { background: rgba(48, 164, 108, .18); color: #30a46c; }
+
+@media (max-width: 860px) { .yt-two { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .yt-grid { grid-template-columns: 1fr 1fr; gap: 8px; } .yt-body { padding: 8px; } .yt-kpis b { font-size: 20px; } }

@@ -1,0 +1,30 @@
+{
+ "id": "s03f",
+ "duur": 20.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.700907029478458,
+   "toon": "Nagelstudio? Uw klanten\nboeken online.",
+   "beeld": "laptop:nagels-laptop"
+  },
+  {
+   "van": 4.250907029478458,
+   "tot": 7.3362585034013605,
+   "toon": "Behandeling, dag en tijdslot.\nZo eenvoudig.",
+   "beeld": "formulier:nagels-boeken-gsm"
+  },
+  {
+   "van": 7.88625850340136,
+   "tot": 11.743401360544217,
+   "toon": "Boeken op uw site? Op maat.\nVraag een voorstel.",
+   "beeld": "gsm:nagels-gsm"
+  },
+  {
+   "van": 12.293401360544218,
+   "tot": 13.56374149659864,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

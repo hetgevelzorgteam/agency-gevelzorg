@@ -1,0 +1,36 @@
+{
+ "id": "tt06",
+ "duur": 16.137,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.941224489795918,
+   "toon": "Kapsalon of schoonheidssalon?\nUw klanten kijken op hun gsm.",
+   "beeld": "sector:kapper"
+  },
+  {
+   "van": 4.491224489795918,
+   "tot": 6.235804988662132,
+   "toon": "Elke PunchSite werkt op gsm.",
+   "beeld": "gsm"
+  },
+  {
+   "van": 6.785804988662131,
+   "tot": 9.029659863945579,
+   "toon": "U kiest uw stijl\nen stuurt uw foto's door.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 9.57965986394558,
+   "tot": 11.306326530612246,
+   "toon": "Wij bouwen, u keurt goed.",
+   "beeld": "keur"
+  },
+  {
+   "van": 11.856326530612247,
+   "tot": 13.93714285714286,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

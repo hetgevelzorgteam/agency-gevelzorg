@@ -1,0 +1,36 @@
+{
+ "id": "ig04",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.113786848072562,
+   "toon": "Uw salon online,\nin uw eigen stijl.",
+   "beeld": "sector:kapper"
+  },
+  {
+   "van": 2.6637868480725624,
+   "tot": 4.999705215419501,
+   "toon": "Kies uw kleuren\nen stuur uw foto's door.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 5.549705215419501,
+   "tot": 8.243219954648527,
+   "toon": "Wij bouwen.\nU bekijkt alles op uw gsm.",
+   "beeld": "gsm"
+  },
+  {
+   "van": 8.793219954648526,
+   "tot": 10.66079365079365,
+   "toon": "Na uw akkoord gaat hij online.",
+   "beeld": "online"
+  },
+  {
+   "van": 11.21079365079365,
+   "tot": 12.57764172335601,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

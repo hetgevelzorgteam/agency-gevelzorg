@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="240" viewBox="0 0 468 240"><g transform="translate(20 20)"><rect width="200" height="200" rx="44" fill="#12161d"/>
+<path d="M44 64 L84 64 L92 136 L36 136Z" fill="#d9a03c"/>
+<path d="M104 100 H150" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+<path d="M134 80 L156 100 L134 120" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 60 V140" stroke="#d9a03c" stroke-width="10" stroke-linecap="round"/></g>
+<text x="250" y="118" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="86" font-weight="800" fill="#12161d">Iron</text>
+<text x="252" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="62" font-weight="500" fill="#d9a03c">Deal</text></svg>

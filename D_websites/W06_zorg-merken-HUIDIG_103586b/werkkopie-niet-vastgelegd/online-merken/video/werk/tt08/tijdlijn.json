@@ -1,0 +1,36 @@
+{
+ "id": "tt08",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.679092970521542,
+   "toon": "Van een paar regels tekst ...",
+   "beeld": "voorna:voor"
+  },
+  {
+   "van": 2.229092970521542,
+   "tot": 3.885147392290249,
+   "toon": "... naar een volledige website.",
+   "beeld": "voorna:na"
+  },
+  {
+   "van": 4.435147392290249,
+   "tot": 6.341088435374149,
+   "toon": "U beschrijft. Wij bouwen.",
+   "beeld": "bouw"
+  },
+  {
+   "van": 6.891088435374149,
+   "tot": 8.743242630385486,
+   "toon": "Twee correctierondes inbegrepen.",
+   "beeld": "rondes"
+  },
+  {
+   "van": 9.293242630385487,
+   "tot": 11.460136054421769,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

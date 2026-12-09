@@ -1,0 +1,30 @@
+{
+ "id": "b41",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.373469387755102,
+   "toon": "GevelZorg,\neen eigen merk.",
+   "beeld": "laptop:gevelzorg-laptop|gsm:gevelzorg-gsm"
+  },
+  {
+   "van": 2.9234693877551017,
+   "tot": 4.998027210884354,
+   "toon": "Zo'n website\nook voor uw zaak?",
+   "beeld": "gsm:gevelzorg-gsm|pakketten"
+  },
+  {
+   "van": 5.548027210884354,
+   "tot": 8.802766439909297,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.352766439909297,
+   "tot": 10.834716553287983,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

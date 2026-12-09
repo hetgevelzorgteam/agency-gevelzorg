@@ -1,0 +1,30 @@
+{
+ "id": "b48",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.8266213151927437,
+   "toon": "Pakket kiezen, zaak beschrijven,\nbetalen.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 4.376621315192744,
+   "tot": 7.200022675736962,
+   "toon": "Voorbeeld, twee correctierondes,\nen online.",
+   "beeld": "mail:voorbeeld|correctie"
+  },
+  {
+   "van": 7.750022675736962,
+   "tot": 10.994285714285715,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.544285714285714,
+   "tot": 12.962834467120182,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

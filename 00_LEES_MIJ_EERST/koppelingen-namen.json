@@ -1,0 +1,1234 @@
+{
+ "agency-de-lille": [
+  {
+   "key": "ADMIN_SETUP_TOKEN",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "AGENCY_COMMUNICATION_KEY",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "AGENCY_PIN_HASH",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "AGENCY_PUBLIC_URL",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "AGENCY_STATUS_TOKEN",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "BETTER_AUTH_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "BETTER_AUTH_URL",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "COREPACK_ENABLE_DOWNLOAD_PROMPT",
+   "target": [
+    "production",
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "CRON_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "DATABASE_URL",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "DATABASE_URL_UNPOOLED",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ENABLE_EXPERIMENTAL_COREPACK",
+   "target": [
+    "production",
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "MOLLIE_API_KEY",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "NEON_PROJECT_ID",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "OPENAI_API_KEY",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "OPENAI_ORG_ID",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "OPENAI_PROJECT_ID",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "OWNER_EMAIL",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "PGDATABASE",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "PGHOST",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "PGHOST_UNPOOLED",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "PGPASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "PGUSER",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "POSTGRES_DATABASE",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "POSTGRES_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "POSTGRES_PASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "POSTGRES_PRISMA_URL",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "POSTGRES_URL",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "POSTGRES_URL_NO_SSL",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "POSTGRES_URL_NON_POOLING",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "POSTGRES_USER",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "PUNCHSITE_MEDIA_BASE",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "RAYON_NUM_THREADS",
+   "target": [
+    "production",
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "VENTURES_CONTROL_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "VENTURES_SCHEDULE",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "VENTURES_WORKER_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "agency-de-lille-staging": [
+  {
+   "key": "ADMIN_SETUP_TOKEN",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "BETTER_AUTH_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "BETTER_AUTH_URL",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "CRON_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "DATABASE_URL",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "OWNER_EMAIL",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "VENTURES_CONTROL_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "VENTURES_ENVIRONMENT",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "VENTURES_SCHEDULE",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "VENTURES_WORKER_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "punchsite": [
+  {
+   "key": "MOLLIE_API_KEY",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ZZ_STDIN_TEST",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  }
+ ],
+ "gevelzorg-visuele-preview": [
+  {
+   "key": "BLOB_READ_WRITE_TOKEN",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "BLOB_READ_WRITE_TOKEN",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "BLOB_STORE_ID",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "BLOB_STORE_ID",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "BOT_PROTECTION",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRIES_ENABLED",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRIES_ENABLED",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_DAILY_CAP",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_FOLLOWUP_READY",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_MODE",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_MODE",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_MONTHLY_CAP",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_MONTHLY_RESERVED_BYTES",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_RETENTION_DAYS",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_STORAGE",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_TO",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "ENQUIRY_TO",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "FORM_SIGNING_SECRET",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "FORM_SIGNING_SECRET",
+   "target": [
+    "preview"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "LEGAL_ADDRESS_POLICY",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "LEGAL_ENTERPRISE_NUMBER",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "LEGAL_NAME",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "MAIL_FROM",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "MAIL_FROM",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "MAIL_TRANSPORT",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "MAIL_TRANSPORT",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_ADS_CALL_LABEL",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_ADS_LEAD_LABEL",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_ADS_WHATSAPP_LABEL",
+   "target": [
+    "production"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_BOT_PROTECTION",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_CMS_MODE",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_CMS_MODE",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_CONTACT_EMAIL",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_CONTACT_EMAIL",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_CONTACT_PHONE",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_CONTACT_PHONE",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_GOOGLE_ADS_ID",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_MEASUREMENT_ENABLED",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_MEASUREMENT_ENABLED",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_SITE_URL",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "NEXT_PUBLIC_TURNSTILE_SITE_KEY",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "PRIVACY_APPROVED",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "PRIVACY_CONTACT_EMAIL",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "SITE_INDEXING",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "SITE_INDEXING",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PASSWORD",
+   "target": [
+    "production",
+    "preview"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "TEST_ACCESS_PROTECTED",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "TEST_ENQUIRY_TO",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "TRADING_NAME",
+   "target": [
+    "production"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  },
+  {
+   "key": "TURNSTILE_SECRET_KEY",
+   "target": [
+    "preview"
+   ],
+   "type": "plain",
+   "gitBranch": null
+  }
+ ],
+ "punchsite-media": [],
+ "irondeal": [
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "steigerdirect": [
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "binnendeurenvoordeel": [
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "ramen-en-deurenvoordeel": [
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "badkamervoordeel": [
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "keukensvoordeel": [
+  {
+   "key": "SMTP_HOST",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PASSWORD",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_PORT",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  },
+  {
+   "key": "SMTP_USER",
+   "target": [
+    "production"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "gevelzorg-b2b": [],
+ "handelsvoordeel": [],
+ "ondernemersvoordeel": [],
+ "pleisterwerkvoordeel": [],
+ "raamzorg": [],
+ "gevelzorg-preview": [],
+ "de-lille-ventures-acceptatie-007": [
+  {
+   "key": "ACCEPTANCE_DATABASE_URL",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_DATABASE_URL_UNPOOLED",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_NEON_PROJECT_ID",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_PGDATABASE",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_PGHOST",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_PGHOST_UNPOOLED",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_PGPASSWORD",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_PGUSER",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_POSTGRES_DATABASE",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_POSTGRES_HOST",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_POSTGRES_PASSWORD",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_POSTGRES_PRISMA_URL",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_POSTGRES_URL",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_POSTGRES_URL_NO_SSL",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_POSTGRES_URL_NON_POOLING",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "ACCEPTANCE_POSTGRES_USER",
+   "target": [
+    "preview"
+   ],
+   "type": "encrypted",
+   "gitBranch": null
+  },
+  {
+   "key": "VENTURES_ACCEPTANCE_SECRET",
+   "target": [
+    "preview"
+   ],
+   "type": "sensitive",
+   "gitBranch": null
+  }
+ ],
+ "__productie": {
+  "created": 1796843164511,
+  "meta": {
+   "commit": "5b19e68a38568344881b9ef3e509cca4c8ee8a02",
+   "bron": "git-archive"
+  }
+ }
+}

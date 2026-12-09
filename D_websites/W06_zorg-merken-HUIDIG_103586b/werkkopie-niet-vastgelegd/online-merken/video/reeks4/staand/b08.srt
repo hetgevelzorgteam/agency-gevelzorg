@@ -1,0 +1,17 @@
+1
+00:00:00,300 --> 00:00:04,327
+Hotel of B&B?
+Toon waar gasten slapen.
+
+2
+00:00:04,377 --> 00:00:08,456
+Zo kan uw website eruitzien.
+Strak op laptop en gsm.
+
+3
+00:00:08,506 --> 00:00:12,209
+Vanaf €175 excl. btw
+
+4
+00:00:12,259 --> 00:00:15,672
+Bestel op punchsite.be

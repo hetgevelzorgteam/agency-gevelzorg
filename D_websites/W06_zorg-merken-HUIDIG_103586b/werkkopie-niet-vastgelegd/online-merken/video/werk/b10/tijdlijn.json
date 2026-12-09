@@ -1,0 +1,30 @@
+{
+ "id": "b10",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.810657596371882,
+   "toon": "Badkamers of sanitair?\nToon uw stijl.",
+   "beeld": "laptop:badkamervoordeel-laptop|gsm:badkamervoordeel-gsm"
+  },
+  {
+   "van": 3.3606575963718823,
+   "tot": 7.070725623582767,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:badkamervoordeel-gsm|laptop:badkamervoordeel-laptop"
+  },
+  {
+   "van": 7.620725623582767,
+   "tot": 11.000272108843538,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.550272108843538,
+   "tot": 13.02764172335601,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

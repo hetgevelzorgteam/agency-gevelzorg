@@ -1,0 +1,43 @@
+{
+ "duur": 16.746667,
+ "w": 1080,
+ "h": 1920,
+ "beweging": {
+  "beelden": 475,
+  "anders": 159
+ },
+ "audioDuur": 16.746666666666666,
+ "verwachteDuur": 16.726,
+ "eersteStemOpname": 0.343,
+ "eersteStemTijdlijn": 0.3,
+ "regels": [
+  {
+   "i": 1,
+   "stem": 0.1181,
+   "stilte": 0
+  },
+  {
+   "i": 2,
+   "stem": 0.1574,
+   "stilte": 0
+  },
+  {
+   "i": 3,
+   "stem": 0.1506,
+   "stilte": 0
+  },
+  {
+   "i": 4,
+   "stem": 0.1331,
+   "stilte": 0
+  },
+  {
+   "i": 5,
+   "stem": 0.1538,
+   "stilte": 0
+  }
+ ],
+ "verschuiving": 0.04300000000000004,
+ "fouten": [],
+ "fps": 30
+}

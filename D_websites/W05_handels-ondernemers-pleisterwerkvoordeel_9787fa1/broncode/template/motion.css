@@ -1,0 +1,133 @@
+/* ===== Beweging en 3D voor alle merksites (28 nov 2026) ===== */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vt-out .35s ease both}
+::view-transition-new(root){animation:vt-in .45s ease both}
+@keyframes vt-out{to{opacity:0;transform:translateY(-12px) scale(.985)}}
+@keyframes vt-in{from{opacity:0;transform:translateY(14px) scale(.985)}}
+
+/* Hero met diepte */
+.hero{position:relative;overflow:hidden;padding:84px 0 70px;perspective:1200px}
+.hero-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero .wrap{position:relative;z-index:1}
+.orb{position:absolute;border-radius:50%;filter:blur(40px);transform:translateY(var(--py,0));animation:float 14s ease-in-out infinite}
+.orb.o1{width:420px;height:420px;background:var(--accent);opacity:.22;top:-120px;right:-80px}
+.orb.o2{width:300px;height:300px;background:var(--accent);opacity:.12;bottom:-140px;left:10%;animation-delay:-5s}
+.orb.o3{width:180px;height:180px;background:#fff;opacity:.7;top:30%;left:45%;animation-delay:-9s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:24px -18px}}
+.grid3d{position:absolute;left:-20%;right:-20%;bottom:-40%;height:80%;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:54px 54px;transform:rotateX(68deg) translateY(var(--py,0));transform-origin:center top;opacity:.55;-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 80%);mask-image:linear-gradient(to top,#000 10%,transparent 80%);animation:gridmove 18s linear infinite}
+@keyframes gridmove{to{background-position:0 54px}}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero-copy>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-copy>*:nth-child(2){animation-delay:.08s}
+.hero-copy>*:nth-child(3){animation-delay:.16s}
+.hero-copy>*:nth-child(4){animation-delay:.24s}
+.hero-copy>*:nth-child(5){animation-delay:.32s}
+@keyframes rise{from{opacity:0;transform:translateY(30px) rotateX(18deg)}to{opacity:1;transform:none}}
+.hero-visual{position:relative;height:420px;transform-style:preserve-3d;animation:swing-in 1.3s cubic-bezier(.2,.7,.2,1) .15s both}
+@keyframes swing-in{from{opacity:0;transform:rotateY(-35deg) rotateX(12deg) translateZ(-120px)}to{opacity:1;transform:none}}
+
+/* Gestapelde fotokaarten in 3D */
+.stack{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(var(--ry,-12deg)) rotateX(var(--rx,6deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.stack img{position:absolute;width:78%;height:78%;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px rgba(31,49,56,.28);border:6px solid #fff}
+.stack img:nth-child(1){left:0;top:4%;transform:translateZ(-60px) rotate(-6deg)}
+.stack img:nth-child(2){left:16%;top:12%;transform:translateZ(0) rotate(3deg)}
+.stack img:nth-child(3){left:26%;top:24%;transform:translateZ(60px) rotate(-1deg)}
+
+/* Draaiende 3D-kubus voor merken zonder foto's */
+.cube-wrap{position:absolute;inset:0;display:grid;place-items:center;perspective:900px}
+.cube{--h:105px;width:210px;height:210px;position:relative;transform-style:preserve-3d;animation:spin 16s linear infinite}
+.cube span{position:absolute;inset:0;display:grid;place-items:center;padding:16px;text-align:center;font-weight:700;color:#fff;background:linear-gradient(140deg,var(--accent),#1f3138);border-radius:18px;border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 0 40px rgba(255,255,255,.15);font-size:18px;line-height:1.3}
+.cube span.big{font-size:84px;font-weight:800}
+.cube span:nth-child(1){transform:translateZ(var(--h))}
+.cube span:nth-child(2){transform:rotateY(90deg) translateZ(var(--h))}
+.cube span:nth-child(3){transform:rotateY(180deg) translateZ(var(--h))}
+.cube span:nth-child(4){transform:rotateY(-90deg) translateZ(var(--h))}
+.cube span:nth-child(5){transform:rotateX(90deg) translateZ(var(--h))}
+.cube span:nth-child(6){transform:rotateX(-90deg) translateZ(var(--h))}
+@keyframes spin{from{transform:rotateX(-18deg) rotateY(0)}to{transform:rotateX(-18deg) rotateY(360deg)}}
+.cube-shadow{position:absolute;bottom:40px;left:50%;margin-left:-110px;width:220px;height:30px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.25),transparent 70%);filter:blur(6px)}
+
+/* Onthulling bij scrollen */
+.js .reveal{opacity:0;transform:perspective(900px) translateY(36px) rotateX(14deg);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* Kantelende kaarten met lichtvlek */
+.card,.gallery figure{transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .35s ease,box-shadow .35s ease,border-color .2s;position:relative;overflow:hidden}
+.js .reveal.in.card,.js .gallery figure.reveal.in{transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0))}
+a.card::after,.gallery figure::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.35),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+a.card:hover::after,.gallery figure:hover::after{opacity:1}
+a.card:hover,.gallery figure:hover{box-shadow:0 18px 40px rgba(31,49,56,.16)}
+.gallery img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.gallery figure:hover img{transform:scale(1.07)}
+
+/* Fotoverhaal: foto en uitleg afwisselend */
+.story{display:grid;gap:70px;padding:30px 0 10px}
+.story-row{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
+.story-row:nth-child(even){grid-template-columns:.8fr 1.2fr}
+.story-row:nth-child(even) .story-media{order:2}
+.story-media{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(31,49,56,.18)}
+.story-media img{width:100%;aspect-ratio:4/3;object-fit:cover;transform:scale(1.12) translateY(calc(var(--py,0px) * -0.35))}
+.story-num{font-size:64px;font-weight:800;color:var(--accent);opacity:.2;line-height:1}
+.story-text h3{font-size:clamp(22px,2.4vw,30px);margin:.2em 0 .4em}
+
+/* Band voor bedrijven */
+.b2b-band{background:linear-gradient(120deg,#1f3138,var(--accent));color:#fff;border-radius:22px;padding:40px;margin-top:40px;position:relative;overflow:hidden}
+.b2b-band p,.b2b-band li{color:rgba(255,255,255,.88)}
+.b2b-band h2,.b2b-band h3,.b2b-band .eyebrow{color:#fff}
+.b2b-band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
+.b2b-band .card p{color:rgba(255,255,255,.82)}
+.b2b-steps{counter-reset:b;list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin-top:18px}
+.b2b-steps li{counter-increment:b;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px}
+.b2b-steps li::before{content:counter(b,decimal-leading-zero);display:block;font-size:28px;font-weight:800;color:#fff;opacity:.6}
+.b2b-band .button{background:#fff;color:#1f3138;border-color:#fff}
+
+/* Logo: icoontegel + woordmerk in twee tinten met boog */
+.logo{gap:12px;text-transform:none;letter-spacing:0}
+.logo-icon{flex:none;filter:drop-shadow(0 6px 12px rgba(31,49,56,.22));transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.logo:hover .logo-icon{transform:rotate(-6deg) scale(1.06)}
+.wordmark{display:flex;flex-direction:column;line-height:1.05}
+.wm{font-size:20px;letter-spacing:-.02em;white-space:nowrap}
+.wm b{font-weight:800;color:#1f3138}
+.wm i{font-style:normal;font-weight:650;color:var(--accent);position:relative;padding-left:1px}
+.wm .arc{position:absolute;left:2px;right:0;bottom:-6px;width:calc(100% - 2px);height:7px;color:var(--accent);opacity:.75}
+.wordmark small{margin-top:7px;font-size:11.5px;color:var(--muted);font-weight:500}
+@media (max-width:520px){.wm{font-size:16px}.logo .logo-icon{width:34px;height:34px}.wordmark small{display:none}}
+.cube span.big{background:transparent;border:0;box-shadow:none;padding:0}
+.cube span.big .logo-icon{width:100%;height:100%;filter:none}
+
+/* Sfeer: lichtvlekken, korrel, vage fotolaag, lichtbundels, watermerk */
+body{background:radial-gradient(1200px 600px at 8% -10%,var(--tint),transparent 60%),radial-gradient(900px 500px at 110% 30%,color-mix(in srgb,var(--accent) 8%,transparent),transparent 60%),var(--bg);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero{background:linear-gradient(180deg,color-mix(in srgb,var(--tint) 80%,#fff),transparent)}
+.hero-photo{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:blur(38px) saturate(1.15);opacity:.32;transform:translateY(var(--py,0)) scale(1.1);animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{background-position:30% 40%}to{background-position:70% 60%}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 40%,transparent 40%,rgba(252,251,248,.85) 95%)}
+.beams{position:absolute;inset:-30%;background:conic-gradient(from 200deg at 70% 20%,transparent 0deg,color-mix(in srgb,var(--accent) 18%,transparent) 18deg,transparent 40deg,color-mix(in srgb,var(--accent) 12%,transparent) 70deg,transparent 95deg);filter:blur(18px);animation:beams 20s ease-in-out infinite alternate}
+@keyframes beams{to{transform:rotate(8deg) translateX(3%)}}
+.grain{position:absolute;inset:0;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.section.alt{background:linear-gradient(135deg,color-mix(in srgb,var(--tint) 85%,#fff),#fff 60%,color-mix(in srgb,var(--tint) 60%,#fff))}
+.atmos,.cta-band{position:relative;overflow:hidden}
+.atmos>.wrap,.cta-band>.wrap{position:relative;z-index:1}
+.watermark{position:absolute;right:-40px;bottom:-60px;width:340px;height:340px;color:var(--accent);opacity:.07;transform:rotate(-12deg);pointer-events:none}
+.cta-band{background:linear-gradient(120deg,var(--accent),#1f3138)}
+.cta-band .watermark{color:#fff;opacity:.09}
+
+/* Rustige versie */
+.reduce *,.reduce *::before,.reduce *::after{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{height:300px;margin-top:10px}
+  .story-row,.story-row:nth-child(even){grid-template-columns:1fr}
+  .story-row:nth-child(even) .story-media{order:0}
+  .cube{--h:85px;width:170px;height:170px}
+  .cube-shadow{margin-left:-90px;width:180px}
+  .b2b-band{padding:26px}
+}
+
+.svc-photo{margin:0 0 16px;border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 20px 44px rgba(31,49,56,.14);transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .35s ease}
+.svc-photo img{width:100%;max-height:420px;object-fit:contain;background:#fff}
+.svc-photo figcaption{font-size:14px;color:var(--muted);padding:8px 12px}
+nav.nav a{white-space:nowrap}
+@media (max-width:1150px){nav.nav{gap:14px;font-size:14px}.wm{font-size:18px}}

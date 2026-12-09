@@ -1,0 +1,42 @@
+{
+ "id": "w10",
+ "duur": 25.83,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.3069841269841267,
+   "toon": "Drie pakketten,\nmet een vaste prijs.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 2.856984126984127,
+   "tot": 6.241065759637188,
+   "toon": "Basic: 4 pagina's, €175",
+   "beeld": "gsm:punchsite-gsm"
+  },
+  {
+   "van": 6.791065759637188,
+   "tot": 10.983174603174604,
+   "toon": "Professional: 7 tot 12 pagina's, €219",
+   "beeld": "laptop:steigerdirect-laptop"
+  },
+  {
+   "van": 11.533174603174604,
+   "tot": 18.083514739229024,
+   "toon": "Ultra: tot 35 pagina's, €299.\nAlles excl. btw.",
+   "beeld": "laptop:keukensvoordeel-laptop"
+  },
+  {
+   "van": 18.633514739229025,
+   "tot": 21.730430839002267,
+   "toon": "Online bestellen en betalen,\ndaarna uw voorbeeld.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 22.280430839002268,
+   "tot": 23.630408163265308,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

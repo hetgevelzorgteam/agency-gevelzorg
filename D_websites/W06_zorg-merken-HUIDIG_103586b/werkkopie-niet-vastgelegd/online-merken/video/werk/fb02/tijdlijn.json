@@ -1,0 +1,42 @@
+{
+ "id": "fb02",
+ "duur": 27.209,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.8898866213151924,
+   "toon": "Een website met een vaste prijs\ndie u vooraf kent.",
+   "beeld": "haak"
+  },
+  {
+   "van": 3.4398866213151926,
+   "tot": 7.34342403628118,
+   "toon": "Basic: 4 pagina's met teksten, €175",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 7.893424036281179,
+   "tot": 11.846031746031747,
+   "toon": "Professional: 7 tot 12 pagina's, €219",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 12.396031746031746,
+   "tot": 17.94328798185941,
+   "toon": "Ultra: tot 35 pagina's\nmet 3D animatie, €299",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 18.49328798185941,
+   "tot": 23.14049886621315,
+   "toon": "Alle prijzen excl. btw.\nTwee correctierondes inbegrepen.",
+   "beeld": "rondes"
+  },
+  {
+   "van": 23.69049886621315,
+   "tot": 25.009002267573695,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

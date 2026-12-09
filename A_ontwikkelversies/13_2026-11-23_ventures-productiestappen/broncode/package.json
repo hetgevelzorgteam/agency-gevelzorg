@@ -1,0 +1,52 @@
+{
+  "name": "agency-de-lille",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3100",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3100",
+    "typecheck": "tsc6 --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "db:migrate": "tsx --env-file=.env.local scripts/migrate.ts",
+    "verify:live": "tsx --env-file=.env.local scripts/verify-live.ts",
+    "backup": "tsx --env-file=.env.local scripts/backup.ts",
+    "ventures:migrate": "tsx --env-file=.env.local scripts/ventures/migrate.ts"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@electric-sql/pglite": "latest",
+    "better-auth": "latest",
+    "kysely": "latest",
+    "pg": "latest",
+    "@openai/agents": "latest",
+    "openai": "latest",
+    "zod": "latest",
+    "workflow": "latest",
+    "ws": "latest",
+    "lucide-react": "latest",
+    "radix-ui": "latest",
+    "react-markdown": "latest",
+    "@browserbasehq/sdk": "latest",
+    "playwright-core": "1.65.0",
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource-variable/manrope": "5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/pg": "latest",
+    "@playwright/test": "1.65.0",
+    "tsx": "4.23.15",
+    "typescript": "npm:@typescript/typescript6@6.0.2"
+  }
+}

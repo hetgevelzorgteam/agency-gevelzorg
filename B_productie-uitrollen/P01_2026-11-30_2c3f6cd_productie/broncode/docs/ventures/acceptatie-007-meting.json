@@ -1,0 +1,1033 @@
+{
+  "label": "Acceptatie met uitsluitend synthetische bedrijfsgegevens",
+  "queue": [
+    {
+      "jobs": 111,
+      "status": "done"
+    }
+  ],
+  "checks": {
+    "scans": 17,
+    "alerts": 0,
+    "reports": 2,
+    "payments": 0,
+    "reclaimed": true,
+    "recovered": true,
+    "observations": 30,
+    "simulated_cost": 30
+  },
+  "billing": "De 30 eurocent is een testboeking. Vercel-resourceverbruik wordt apart gemeten in de teamfacturatie.",
+  "reports": [
+    {
+      "body": [
+        {
+          "results": 3,
+          "incidents": 0,
+          "commercial": {},
+          "department": "compare",
+          "new_dossiers": 3,
+          "open_decisions": 3,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 6,
+          "incidents": 1,
+          "commercial": {},
+          "department": "connect",
+          "new_dossiers": 6,
+          "open_decisions": 6,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 4,
+          "incidents": 0,
+          "commercial": {},
+          "department": "digital",
+          "new_dossiers": 4,
+          "open_decisions": 4,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 1,
+          "incidents": 0,
+          "commercial": {},
+          "department": "market",
+          "new_dossiers": 1,
+          "open_decisions": 1,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "30"
+        },
+        {
+          "results": 4,
+          "incidents": 0,
+          "commercial": {},
+          "department": "online",
+          "new_dossiers": 4,
+          "open_decisions": 4,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 6,
+          "incidents": 0,
+          "commercial": {},
+          "department": "sales",
+          "new_dossiers": 6,
+          "open_decisions": 6,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 4,
+          "incidents": 0,
+          "commercial": {},
+          "department": "services",
+          "new_dossiers": 4,
+          "open_decisions": 4,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 4,
+          "incidents": 0,
+          "commercial": {},
+          "department": "software",
+          "new_dossiers": 4,
+          "open_decisions": 4,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 2,
+          "incidents": 0,
+          "commercial": {},
+          "department": "stock",
+          "new_dossiers": 2,
+          "open_decisions": 2,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 4,
+          "incidents": 0,
+          "commercial": {},
+          "department": "trading",
+          "new_dossiers": 4,
+          "open_decisions": 4,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        }
+      ],
+      "cutoff": "2026-11-16T19:00:00.000Z",
+      "created_at": "2026-11-16T19:00:03.373Z"
+    },
+    {
+      "body": [
+        {
+          "results": 6,
+          "incidents": 0,
+          "commercial": {},
+          "department": "compare",
+          "new_dossiers": 5,
+          "open_decisions": 5,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 12,
+          "incidents": 1,
+          "commercial": {},
+          "department": "connect",
+          "new_dossiers": 12,
+          "open_decisions": 12,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 8,
+          "incidents": 0,
+          "commercial": {},
+          "department": "digital",
+          "new_dossiers": 8,
+          "open_decisions": 8,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 2,
+          "incidents": 0,
+          "commercial": {},
+          "department": "market",
+          "new_dossiers": 1,
+          "open_decisions": 1,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "30"
+        },
+        {
+          "results": 8,
+          "incidents": 0,
+          "commercial": {},
+          "department": "online",
+          "new_dossiers": 8,
+          "open_decisions": 8,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 12,
+          "incidents": 0,
+          "commercial": {},
+          "department": "sales",
+          "new_dossiers": 12,
+          "open_decisions": 12,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 8,
+          "incidents": 0,
+          "commercial": {},
+          "department": "services",
+          "new_dossiers": 8,
+          "open_decisions": 8,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 8,
+          "incidents": 0,
+          "commercial": {},
+          "department": "software",
+          "new_dossiers": 8,
+          "open_decisions": 8,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 4,
+          "incidents": 0,
+          "commercial": {},
+          "department": "stock",
+          "new_dossiers": 4,
+          "open_decisions": 4,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        },
+        {
+          "results": 8,
+          "incidents": 0,
+          "commercial": {},
+          "department": "trading",
+          "new_dossiers": 8,
+          "open_decisions": 8,
+          "pending_cost_cents": "0",
+          "research_cost_cents": "0"
+        }
+      ],
+      "cutoff": "2026-11-17T07:00:00.000Z",
+      "created_at": "2026-11-17T07:00:03.444Z"
+    }
+  ],
+  "started": "2026-11-16T16:08:28.644Z",
+  "verdict": "passed",
+  "criteria": {
+    "duur": true,
+    "kosten": true,
+    "bronnen": true,
+    "herstel": true,
+    "managers": true,
+    "metingen": true,
+    "organisatie": true,
+    "overdrachten": true,
+    "klokrapporten": true,
+    "maximaleOnderbreking": true
+  },
+  "measured": {
+    "gap": 62.607,
+    "last": "2026-11-17T16:09:04.068Z",
+    "first": "2026-11-16T16:08:29.198Z",
+    "hours": 24.00968611111111,
+    "minutes": 1442
+  },
+  "profiles": [
+    {
+      "id": "compare-1",
+      "role": "Marktselector",
+      "valid": true,
+      "manager": "compare-manager",
+      "department": "compare",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "compare-2",
+      "role": "Productonderzoeker",
+      "valid": true,
+      "manager": "compare-manager",
+      "department": "compare",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "compare-3",
+      "role": "Prijsmonitor",
+      "valid": true,
+      "manager": "compare-manager",
+      "department": "compare",
+      "executable": true,
+      "recordedActions": 7
+    },
+    {
+      "id": "compare-4",
+      "role": "Affiliatepartnerbeheerder",
+      "valid": true,
+      "manager": "compare-manager",
+      "department": "compare",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "compare-5",
+      "role": "Contentspecialist",
+      "valid": true,
+      "manager": "compare-manager",
+      "department": "compare",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "compare-6",
+      "role": "Conversieanalist",
+      "valid": true,
+      "manager": "compare-manager",
+      "department": "compare",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "compare-manager",
+      "role": "Manager Prijsvergelijking en Affiliate",
+      "valid": true,
+      "manager": "handel",
+      "department": "compare",
+      "executable": false,
+      "recordedActions": 14
+    },
+    {
+      "id": "connect-1",
+      "role": "Aanvragendetector",
+      "valid": true,
+      "manager": "connect-manager",
+      "department": "connect",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "connect-2",
+      "role": "Partneronderzoeker",
+      "valid": true,
+      "manager": "connect-manager",
+      "department": "connect",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "connect-3",
+      "role": "Kwalificatieagent",
+      "valid": true,
+      "manager": "connect-manager",
+      "department": "connect",
+      "executable": true,
+      "recordedActions": 15
+    },
+    {
+      "id": "connect-4",
+      "role": "Matchingsagent",
+      "valid": true,
+      "manager": "connect-manager",
+      "department": "connect",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "connect-5",
+      "role": "Contractagent",
+      "valid": true,
+      "manager": "connect-manager",
+      "department": "connect",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "connect-6",
+      "role": "Relatiebeheerder",
+      "valid": true,
+      "manager": "connect-manager",
+      "department": "connect",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "connect-manager",
+      "role": "Manager Zakelijke Bemiddeling",
+      "valid": true,
+      "manager": "handel",
+      "department": "connect",
+      "executable": false,
+      "recordedActions": 30
+    },
+    {
+      "id": "diensten",
+      "role": "Directeur Diensten en Technologie",
+      "valid": true,
+      "manager": "director",
+      "department": null,
+      "executable": null,
+      "recordedActions": 55
+    },
+    {
+      "id": "digital-1",
+      "role": "Nicheonderzoeker",
+      "valid": true,
+      "manager": "digital-manager",
+      "department": "digital",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "digital-2",
+      "role": "Productontwerper",
+      "valid": true,
+      "manager": "digital-manager",
+      "department": "digital",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "digital-3",
+      "role": "Inhoudsmaker",
+      "valid": true,
+      "manager": "digital-manager",
+      "department": "digital",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "digital-4",
+      "role": "Vormgever",
+      "valid": true,
+      "manager": "digital-manager",
+      "department": "digital",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "digital-5",
+      "role": "Leveringscontroleur",
+      "valid": true,
+      "manager": "digital-manager",
+      "department": "digital",
+      "executable": true,
+      "recordedActions": 10
+    },
+    {
+      "id": "digital-6",
+      "role": "Licentiebeheerder",
+      "valid": true,
+      "manager": "digital-manager",
+      "department": "digital",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "digital-manager",
+      "role": "Manager Digitale Producten",
+      "valid": true,
+      "manager": "diensten",
+      "department": "digital",
+      "executable": false,
+      "recordedActions": 20
+    },
+    {
+      "id": "handel",
+      "role": "Directeur Handel en Marktplaatsen",
+      "valid": true,
+      "manager": "director",
+      "department": null,
+      "executable": null,
+      "recordedActions": 39
+    },
+    {
+      "id": "market-1",
+      "role": "Trendonderzoeker",
+      "valid": true,
+      "manager": "market-manager",
+      "department": "market",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "market-2",
+      "role": "Productanalist",
+      "valid": true,
+      "manager": "market-manager",
+      "department": "market",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "market-3",
+      "role": "Leveranciersspecialist",
+      "valid": true,
+      "manager": "market-manager",
+      "department": "market",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "market-4",
+      "role": "Financieel productanalist",
+      "valid": true,
+      "manager": "market-manager",
+      "department": "market",
+      "executable": true,
+      "recordedActions": 2
+    },
+    {
+      "id": "market-5",
+      "role": "Webshop- en marketingagent",
+      "valid": true,
+      "manager": "market-manager",
+      "department": "market",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "market-6",
+      "role": "Order- en klantenserviceagent",
+      "valid": true,
+      "manager": "market-manager",
+      "department": "market",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "market-manager",
+      "role": "Manager Dropshipping",
+      "valid": true,
+      "manager": "handel",
+      "department": "market",
+      "executable": false,
+      "recordedActions": 4
+    },
+    {
+      "id": "online-1",
+      "role": "Platformonderzoeker",
+      "valid": true,
+      "manager": "online-manager",
+      "department": "online",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "online-2",
+      "role": "Opdrachtselecteur",
+      "valid": true,
+      "manager": "online-manager",
+      "department": "online",
+      "executable": true,
+      "recordedActions": 10
+    },
+    {
+      "id": "online-3",
+      "role": "Voorstelschrijver",
+      "valid": true,
+      "manager": "online-manager",
+      "department": "online",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "online-4",
+      "role": "Digitaal uitvoerder",
+      "valid": true,
+      "manager": "online-manager",
+      "department": "online",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "online-5",
+      "role": "Oplevercontroleur",
+      "valid": true,
+      "manager": "online-manager",
+      "department": "online",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "online-6",
+      "role": "Klantcoördinator",
+      "valid": true,
+      "manager": "online-manager",
+      "department": "online",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "online-manager",
+      "role": "Manager Online Opdrachten",
+      "valid": true,
+      "manager": "diensten",
+      "department": "online",
+      "executable": false,
+      "recordedActions": 20
+    },
+    {
+      "id": "sales-1",
+      "role": "Doelgroepanalist",
+      "valid": true,
+      "manager": "sales-manager",
+      "department": "sales",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "sales-2",
+      "role": "Prospectonderzoeker",
+      "valid": true,
+      "manager": "sales-manager",
+      "department": "sales",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "sales-3",
+      "role": "Kwalificatieagent",
+      "valid": true,
+      "manager": "sales-manager",
+      "department": "sales",
+      "executable": true,
+      "recordedActions": 15
+    },
+    {
+      "id": "sales-4",
+      "role": "Verkooptekstschrijver",
+      "valid": true,
+      "manager": "sales-manager",
+      "department": "sales",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "sales-5",
+      "role": "CRM-beheerder",
+      "valid": true,
+      "manager": "sales-manager",
+      "department": "sales",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "sales-6",
+      "role": "Opvolgingsspecialist",
+      "valid": true,
+      "manager": "sales-manager",
+      "department": "sales",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "sales-manager",
+      "role": "Manager B2B Verkoopdiensten",
+      "valid": true,
+      "manager": "diensten",
+      "department": "sales",
+      "executable": false,
+      "recordedActions": 30
+    },
+    {
+      "id": "services-1",
+      "role": "Intakespecialist",
+      "valid": true,
+      "manager": "services-manager",
+      "department": "services",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "services-2",
+      "role": "Documentbeheerder",
+      "valid": true,
+      "manager": "services-manager",
+      "department": "services",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "services-3",
+      "role": "Offertevoorbereider",
+      "valid": true,
+      "manager": "services-manager",
+      "department": "services",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "services-4",
+      "role": "Factuurdossiercontroleur",
+      "valid": true,
+      "manager": "services-manager",
+      "department": "services",
+      "executable": true,
+      "recordedActions": 10
+    },
+    {
+      "id": "services-5",
+      "role": "Planningsmedewerker",
+      "valid": true,
+      "manager": "services-manager",
+      "department": "services",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "services-6",
+      "role": "Kwaliteitscontroleur",
+      "valid": true,
+      "manager": "services-manager",
+      "department": "services",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "services-manager",
+      "role": "Manager Bedrijfsadministratie",
+      "valid": true,
+      "manager": "diensten",
+      "department": "services",
+      "executable": false,
+      "recordedActions": 20
+    },
+    {
+      "id": "software-1",
+      "role": "Probleemonderzoeker",
+      "valid": true,
+      "manager": "software-manager",
+      "department": "software",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "software-2",
+      "role": "Productanalist",
+      "valid": true,
+      "manager": "software-manager",
+      "department": "software",
+      "executable": true,
+      "recordedActions": 10
+    },
+    {
+      "id": "software-3",
+      "role": "Softwarearchitect",
+      "valid": true,
+      "manager": "software-manager",
+      "department": "software",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "software-4",
+      "role": "Ontwikkelaar",
+      "valid": true,
+      "manager": "software-manager",
+      "department": "software",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "software-5",
+      "role": "Testspecialist",
+      "valid": true,
+      "manager": "software-manager",
+      "department": "software",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "software-6",
+      "role": "Productbeheerder",
+      "valid": true,
+      "manager": "software-manager",
+      "department": "software",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "software-manager",
+      "role": "Manager Softwareontwikkeling",
+      "valid": true,
+      "manager": "diensten",
+      "department": "software",
+      "executable": false,
+      "recordedActions": 20
+    },
+    {
+      "id": "stock-1",
+      "role": "Partijenscout",
+      "valid": true,
+      "manager": "stock-manager",
+      "department": "stock",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "stock-2",
+      "role": "Voorraadcontroleur",
+      "valid": true,
+      "manager": "stock-manager",
+      "department": "stock",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "stock-3",
+      "role": "Waarderingsanalist",
+      "valid": true,
+      "manager": "stock-manager",
+      "department": "stock",
+      "executable": true,
+      "recordedActions": 5
+    },
+    {
+      "id": "stock-4",
+      "role": "Logistiek onderzoeker",
+      "valid": true,
+      "manager": "stock-manager",
+      "department": "stock",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "stock-5",
+      "role": "Afzetonderzoeker",
+      "valid": true,
+      "manager": "stock-manager",
+      "department": "stock",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "stock-6",
+      "role": "Partijbemiddelaar",
+      "valid": true,
+      "manager": "stock-manager",
+      "department": "stock",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "stock-manager",
+      "role": "Manager Handelsvoorraden en Overstock",
+      "valid": true,
+      "manager": "handel",
+      "department": "stock",
+      "executable": false,
+      "recordedActions": 10
+    },
+    {
+      "id": "trading-1",
+      "role": "Vraagdetectieagent",
+      "valid": true,
+      "manager": "trading-manager",
+      "department": "trading",
+      "executable": true,
+      "recordedActions": 10
+    },
+    {
+      "id": "trading-2",
+      "role": "Aanbodscanner",
+      "valid": true,
+      "manager": "trading-manager",
+      "department": "trading",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "trading-3",
+      "role": "Marktprijsanalist",
+      "valid": true,
+      "manager": "trading-manager",
+      "department": "trading",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "trading-4",
+      "role": "Leverancierscontroleur",
+      "valid": true,
+      "manager": "trading-manager",
+      "department": "trading",
+      "executable": true,
+      "recordedActions": 0
+    },
+    {
+      "id": "trading-5",
+      "role": "Handelsmatcher",
+      "valid": true,
+      "manager": "trading-manager",
+      "department": "trading",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "trading-6",
+      "role": "Commerciële transactieagent",
+      "valid": true,
+      "manager": "trading-manager",
+      "department": "trading",
+      "executable": false,
+      "recordedActions": 0
+    },
+    {
+      "id": "trading-manager",
+      "role": "Manager Internationale Handel",
+      "valid": true,
+      "manager": "handel",
+      "department": "trading",
+      "executable": false,
+      "recordedActions": 20
+    }
+  ],
+  "workflow": "wrun_41M7JHVVSM50S57WE55FCTAWQE",
+  "handovers": [
+    {
+      "dossiers": 10,
+      "department": "sales",
+      "from_department": "connect"
+    },
+    {
+      "dossiers": 10,
+      "department": "services",
+      "from_department": "connect"
+    },
+    {
+      "dossiers": 1,
+      "department": "compare",
+      "from_department": "market"
+    },
+    {
+      "dossiers": 10,
+      "department": "digital",
+      "from_department": "software"
+    },
+    {
+      "dossiers": 10,
+      "department": "online",
+      "from_department": "software"
+    },
+    {
+      "dossiers": 5,
+      "department": "compare",
+      "from_department": "trading"
+    },
+    {
+      "dossiers": 5,
+      "department": "connect",
+      "from_department": "trading"
+    },
+    {
+      "dossiers": 5,
+      "department": "sales",
+      "from_department": "trading"
+    },
+    {
+      "dossiers": 5,
+      "department": "stock",
+      "from_department": "trading"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "TEST-incident",
+      "body": "TED HTTP 503",
+      "raised_at": "2026-11-16T16:15:03.486Z",
+      "resolved_at": "2026-11-16T16:16:03.475Z"
+    }
+  ],
+  "departments": [
+    {
+      "analyses": 7,
+      "handovers": 6,
+      "department": "compare"
+    },
+    {
+      "analyses": 15,
+      "handovers": 5,
+      "department": "connect"
+    },
+    {
+      "analyses": 10,
+      "handovers": 10,
+      "department": "digital"
+    },
+    {
+      "analyses": 2,
+      "handovers": 0,
+      "department": "market"
+    },
+    {
+      "analyses": 10,
+      "handovers": 10,
+      "department": "online"
+    },
+    {
+      "analyses": 15,
+      "handovers": 15,
+      "department": "sales"
+    },
+    {
+      "analyses": 10,
+      "handovers": 10,
+      "department": "services"
+    },
+    {
+      "analyses": 10,
+      "handovers": 0,
+      "department": "software"
+    },
+    {
+      "analyses": 5,
+      "handovers": 5,
+      "department": "stock"
+    },
+    {
+      "analyses": 10,
+      "handovers": 0,
+      "department": "trading"
+    }
+  ],
+  "fixtureCalls": [
+    {
+      "source": "synthetic-tender",
+      "requests": 17,
+      "http_status": 200
+    },
+    {
+      "source": "synthetic-tender",
+      "requests": 3,
+      "http_status": 503
+    }
+  ],
+  "verifiedEmpty": true,
+  "infrastructure": {
+    "neon": "restless-cloud-42134964",
+    "region": "fra1",
+    "project": "prj_4vQ3s8xJCDg9DhLTgtXbXXaPKtLk",
+    "deployment": "dpl_EB6B5YzEwEPz8h7UQfVVdy9Prgdc"
+  },
+  "registeredPaidUsageLines": 0
+}

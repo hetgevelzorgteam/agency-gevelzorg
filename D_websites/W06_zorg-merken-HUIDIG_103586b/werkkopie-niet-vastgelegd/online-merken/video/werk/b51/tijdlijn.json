@@ -1,0 +1,30 @@
+{
+ "id": "b51",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.974421768707483,
+   "toon": "Van een paar regels tekst\nnaar een volledige website.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 3.524421768707483,
+   "tot": 5.125147392290249,
+   "toon": "Wij bouwen,\nu keurt goed.",
+   "beeld": "laptop:restaurant-laptop|gsm:restaurant-gsm"
+  },
+  {
+   "van": 5.675147392290249,
+   "tot": 8.865260770975055,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.415260770975056,
+   "tot": 10.871541950113379,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

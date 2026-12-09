@@ -1,0 +1,25 @@
+1
+00:00:00,300 --> 00:00:03,830
+Wat kost een website?
+Bij ons weet u dat vooraf.
+
+2
+00:00:03,880 --> 00:00:07,761
+Basic, 4 pagina's: €175
+
+3
+00:00:07,811 --> 00:00:10,794
+Professional: €219
+
+4
+00:00:10,844 --> 00:00:15,518
+Ultra, tot 35 pagina's: €299
+
+5
+00:00:15,568 --> 00:00:20,676
+Alles excl. btw. Vaste prijs:
+u weet vooraf wat u krijgt.
+
+6
+00:00:20,726 --> 00:00:25,038
+Bestel op punchsite.be/bestellen

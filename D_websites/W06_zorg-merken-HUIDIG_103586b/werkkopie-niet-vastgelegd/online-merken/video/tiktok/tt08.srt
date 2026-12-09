@@ -1,0 +1,19 @@
+1
+00:00:00,300 --> 00:00:02,179
+Van een paar regels tekst ...
+
+2
+00:00:02,229 --> 00:00:04,385
+... naar een volledige website.
+
+3
+00:00:04,435 --> 00:00:06,841
+U beschrijft. Wij bouwen.
+
+4
+00:00:06,891 --> 00:00:09,243
+Twee correctierondes inbegrepen.
+
+5
+00:00:09,293 --> 00:00:15,400
+Bestel op punchsite.be/bestellen

@@ -1,0 +1,42 @@
+{
+ "id": "w07",
+ "duur": 19.338,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.599002267573696,
+   "toon": "Praktijk, kinesist\nof thuisverpleging?",
+   "beeld": "sector:zorg"
+  },
+  {
+   "van": 3.149002267573696,
+   "tot": 6.296938775510204,
+   "toon": "Rustig en duidelijk,\nop laptop en gsm.",
+   "beeld": "laptop:badkamervoordeel-laptop"
+  },
+  {
+   "van": 6.846938775510204,
+   "tot": 8.750022675736961,
+   "toon": "U vertelt in een paar regels\nwat u doet.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 9.300022675736962,
+   "tot": 11.821201814058957,
+   "toon": "U krijgt een bevestiging\nen daarna een voorbeeld.",
+   "beeld": "mail:bevestiging"
+  },
+  {
+   "van": 12.371201814058956,
+   "tot": 14.41174603174603,
+   "toon": "Na uw akkoord\ngaat uw website online.",
+   "beeld": "live:binnendeurenvoordeel-laptop"
+  },
+  {
+   "van": 14.961746031746031,
+   "tot": 17.138299319727892,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

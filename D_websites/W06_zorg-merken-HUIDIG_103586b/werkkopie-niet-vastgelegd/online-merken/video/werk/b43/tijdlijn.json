@@ -1,0 +1,30 @@
+{
+ "id": "b43",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.7257142857142855,
+   "toon": "BadkamerVoordeel,\neen eigen merk.",
+   "beeld": "laptop:badkamervoordeel-laptop|gsm:badkamervoordeel-gsm"
+  },
+  {
+   "van": 3.275714285714286,
+   "tot": 5.44514739229025,
+   "toon": "Zo'n website\nook voor uw zaak?",
+   "beeld": "gsm:badkamervoordeel-gsm|pakketten"
+  },
+  {
+   "van": 5.995147392290249,
+   "tot": 9.13297052154195,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.68297052154195,
+   "tot": 11.142426303854876,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

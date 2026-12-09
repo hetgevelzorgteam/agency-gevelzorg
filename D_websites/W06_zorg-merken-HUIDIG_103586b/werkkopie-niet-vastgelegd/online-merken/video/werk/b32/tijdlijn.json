@@ -1,0 +1,30 @@
+{
+ "id": "b32",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 4.1066666666666665,
+   "toon": "Teksten schrijven? Hoeft niet.\nZe zitten in elk pakket.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 4.656666666666666,
+   "tot": 6.828820861678004,
+   "toon": "U vertelt kort wat u doet,\nwij schrijven.",
+   "beeld": "laptop:praktijk-laptop|gsm:praktijk-gsm"
+  },
+  {
+   "van": 7.378820861678004,
+   "tot": 10.62453514739229,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.17453514739229,
+   "tot": 12.641746031746031,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

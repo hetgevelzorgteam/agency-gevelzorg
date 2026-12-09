@@ -1,0 +1,83 @@
+/* Futuristisch thema (29 november 2026). Alleen uiterlijk: overschrijft kleuren, vlakken en accenten van globals.css.
+   Geen enkele component of route hangt hiervan af; dit bestand weglaten geeft de oude look terug. */
+:root{
+ --ink:#141d33;--navy:#2f4fd8;--blue:#4a6cf7;--sky:#eef2ff;--muted:#5f6b85;--line:#e3e7f3;--background:#f3f5fb;--success:#12a37a;
+ --accent:#4a6cf7;--accent-2:#8b5cf6;--cyan:#06b6d4;--warn:#e59a1f;--danger:#e0475b;
+ --glass:rgba(255,255,255,.78);--glass-line:rgba(120,135,190,.18);
+ --deck:#0b1022;--deck-2:#121a35;--deck-line:rgba(140,160,255,.14);--deck-ink:#e7ecff;--deck-muted:#8e9ac0;
+ --glow:0 0 0 1px rgba(74,108,247,.18),0 12px 32px -12px rgba(74,108,247,.35);
+ --shadow:0 1px 2px rgba(20,29,51,.04),0 10px 30px -14px rgba(20,29,51,.18);--radius:16px;
+}
+body{background:
+ radial-gradient(1200px 600px at 85% -10%,rgba(139,92,246,.10),transparent 60%),
+ radial-gradient(900px 500px at 10% 0%,rgba(6,182,212,.08),transparent 60%),
+ var(--background);background-attachment:fixed;font-variant-numeric:tabular-nums}
+h1{font-size:30px;letter-spacing:-.04em;font-weight:750}
+h2{font-weight:700}
+.eyebrow{color:var(--accent);letter-spacing:.2em;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:14px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--cyan),var(--accent-2))}
+.muted{color:var(--muted)}
+
+/* Knoppen */
+.button{border-radius:11px;font-weight:650;transition:transform .15s,box-shadow .2s,background .2s}
+.primary{background:linear-gradient(120deg,var(--accent),var(--accent-2));box-shadow:0 8px 20px -8px rgba(91,92,246,.6);border:0}
+.primary:hover{background:linear-gradient(120deg,#3d5cf0,#7c4ef2);box-shadow:0 10px 26px -8px rgba(91,92,246,.75)}
+.secondary{background:var(--glass);border-color:var(--glass-line);color:#2a3658;backdrop-filter:blur(8px)}
+.secondary:hover{background:#fff;border-color:rgba(74,108,247,.45);box-shadow:var(--glow)}
+
+/* Vlakken als glas */
+.panel,.stat,.company-card,.department-card,.employee-card,.result-card,.integration-card,.development-flow{
+ background:var(--glass);border:1px solid var(--glass-line);box-shadow:var(--shadow);backdrop-filter:blur(14px)}
+.company-card:hover,.department-card:hover,.employee-card:hover,.result-card:hover{border-color:rgba(74,108,247,.4);box-shadow:var(--glow)}
+.status{font-size:9px;border-radius:999px;padding:4px 9px;letter-spacing:.02em}
+.status.running,.status.planning{background:rgba(74,108,247,.12);color:#3552d6}
+.status.completed{background:rgba(18,163,122,.12);color:#0e8a67}
+.status.waiting_configuration,.status.waiting_budget,.status.failed,.status.waiting_approval{background:rgba(229,154,31,.14);color:#a86a06}
+.status.running>span,.status.planning>span{box-shadow:0 0 0 3px rgba(74,108,247,.18);animation:fx-pulse 1.6s infinite}
+
+/* Zijbalk: donker commandodek */
+.sidebar{background:linear-gradient(180deg,var(--deck),#0d1430 60%,#0a0f22);border-right:1px solid var(--deck-line);color:var(--deck-ink)}
+.sidebar .brand{color:#fff}
+.brand-symbol{background:linear-gradient(135deg,var(--cyan),var(--accent) 55%,var(--accent-2));box-shadow:0 0 24px -4px rgba(91,92,246,.8)}
+.brand-second{color:var(--deck-muted)}
+.workspace-pill{background:rgba(255,255,255,.04);border:1px solid var(--deck-line)!important;color:var(--deck-ink)}
+.workspace-pill span,.workspace-pill svg{color:var(--deck-muted)}
+.workspace-logo{background:rgba(74,108,247,.2)!important;color:#a9b8ff!important}
+.nav-caption{color:#5d6992!important;letter-spacing:.18em}
+.sidebar nav>a,.sidebar-bottom>a,.sidebar-bottom>button{color:#aab4d6!important;border-radius:10px}
+.sidebar nav>a:hover,.sidebar-bottom>a:hover,.sidebar-bottom>button:hover{background:rgba(255,255,255,.05)!important;color:#fff!important}
+.sidebar nav>a.active,.sidebar-bottom>a.active{background:linear-gradient(90deg,rgba(74,108,247,.28),rgba(139,92,246,.08))!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(120,140,255,.25)}
+.sidebar nav>a.active::before{background:linear-gradient(var(--cyan),var(--accent-2));box-shadow:0 0 12px var(--cyan)}
+.sidebar nav>a>small{background:rgba(6,182,212,.2)!important;color:#7ee7f7!important}
+.agency-health{color:var(--deck-muted)!important}
+.agency-health>span,.refresh-dot{background:#22d3a0;box-shadow:0 0 8px #22d3a0;animation:fx-pulse 2s infinite}
+.owner-card{border-color:var(--deck-line)!important;color:var(--deck-ink)}
+.owner-card small{color:var(--deck-muted)!important}
+.owner-avatar{background:linear-gradient(135deg,#1e2a55,#2b2f6b)!important;color:#c7d0ff!important}
+.owner-card button{color:var(--deck-muted)}
+
+/* Bovenbalk */
+.topbar{background:rgba(243,245,251,.72);backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid var(--glass-line)}
+.global-search{flex-direction:row!important;align-items:center;gap:8px;height:auto!important;padding:7px 12px;background:rgba(255,255,255,.8);border:1px solid var(--glass-line);border-radius:12px}
+.global-search input{margin:0;min-height:0;padding:0}
+.topbar-owner{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff}
+.tabs>button.selected{color:var(--accent)!important}
+
+@keyframes fx-pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* Zijbalk (eigenaar 29 nov): één doorlopend geheel, geen klein scrollvak rond het menu. */
+.sidebar{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:rgba(140,160,255,.25) transparent;padding-top:22px}
+.sidebar::-webkit-scrollbar{width:6px}
+.sidebar::-webkit-scrollbar-thumb{background:rgba(140,160,255,.22);border-radius:6px}
+.sidebar::-webkit-scrollbar-thumb:hover{background:rgba(140,160,255,.4)}
+.sidebar::-webkit-scrollbar-track{background:transparent}
+.sidebar nav{flex:none!important;overflow:visible!important;min-height:auto!important;gap:2px}
+.sidebar>.brand{margin-bottom:20px}
+.sidebar>.workspace-pill{margin-bottom:18px}
+.sidebar .nav-caption{margin:6px 0 6px}
+.sidebar nav>a,.sidebar-bottom>a,.sidebar-bottom>button{padding:9px 13px;font-size:12.5px;transition:background .15s,color .15s}
+.sidebar nav>a svg,.sidebar-bottom>a svg,.sidebar-bottom>button svg{flex-shrink:0}
+.sidebar nav+.nav-caption{margin-top:18px}
+.sidebar-bottom{margin-top:auto;padding-top:16px;padding-bottom:6px}
+.sidebar-bottom .owner-card{margin-top:8px;padding:14px 0}

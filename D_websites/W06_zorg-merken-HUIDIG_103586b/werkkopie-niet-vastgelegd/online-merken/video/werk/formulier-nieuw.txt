@@ -1,0 +1,18 @@
+// Nieuwe bestelpagina (30 nov): stap 1 "Over u", knop Verder, stap 2 pakket en extra's. Nooit "Bestel nu" klikken.
+const zichtbaar = (sel) => `[...document.querySelectorAll(${JSON.stringify(sel)})].find((e) => e.offsetParent !== null)`;
+const klikZichtbaar = (sel) => ({ js: `(() => { const e = ${zichtbaar(sel)}; if (e && !e.checked) { e.click(); e.dispatchEvent(new Event('change', {bubbles:true})); } return true; })()`, beelden: 10 });
+const naarZichtbaar = (sel, extra = 0) => ({ js: `(() => { const e = ${zichtbaar(sel)}; if (e) scrollTo({ top: e.getBoundingClientRect().top + scrollY - 140 + ${extra}, behavior: 'instant' }); return true; })()`, beelden: 8 });
+const FORMULIER = [
+  { js: "scrollTo(0,0), true", beelden: 10 },
+  naar('input[name=naam]'),
+  ...typ('input[name=naam]', "Voorbeeld", 3),
+  ...typ('input[name=onderneming]', "Voorbeeld Dakwerken", 3),
+  ...typ('input[name=email]', "voorbeeld@punchsite.be", 4),
+  ...typ('input[name=zaak_kort]', "dakwerken en dakgoten", 3),
+  { beelden: 6 },
+  naar('button[data-verder]', -300), { js: "document.querySelector('button[data-verder]').click(), true", beelden: 12 },
+  naarZichtbaar('input[name=pakket][value=ultra]'), klikZichtbaar('input[name=pakket][value=ultra]'),
+  naarZichtbaar('input[name=extra][value=film]', -120), klikZichtbaar('input[name=extra][value=film]'),
+  { beelden: 10 },
+  naarZichtbaar('button[data-betaal]', -480), { beelden: 22 },
+];

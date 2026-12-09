@@ -1,0 +1,22 @@
+.chat-open{position:fixed;right:16px;bottom:16px;z-index:20;background:var(--accent);color:var(--op-accent);border:2px solid var(--donker);border-radius:999px;padding:14px 22px;font:700 1rem Inter,sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.35);cursor:pointer}
+.chat-open[hidden],.chat-panel[hidden],.chat-input[hidden]{display:none}
+.chat-panel{position:fixed;right:16px;bottom:16px;z-index:21;width:min(390px,calc(100vw - 32px));height:min(620px,calc(100vh - 32px));display:flex;flex-direction:column;background:#fff;color:#1d2026;border:1px solid #c9c4ba;border-radius:12px;box-shadow:0 18px 60px rgba(0,0,0,.4);overflow:hidden}
+.chat-head{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--donker);color:#fff;padding:12px 14px}
+.chat-head strong{display:block;font-family:var(--kop);font-size:1.15rem}
+.chat-head span{font-size:.78rem;color:var(--accent)}
+.chat-close{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:6px;padding:6px 10px;cursor:pointer;font:inherit;font-size:.85rem}
+.chat-log{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:9px;background:#f4f2ee}
+.chat-log>*{flex:0 0 auto}
+.chat-msg{margin:0;max-width:86%;padding:10px 12px;border-radius:10px;white-space:pre-wrap;font-size:.95rem}
+.chat-msg.them{background:#fff;border:1px solid #dcd8d0;align-self:flex-start}
+.chat-msg.me{background:var(--donker);color:#fff;align-self:flex-end}
+.chat-msg.info{align-self:center;max-width:100%;font-size:.85rem;opacity:.8;text-align:center}
+.chat-summary{background:#fff;border:2px solid var(--accent);border-radius:10px;padding:12px;font-size:.92rem}
+.chat-summary dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 10px;margin:10px 0}
+.chat-summary dt{font-weight:700;text-transform:capitalize}.chat-summary dd{margin:0;overflow-wrap:anywhere}
+.chat-again{background:none;border:0;text-decoration:underline;cursor:pointer;font:inherit;margin-left:10px}
+.chat-input{display:flex;gap:8px;padding:10px;border-top:1px solid #dcd8d0}
+.chat-input textarea{flex:1;resize:none;font:inherit;font-size:16px;padding:9px;border:1px solid #c9c4ba;border-radius:8px;min-width:0}
+.chat-input .button{padding:8px 16px}
+.chat-note{margin:0;padding:0 12px 9px;font-size:.74rem;opacity:.75}
+@media (max-width:480px){.chat-panel{right:0;bottom:0;width:100vw;height:100dvh;border-radius:0}}

@@ -1,0 +1,56 @@
+{
+  "measuredAt": "2026-11-30T18:11:52.699Z",
+  "reference": "FICTIEF-HERSTEL-01",
+  "before": {
+    "counts": {
+      "punchsite_builds": 1,
+      "punchsite_versions": 2,
+      "punchsite_corrections": 1,
+      "activities": 2
+    },
+    "sha256": "b2dcf343f58c6f50aede0c6bdeee7dab7447be9f81ca799bebd884dae13655aa"
+  },
+  "afterIncident": {
+    "counts": {
+      "punchsite_builds": 0,
+      "punchsite_versions": 0,
+      "punchsite_corrections": 0,
+      "activities": 0
+    },
+    "sha256": "00ec0687980d09e881e317eae36f30338b5b555ba238e6070640f12acf775b0e"
+  },
+  "after": {
+    "counts": {
+      "punchsite_builds": 1,
+      "punchsite_versions": 2,
+      "punchsite_corrections": 1,
+      "activities": 2
+    },
+    "sha256": "b2dcf343f58c6f50aede0c6bdeee7dab7447be9f81ca799bebd884dae13655aa"
+  },
+  "identical": true,
+  "integrity": {
+    "foreignKeys": 74,
+    "orphans": 0
+  },
+  "backupMs": 5173,
+  "restoreMs": 8960,
+  "logicalBackup": {
+    "listed": 46,
+    "missing": [
+      "agent_mindset_revisions",
+      "agent_mindsets",
+      "assignment_attempts",
+      "budget_decisions",
+      "kbo_companies",
+      "kbo_imports",
+      "manager_goals",
+      "manager_initiatives",
+      "pin_attempts",
+      "pin_sessions",
+      "punchsite_builds",
+      "punchsite_corrections",
+      "punchsite_versions"
+    ]
+  }
+}

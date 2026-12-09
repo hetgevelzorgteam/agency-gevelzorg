@@ -1,0 +1,42 @@
+{
+ "id": "fb03",
+ "duur": 20.645,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.2541496598639457,
+   "toon": "Dakwerker, schilder of aannemer?",
+   "beeld": "sector:bouw"
+  },
+  {
+   "van": 2.8041496598639455,
+   "tot": 6.043922902494331,
+   "toon": "Klanten moeten zien wat u kan,\nmaar u hebt geen tijd voor een website.",
+   "beeld": "sector:bouw"
+  },
+  {
+   "van": 6.593922902494331,
+   "tot": 10.256961451247165,
+   "toon": "Vertel in een paar regels wat u doet\nen stuur foto's van uw werken.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 10.806961451247165,
+   "tot": 14.158072562358276,
+   "toon": "Wij bouwen uw website.\nTwee correctierondes inbegrepen.",
+   "beeld": "rondes"
+  },
+  {
+   "van": 14.708072562358275,
+   "tot": 16.66176870748299,
+   "toon": "Uw domeinnaam en inhoud\nblijven van u.",
+   "beeld": "eigen"
+  },
+  {
+   "van": 17.211768707482992,
+   "tot": 18.44528344671202,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

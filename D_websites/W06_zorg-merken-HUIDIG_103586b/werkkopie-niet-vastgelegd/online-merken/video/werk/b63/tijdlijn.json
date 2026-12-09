@@ -1,0 +1,30 @@
+{
+ "id": "b63",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.8452154195011334,
+   "toon": "Net gestart?\nBegin met een sterke website.",
+   "beeld": "laptop:boekhouder-laptop|gsm:boekhouder-gsm"
+  },
+  {
+   "van": 4.395215419501134,
+   "tot": 6.6079138321995465,
+   "toon": "Basic: 4 pagina's\nmet teksten.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 7.157913832199546,
+   "tot": 10.229115646258503,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.779115646258504,
+   "tot": 12.275759637188209,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

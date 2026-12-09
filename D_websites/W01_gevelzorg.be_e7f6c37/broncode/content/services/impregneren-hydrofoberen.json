@@ -1,0 +1,60 @@
+{
+  "title": "Gevel impregneren en hydrofoberen",
+  "eyebrow": "Een gerichte oppervlaktebehandeling",
+  "description": "Uw gevel impregneren of hydrofoberen? GevelZorg beoordeelt poreuze ondergronden, vocht, voegwerk en de geschiktheid van een waterwerende behandeling.",
+  "intro": "Het karakter van een poreuze minerale gevel behouden en de opname van slagregen beperken waar een behandeling geschikt is. We beoordelen eerst steen, voegen, bestaande lagen en vocht, en stemmen het product daarop af.",
+  "sections": [
+    {
+      "heading": "Wanneer kan het passen?",
+      "text": "Bij sommige poreuze minerale gevels kan een geschikte behandeling de opname van slagregen beperken. Steensoort, bestaande afwerkingen en de blootstelling bepalen mee of dit een logische stap is. Reiniging en impregnatie zijn twee afzonderlijke keuzes."
+    },
+    {
+      "heading": "Herstel komt eerst",
+      "text": "Open voegen, scheuren, beschadigde dorpels of bouwkundige aansluitingen moeten eerst bekeken worden. Opstijgend vocht en water dat langs een andere route binnendringt, verdwijnen niet door een waterwerend product op het gevelvlak."
+    },
+    {
+      "heading": "Ondergrond en verwerking",
+      "text": "Voldoende droogte, samenhang en een geschikte materiaalopbouw zijn belangrijk. We stemmen voorbereiding en productkeuze af op de beoordeelde gevel en de geldende verwerkingsvoorwaarden. Een bestaande laag kan de opname of verenigbaarheid beïnvloeden."
+    },
+    {
+      "heading": "Een duidelijke afweging in uw offerte",
+      "text": "Oppervlakte, bereikbaarheid, noodzakelijk herstel en een eventuele voorafgaande reiniging beïnvloeden de opdracht. We bespreken waarom de behandeling voorgesteld wordt en welke problemen ze niet oplost. Er wordt geen vaste levensduur beloofd zonder een concrete onderbouwde systeemkeuze."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is hydrofoberen hetzelfde als een gevel schilderen?",
+      "answer": "Nee. Het gaat om een andere behandeling met een eigen doel en geschiktheidsbeoordeling. Een dekkende afwerklaag verandert het uitzicht en de opbouw op een andere manier."
+    },
+    {
+      "question": "Moet elke gereinigde gevel geïmpregneerd worden?",
+      "answer": "Nee. De materiaaltoestand en blootstelling bepalen of een behandeling passend is."
+    }
+  ],
+  "related": [
+    "gevelreiniging-impregnatie",
+    "uitslijpen-hervoegen"
+  ],
+  "image": "/images/diensten/impregneren-hydrofoberen/resultaat.webp",
+  "imageAlt": "Bakstenen gevel met verzorgde voegen en gevelaansluitingen",
+  "imageCaption": "Baksteen als ondergrondvoorbeeld. Een impregnering is op dit beeld niet vastgesteld.",
+  "imageLayout": "split",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "gallery": [
+    {
+      "image": "/images/diensten/impregneren-hydrofoberen/hero.webp",
+      "alt": "Detail van de structuur en voegen van baksteen",
+      "caption": "Baksteentextuur als materiaalvoorbeeld. Geen impregneringshandeling of behandelingsresultaat afgebeeld.",
+      "role": "detail"
+    }
+  ],
+  "highlights": [
+    "Geschikte poreuze ondergrond",
+    "Herstel en droogte vooraf",
+    "Beperken van slagregenopname"
+  ],
+  "contactTitle": "Is impregneren zinvol voor uw gevel?",
+  "contactText": "Beschrijf het materiaal en de vochtverschijnselen die u ziet. Foto’s van gevel, voegen en aansluitingen geven nuttige context.",
+  "contactLabel": "Bespreek uw gevelbescherming"
+}

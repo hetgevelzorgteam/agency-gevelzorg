@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="624"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10293a"/><stop offset="1" stop-color="#2f6d8f"/></linearGradient>
+<pattern id="p" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1640" height="624" fill="url(#g)"/><rect width="1640" height="624" fill="url(#p)"/>
+<circle cx="1443.2" cy="74.88" r="280.8" fill="#fff" fill-opacity=".05"/>
+<g transform="translate(1180 120) scale(15.833333333333334)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5h18v2.5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M6 12.5V6.2a2.2 2.2 0 0 1 4.2-.9"/><path d="M7.5 20l-1 1.8M16.5 20l1 1.8"/><circle cx="13.5" cy="7" r=".8"/><circle cx="16" cy="9" r=".8"/></g>
+<text x="120" y="270" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="110" font-weight="800" fill="#fff">Badkamer<tspan font-weight="400" fill-opacity=".85"> Voordeel</tspan></text>
+<text x="120" y="360" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" fill="#fff" fill-opacity=".9">Uw badkamer vernieuwd, van afbraak tot oplevering</text>
+<rect x="120" y="420" width="554" height="72" rx="36" fill="#fff"/>
+<text x="150" y="468" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#10293a">badkamervoordeel.be</text></svg>

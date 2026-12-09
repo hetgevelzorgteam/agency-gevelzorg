@@ -1,0 +1,30 @@
+{
+ "id": "b35",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.1989115646258504,
+   "toon": "Nog geen website?\nUw klanten zoeken u online.",
+   "beeld": "gsm:kapper-gsm|gsm:bakker-gsm"
+  },
+  {
+   "van": 3.7489115646258506,
+   "tot": 5.331315192743764,
+   "toon": "Zo kan uw website\neruitzien.",
+   "beeld": "laptop:kapper-laptop|laptop:bakker-laptop"
+  },
+  {
+   "van": 5.881315192743765,
+   "tot": 9.177097505668936,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.727097505668935,
+   "tot": 11.230226757369614,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

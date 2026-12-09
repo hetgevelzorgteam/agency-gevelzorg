@@ -1,0 +1,30 @@
+{
+ "id": "b04",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.9897505668934237,
+   "toon": "Nagelstudio?\nLaat uw werk stralen.",
+   "beeld": "laptop:nagels-laptop|gsm:nagels-gsm"
+  },
+  {
+   "van": 3.5397505668934235,
+   "tot": 7.078707482993197,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:nagels-gsm|laptop:nagels-laptop"
+  },
+  {
+   "van": 7.628707482993197,
+   "tot": 10.80938775510204,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.359387755102041,
+   "tot": 12.87063492063492,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

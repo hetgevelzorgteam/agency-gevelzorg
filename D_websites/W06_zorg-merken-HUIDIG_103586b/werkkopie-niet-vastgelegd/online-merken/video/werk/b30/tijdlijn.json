@@ -1,0 +1,30 @@
+{
+ "id": "b30",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.4897959183673466,
+   "toon": "Uw domeinnaam en inhoud\nblijven van u.",
+   "beeld": "eigen"
+  },
+  {
+   "van": 3.0397959183673464,
+   "tot": 3.910045351473922,
+   "toon": "Zo hoort het.",
+   "beeld": "laptop:boekhouder-laptop|gsm:boekhouder-gsm"
+  },
+  {
+   "van": 4.460045351473923,
+   "tot": 7.807664399092971,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 8.357664399092972,
+   "tot": 9.720249433106577,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+// Read-only status for monitoring (e.g. Claude) without an owner session or the cron secret.
+// Public part: is the server up, can it reach its database, which version runs. No business data.
+// Detail part: only with a separate read-only bearer token (AGENCY_STATUS_TOKEN, >= 32 characters):
+// aggregated counts, costs and connection states. Never names, e-mail addresses, texts or secrets.
+// Nothing here writes business data, starts work or contacts a provider other than the database.
+import { timingSafeEqual } from "node:crypto";
+import { one, query } from "./db";
+import { classifyDatabaseError, currentOutage, noteDatabaseFailure } from "./db-health";
+import { getSettings } from "./store";
+import { integrations } from "./integrations";
+import { officeOverview } from "./overview";
+
+export type DatabaseState = "ok" | "quota" | "unavailable" | "error";
+export type PublicStatus = { service: "agency-de-lille"; checkedAt: string; version: string; environment: "production" | "preview" | "local"; database: DatabaseState; retryAfter: string | null; detail: "none" | "included" };
+
+const PING_CACHE_MS = 60_000;
+const cache = globalThis as unknown as { agencyStatusPing?: { at: number; state: DatabaseState; retryAfter: string | null } };
+
+export function statusTokenMatches(header: string | null, expected = process.env.AGENCY_STATUS_TOKEN): "none" | "valid" | "invalid" {
+  if (!header) return "none";
+  // A missing or short server token disables the detail tier entirely.
+  if (!expected || expected.length < 32) return "invalid";
+  const supplied = header.startsWith("Bearer ") ? header.slice(7) : "";
+  const a = Buffer.from(supplied), b = Buffer.from(expected);
+  return a.length === b.length && timingSafeEqual(a, b) ? "valid" : "invalid";
+}
+
+/** One cheap query at most once per minute per server process; a known outage is answered without contacting the database. */
+export async function databaseState(now = Date.now()): Promise<{ state: DatabaseState; retryAfter: string | null }> {
+  const outage = currentOutage(now);
+  if (outage) return { state: outage.kind === "quota" ? "quota" : "unavailable", retryAfter: outage.retryAfter };
+  const cached = cache.agencyStatusPing;
+  if (cached && now - cached.at < PING_CACHE_MS) return { state: cached.state, retryAfter: cached.retryAfter };
+  let result: { state: DatabaseState; retryAfter: string | null };
+  try { await one("SELECT 1 AS ok"); result = { state: "ok", retryAfter: null }; }
+  catch (error) {
+    const kind = classifyDatabaseError(error);
+    if (kind) { noteDatabaseFailure(error); const known = currentOutage(); result = { state: kind === "quota" ? "quota" : "unavailable", retryAfter: known?.retryAfter || null }; }
+    else result = { state: "error", retryAfter: null };
+  }
+  cache.agencyStatusPing = { at: now, ...result };
+  return result;
+}
+
+export function clearStatusCache() { cache.agencyStatusPing = undefined; }
+
+function environment(): PublicStatus["environment"] {
+  if (process.env.VERCEL_ENV === "production") return "production";
+  if (process.env.VERCEL) return "preview";
+  return "local";
+}
+
+export async function publicStatus(detail: PublicStatus["detail"] = "none"): Promise<PublicStatus> {
+  const db = await databaseState();
+  return { service: "agency-de-lille", checkedAt: new Date().toISOString(), version: (process.env.VERCEL_GIT_COMMIT_SHA || "lokaal").slice(0, 7), environment: environment(), database: db.state, retryAfter: db.retryAfter, detail };
+}
+
+/** Aggregates only. Deliberately leaves out lead names, mailbox addresses, task texts and error bodies. */
+export async function detailedStatus() {
+  const settings = await getSettings();
+  const o = await officeOverview(settings.paused);
+  const [connections, roots, today] = await Promise.all([
+    integrations(),
+    query<{ status: string; count: number }>("SELECT status,count(*)::int count FROM assignments WHERE parent_id IS NULL GROUP BY status"),
+    query<{ status: string; count: number }>("SELECT status,count(*)::int count FROM assignments WHERE parent_id IS NULL AND operational_day=$1 GROUP BY status", [o.today]),
+  ]);
+  const byStatus = (rows: { status: string; count: number }[]) => Object.fromEntries(rows.map(r => [r.status, r.count]));
+  const working = o.agents.filter(a => a.active > 0).length, blocked = o.agents.filter(a => a.blocked > 0).length;
+  return {
+    mode: o.mode,
+    recoveryCopyOf: o.recovery?.backupCreatedAt || null,
+    office: { paused: settings.paused, dailyWorkEnabled: o.office.enabled, communicationEnabled: o.office.communicationEnabled, b2bContinuous: o.office.b2bContinuous },
+    localWork: o.localWork ? { available: o.localWork.available, enabled: o.localWork.mode?.enabled === true, aiKeyPresent: o.localWork.aiKeyPresent, lastClock: o.localWork.heartbeat ? { at: o.localWork.heartbeat.at, status: o.localWork.heartbeat.status } : null } : null,
+    today: { day: o.today, tasksByStatus: byStatus(today) },
+    tasksByStatus: byStatus(roots),
+    employees: { total: o.agents.length, withActiveWork: working, withBlockedWork: blocked },
+    openIssues: o.issues.length,
+    lastSavedAt: o.lastSavedAt, lastServerCheckAt: o.lastServerCheckAt, nextRun: o.nextRun,
+    costs: { todayUsd: o.costs.todayMicroUsd / 1e6, monthUsd: o.costs.monthMicroUsd / 1e6, reservedUsd: o.costs.reservedMicroUsd / 1e6, dailyCapUsd: o.office.dailyAiLimitMicroUsd / 1e6, grant: o.costs.grant ? { usd: o.costs.grant.grantMicroUsd / 1e6, validUntil: o.costs.grant.validUntil, checkedAt: o.costs.grant.checkedAt } : null },
+    crm: { total: o.crm.total, qualified: o.crm.qualified, contactVerified: o.crm.contactVerified, byStatus: o.crm.byStatus },
+    inbox: { mailboxes: o.inbox.mailboxes.length, mailboxesConnected: o.inbox.mailboxes.filter(m => m.status === "connected").length, openCases: o.inbox.openCases, outbox: o.inbox.outbox, whatsapp: o.inbox.whatsapp },
+    connections: Object.fromEntries(connections.map(c => [c.id, c.status])),
+  };
+}

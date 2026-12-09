@@ -1,0 +1,36 @@
+{
+ "id": "tt10",
+ "duur": 17.369,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.1445351473922902,
+   "toon": "Van wie is uw website eigenlijk?",
+   "beeld": "haak"
+  },
+  {
+   "van": 2.69453514739229,
+   "tot": 5.487052154195011,
+   "toon": "Bij PunchSite blijven uw domeinnaam\nen uw inhoud van u.",
+   "beeld": "eigen"
+  },
+  {
+   "van": 6.0370521541950115,
+   "tot": 9.889297052154195,
+   "toon": "Websites vanaf €175 excl. btw.",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.439297052154195,
+   "tot": 12.440204081632654,
+   "toon": "Twee correctierondes inbegrepen.",
+   "beeld": "rondes"
+  },
+  {
+   "van": 12.990204081632655,
+   "tot": 15.16857142857143,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

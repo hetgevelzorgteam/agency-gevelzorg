@@ -1,0 +1,42 @@
+{
+ "id": "w03",
+ "duur": 19.477,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.4398185941043082,
+   "toon": "Aannemer of vakman?\nZo kan uw website eruitzien.",
+   "beeld": "laptop:steigerdirect-laptop"
+  },
+  {
+   "van": 3.9898185941043085,
+   "tot": 5.950090702947846,
+   "toon": "Strak, en vlot op elke gsm.",
+   "beeld": "gsm:ramen-en-deurenvoordeel-gsm"
+  },
+  {
+   "van": 6.500090702947846,
+   "tot": 9.023492063492064,
+   "toon": "U beschrijft uw zaak\nen stuurt foto's van uw werken.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 9.573492063492065,
+   "tot": 12.04387755102041,
+   "toon": "U betaalt online\nen krijgt daarna een voorbeeld.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 12.593877551020409,
+   "tot": 14.527528344671202,
+   "toon": "Twee correctierondes inbegrepen.",
+   "beeld": "correctie"
+  },
+  {
+   "van": 15.077528344671203,
+   "tot": 17.277210884353742,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

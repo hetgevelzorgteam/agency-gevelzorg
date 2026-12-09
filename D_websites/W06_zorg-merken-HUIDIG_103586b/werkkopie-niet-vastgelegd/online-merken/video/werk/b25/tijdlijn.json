@@ -1,0 +1,30 @@
+{
+ "id": "b25",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 4.154829931972789,
+   "toon": "Haast? Met spoed: eerste voorbeeld\nbinnen 1 werkdag, €39.",
+   "beeld": "laptop:aannemer-laptop|gsm:aannemer-gsm"
+  },
+  {
+   "van": 4.704829931972789,
+   "tot": 6.378117913832199,
+   "toon": "Gewoon aan te vinken\nbij het bestellen.",
+   "beeld": "formulier:bestelformulier-laptop"
+  },
+  {
+   "van": 6.9281179138321995,
+   "tot": 10.325804988662131,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 10.875804988662132,
+   "tot": 12.4440589569161,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

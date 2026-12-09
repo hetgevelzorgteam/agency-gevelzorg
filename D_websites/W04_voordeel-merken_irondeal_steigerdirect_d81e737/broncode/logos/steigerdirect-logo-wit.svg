@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="624" height="240" viewBox="0 0 624 240"><g transform="translate(20 20)"><path d="M100 8 L180 54 V146 L100 192 L20 146 V54Z" fill="#16181b"/>
+<path d="M62 150V56M138 150V56M62 82h76M62 124h76M62 124 L138 82" stroke="#f07a22" stroke-width="12" stroke-linecap="round"/>
+<path d="M50 152h100" stroke="#fff" stroke-width="10" stroke-linecap="round"/></g>
+<text x="250" y="118" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="86" font-weight="800" fill="#ffffff">Steiger</text>
+<text x="252" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="62" font-weight="500" fill="#f07a22">Direct</text></svg>

@@ -1,0 +1,48 @@
+{
+ "id": "w05",
+ "duur": 22.172,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.882312925170068,
+   "toon": "Kapsalon of schoonheidssalon?\nUw klanten kijken op hun gsm.",
+   "beeld": "sector:kapper"
+  },
+  {
+   "van": 4.432312925170068,
+   "tot": 6.502789115646259,
+   "toon": "Elke PunchSite werkt mooi op gsm.",
+   "beeld": "gsm:badkamervoordeel-gsm"
+  },
+  {
+   "van": 7.0527891156462585,
+   "tot": 9.31233560090703,
+   "toon": "U kiest uw stijl\nen stuurt uw foto's door.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 9.86233560090703,
+   "tot": 11.276802721088437,
+   "toon": "U betaalt veilig online.",
+   "beeld": "betalen"
+  },
+  {
+   "van": 11.826802721088436,
+   "tot": 14.989705215419502,
+   "toon": "U krijgt een voorbeeld.\nWat beter kan, passen we aan.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 15.539705215419502,
+   "tot": 17.326780045351477,
+   "toon": "Na uw akkoord gaat hij online.",
+   "beeld": "live:ramen-en-deurenvoordeel-laptop"
+  },
+  {
+   "van": 17.876780045351474,
+   "tot": 19.97219954648526,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

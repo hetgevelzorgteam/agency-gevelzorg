@@ -1,0 +1,63 @@
+{
+  "title": "Bestaande gevelconstructies verwijderen",
+  "eyebrow": "Voorbereiding op een nieuwe gevel",
+  "description": "Bestaande gevelbekleding of geveldelen verwijderen binnen een renovatie? GevelZorg bekijkt opbouw, bereikbaarheid en voorbereiding van de nieuwe gevel.",
+  "intro": "Ruimte maken voor een nieuwe gevel begint soms met het zorgvuldig wegnemen van bestaande bekleding of geveldelen. We bakenen het verwijderwerk, de vrijgekomen ondergrond en de aansluiting op de renovatie vooraf af.",
+  "sections": [
+    {
+      "heading": "De opdracht zorgvuldig afbakenen",
+      "text": "Bestaande bekleding, afwerklagen en andere gevelonderdelen kunnen de nieuwe renovatieopbouw in de weg zitten. We bekijken hun materiaal, bevestiging, hoogte en samenhang met ramen, dakranden en aangrenzende delen. Een omschrijving of foto alleen volstaat niet altijd."
+    },
+    {
+      "heading": "Eerst weten wat erachter zit",
+      "text": "Een bestaande bekleding kan onderliggende schade of onbekende materialen verbergen. Materiaalonderzoek en eventuele constructieve beoordeling gaan waar nodig vooraf aan het werk. Het voorstel bakent af welke onderdelen verwijderd worden en welke voorbereiding voor de nieuwe gevelopbouw nodig is."
+    },
+    {
+      "heading": "Bereikbaarheid en omgeving",
+      "text": "Werkruimte, afscherming, toegang en de afvoer van vrijgekomen materialen maken deel uit van de voorbereiding. Bij gedeelde of openbare ruimte moeten de noodzakelijke afspraken vooraf duidelijk zijn. Eventuele bijkomende bevindingen worden besproken voordat de omvang verandert."
+    },
+    {
+      "heading": "Aansluiten op de renovatie",
+      "text": "Na verwijdering wordt de vrijgekomen ondergrond opnieuw bekeken. Die kan herstel of voorbereiding vragen voor een nieuwe bekleding, coating of isolatieopbouw. Het voorstel onderscheidt verwijderwerk, ondergrondherstel en de latere afwerking."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is dit een algemene sloopdienst?",
+      "answer": "Deze dienst gaat over beoordeelde gevelconstructies binnen de renovatievraag. Andere of constructieve sloopwerken vallen niet automatisch binnen de opdracht."
+    },
+    {
+      "question": "Kunnen onbekende platen of oude isolatie zomaar verwijderd worden?",
+      "answer": "Nee. Materiaal en risico’s moeten voldoende bekend zijn voordat de juiste verwerking kan worden afgesproken."
+    }
+  ],
+  "related": [
+    "steenstrips-gevelisolatie",
+    "betonherstel",
+    "decaperen"
+  ],
+  "image": "/images/diensten/gevelconstructies-verwijderen/resultaat.webp",
+  "imageAlt": "Afgewerkte gevelzone aan een woning in Brugge",
+  "imageCaption": "Afgewerkte gevel in Brugge, architectuurbeeld. Dit beeld documenteert geen verwijderwerk.",
+  "imageLayout": "split",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "gallery": [
+    {
+      "image": "/images/diensten/gevelconstructies-verwijderen/hero.webp",
+      "alt": "Steigers voor een geopende gevelzone tijdens renovatie",
+      "caption": "Geopende gevelopbouw bij renovatie, referentiebeeld.",
+      "role": "uitvoering",
+      "position": "50% 52%",
+      "positionMobile": "50% 52%"
+    }
+  ],
+  "highlights": [
+    "Opbouw en materialen",
+    "Afgebakend verwijderwerk",
+    "Aansluiten op de renovatie"
+  ],
+  "contactTitle": "Wat wilt u aan uw gevel veranderen?",
+  "contactText": "Toon de bestaande bekleding en beschrijf de nieuwe uitstraling. Vermeld onbekende materialen of eerdere aanpassingen.",
+  "contactLabel": "Leg uw renovatievraag voor"
+}

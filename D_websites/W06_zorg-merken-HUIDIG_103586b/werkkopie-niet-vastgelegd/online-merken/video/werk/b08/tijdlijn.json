@@ -1,0 +1,30 @@
+{
+ "id": "b08",
+ "duur": 15.872,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.8271201814058955,
+   "toon": "Hotel of B&B?\nToon waar gasten slapen.",
+   "beeld": "laptop:hotel-laptop|gsm:hotel-gsm"
+  },
+  {
+   "van": 4.377120181405895,
+   "tot": 7.955895691609976,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:hotel-gsm|laptop:hotel-laptop"
+  },
+  {
+   "van": 8.505895691609977,
+   "tot": 11.70875283446712,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 12.25875283446712,
+   "tot": 13.671723356009071,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

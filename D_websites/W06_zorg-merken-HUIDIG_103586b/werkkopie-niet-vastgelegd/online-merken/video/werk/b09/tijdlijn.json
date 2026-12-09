@@ -1,0 +1,30 @@
+{
+ "id": "b09",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.013514739229025,
+   "toon": "Keukens of interieur?\nMooie beelden verkopen.",
+   "beeld": "laptop:keukensvoordeel-laptop|gsm:keukensvoordeel-gsm"
+  },
+  {
+   "van": 3.563514739229025,
+   "tot": 7.325691609977325,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:keukensvoordeel-gsm|laptop:keukensvoordeel-laptop"
+  },
+  {
+   "van": 7.875691609977324,
+   "tot": 11.166485260770976,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.716485260770975,
+   "tot": 13.038979591836735,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "item": "Kledingtassen (3)",
+    "reference": "RENSARE",
+    "benchmarkCents": 499,
+    "source": "reis",
+    "check": "Meet naden en binnenmaten",
+    "shortlist": true
+  },
+  {
+    "item": "Schoenenzak",
+    "reference": "PÄRKLA",
+    "benchmarkCents": 50,
+    "source": "reis",
+    "check": "Controleer prijs per stuk en minimumafname",
+    "shortlist": true
+  },
+  {
+    "item": "Paraplu",
+    "reference": "KNALLA",
+    "benchmarkCents": 499,
+    "source": "reis",
+    "check": "Meet windbestendigheid en breukrisico",
+    "shortlist": false
+  },
+  {
+    "item": "Accessoiretasje",
+    "reference": "ROMELSÖN",
+    "benchmarkCents": 100,
+    "source": "reis",
+    "check": "Controleer rits en materiaal",
+    "shortlist": true
+  },
+  {
+    "item": "Laptophoes 14 inch",
+    "reference": "ROMELSÖN",
+    "benchmarkCents": 399,
+    "source": "reis",
+    "check": "Controleer pasvorm en valbescherming",
+    "shortlist": false
+  },
+  {
+    "item": "Waterdichte tas 6 l",
+    "reference": "SPJUTSÖ",
+    "benchmarkCents": 499,
+    "source": "reis",
+    "check": "Verifieer waterdichtheidsclaim",
+    "shortlist": true
+  },
+  {
+    "item": "Waterdichte tas 2,5 l",
+    "reference": "RENSARE",
+    "benchmarkCents": 300,
+    "source": "reis",
+    "check": "Test sluiting en inhoud",
+    "shortlist": true
+  },
+  {
+    "item": "Etui",
+    "reference": "ROMELSÖN",
+    "benchmarkCents": 200,
+    "source": "reis",
+    "check": "Controleer kleurvastheid",
+    "shortlist": false
+  },
+  {
+    "item": "Regenponcho",
+    "reference": "SPJUTSÖ",
+    "benchmarkCents": 799,
+    "source": "reis",
+    "check": "Verifieer maatvoering en waterkolom",
+    "shortlist": false
+  },
+  {
+    "item": "Vouwparaplu zwart",
+    "reference": "KNALLA",
+    "benchmarkCents": 499,
+    "source": "reis",
+    "check": "Test scharnier",
+    "shortlist": false
+  },
+  {
+    "item": "Vouwparaplu met print",
+    "reference": "SPJUTSÖ",
+    "benchmarkCents": 499,
+    "source": "reis",
+    "check": "Controleer dessinrechten",
+    "shortlist": false
+  },
+  {
+    "item": "Monitorstandaard met lade",
+    "reference": "ELLOVEN",
+    "benchmarkCents": 1999,
+    "source": "bureau",
+    "check": "Verifieer draaglast en verzendvolume",
+    "shortlist": false
+  },
+  {
+    "item": "Brievenbakken (2)",
+    "reference": "DRÖNJÖNS",
+    "benchmarkCents": 999,
+    "source": "bureau",
+    "check": "Controleer coating en beschadiging",
+    "shortlist": false
+  },
+  {
+    "item": "Brievenbak metaal",
+    "reference": "HARVMATTA",
+    "benchmarkCents": 2499,
+    "source": "bureau",
+    "check": "Vergelijk stapelbaarheid",
+    "shortlist": false
+  },
+  {
+    "item": "Monitorplank berken",
+    "reference": "VATTENKAR",
+    "benchmarkCents": 2499,
+    "source": "bureau",
+    "check": "Test stabiliteit",
+    "shortlist": false
+  },
+  {
+    "item": "Miniladekast",
+    "reference": "MOPPE",
+    "benchmarkCents": 2499,
+    "source": "bureau",
+    "check": "Verifieer splinters en transportschade",
+    "shortlist": false
+  },
+  {
+    "item": "Bureauscherm met vakken",
+    "reference": "ÖVNING",
+    "benchmarkCents": 1299,
+    "source": "bureau",
+    "check": "Controleer bevestiging en afmetingen",
+    "shortlist": false
+  },
+  {
+    "item": "Transparante onderlegger",
+    "reference": "PLÖJA",
+    "benchmarkCents": 499,
+    "source": "bureau",
+    "check": "Test vlakligging",
+    "shortlist": false
+  },
+  {
+    "item": "Bureauplank",
+    "reference": "VATTENKAR",
+    "benchmarkCents": 1799,
+    "source": "bureau",
+    "check": "Controleer klem en werkbladdikte",
+    "shortlist": false
+  },
+  {
+    "item": "Pennenkoker",
+    "reference": "DRÖNJÖNS",
+    "benchmarkCents": 200,
+    "source": "bureau",
+    "check": "Bereken minimale mandwaarde",
+    "shortlist": false
+  },
+  {
+    "item": "Lade-inzet",
+    "reference": "ALEX",
+    "benchmarkCents": 699,
+    "source": "bureau",
+    "check": "Controleer pasvorm",
+    "shortlist": false
+  },
+  {
+    "item": "Zwarte onderlegger",
+    "reference": "SKRUTT",
+    "benchmarkCents": 499,
+    "source": "bureau",
+    "check": "Test verkleuring",
+    "shortlist": false
+  },
+  {
+    "item": "Vaste monitorstandaard",
+    "reference": "SIGFINN",
+    "benchmarkCents": 1999,
+    "source": "bureau",
+    "check": "Verifieer hoogte en draaglast",
+    "shortlist": false
+  },
+  {
+    "item": "Bureaulegger",
+    "reference": "RISSLA",
+    "benchmarkCents": 2999,
+    "source": "bureau",
+    "check": "Controleer materiaal en vlekbestendigheid",
+    "shortlist": false
+  },
+  {
+    "item": "Kurken bureaulegger",
+    "reference": "SUSIG",
+    "benchmarkCents": 699,
+    "source": "bureau",
+    "check": "Test vochtbestendigheid",
+    "shortlist": false
+  }
+]

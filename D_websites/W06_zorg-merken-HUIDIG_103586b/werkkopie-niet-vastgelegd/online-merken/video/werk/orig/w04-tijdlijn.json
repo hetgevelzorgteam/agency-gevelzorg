@@ -1,0 +1,42 @@
+{
+ "id": "w04",
+ "duur": 24.197,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.9597732426303853,
+   "toon": "Ook voor grotere zaken:\nzakelijk en sterk.",
+   "beeld": "laptop:irondeal-laptop"
+  },
+  {
+   "van": 4.509773242630385,
+   "tot": 10.496621315192744,
+   "toon": "Ultra: tot 35 pagina's,\n€299 excl. btw.",
+   "beeld": "laptop:binnendeurenvoordeel-laptop"
+  },
+  {
+   "van": 11.046621315192743,
+   "tot": 14.690294784580498,
+   "toon": "3D animatie inbegrepen,\nbewegende film als extra.",
+   "beeld": "film:punchsite-film"
+  },
+  {
+   "van": 15.240294784580499,
+   "tot": 16.758163265306123,
+   "toon": "U bestelt en betaalt online.",
+   "beeld": "formulier:bestelformulier-laptop"
+  },
+  {
+   "van": 17.30816326530612,
+   "tot": 20.248027210884352,
+   "toon": "Daarna uw voorbeeld,\nmet twee correctierondes.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 20.798027210884353,
+   "tot": 21.99721088435374,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "tt01",
+ "duur": 16.044,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 1.5338775510204081,
+   "toon": "Geen tijd voor een website?",
+   "beeld": "haak"
+  },
+  {
+   "van": 2.083877551020408,
+   "tot": 3.4335827664399092,
+   "toon": "Dan maken wij hem voor u.",
+   "beeld": "bouw"
+  },
+  {
+   "van": 3.983582766439909,
+   "tot": 6.09156462585034,
+   "toon": "U kiest een pakket\nen beschrijft uw zaak.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 6.64156462585034,
+   "tot": 9.223242630385489,
+   "toon": "Wij bouwen een testversie.\nU keurt goed.",
+   "beeld": "keur"
+  },
+  {
+   "van": 9.773242630385488,
+   "tot": 11.228072562358276,
+   "toon": "En uw website gaat online.",
+   "beeld": "online"
+  },
+  {
+   "van": 11.778072562358277,
+   "tot": 13.844013605442177,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

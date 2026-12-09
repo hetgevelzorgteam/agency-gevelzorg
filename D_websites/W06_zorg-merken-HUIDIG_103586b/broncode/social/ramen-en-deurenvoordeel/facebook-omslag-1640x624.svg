@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="624"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#062c31"/><stop offset="1" stop-color="#0f6f7c"/></linearGradient>
+<pattern id="p" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1640" height="624" fill="url(#g)"/><rect width="1640" height="624" fill="url(#p)"/>
+<circle cx="1443.2" cy="74.88" r="280.8" fill="#fff" fill-opacity=".05"/>
+<g transform="translate(1180 120) scale(15.833333333333334)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.4"/><path d="M12 3v18M4 12h16"/><path d="M14.5 13.5v2.5"/><path d="M6.5 5.5l3 3"/></g>
+<text x="120" y="270" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="110" font-weight="800" fill="#fff">Ramen &amp; Deuren<tspan font-weight="400" fill-opacity=".85"> Voordeel</tspan></text>
+<text x="120" y="360" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" fill="#fff" fill-opacity=".9">Ramen en deuren rechtstreeks uit de fabriek</text>
+<rect x="120" y="420" width="736" height="72" rx="36" fill="#fff"/>
+<text x="150" y="468" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#062c31">ramen-en-deurenvoordeel.be</text></svg>

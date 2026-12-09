@@ -1,0 +1,14 @@
+[
+  {
+    "Name": "node.exe",
+    "Source": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  },
+  {
+    "Name": "pnpm.cmd",
+    "Source": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\bin\\fallback\\pnpm.cmd"
+  },
+  {
+    "Name": "git.exe",
+    "Source": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1116-1210-0_26.1116.1210.0_x64__3k8sg7r9htsxt\\dependencies\\native\\git\\cmd\\git.exe"
+  }
+]

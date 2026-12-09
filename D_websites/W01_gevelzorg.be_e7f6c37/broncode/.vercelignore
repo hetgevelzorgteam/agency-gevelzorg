@@ -1,0 +1,15 @@
+.git
+.env*
+!.env.example
+node_modules
+.next
+artifacts
+foto-manager
+scripts/setup-keystatic-github.mjs
+tests/setup-keystatic-github.test.mjs
+docs/CMS-INRICHTING.md
+coverage
+test-results
+playwright-report
+*.log
+*.tsbuildinfo

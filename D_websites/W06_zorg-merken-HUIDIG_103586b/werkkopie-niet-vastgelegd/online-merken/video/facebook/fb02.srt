@@ -1,0 +1,26 @@
+1
+00:00:00,300 --> 00:00:03,390
+Een website met een vaste prijs
+die u vooraf kent.
+
+2
+00:00:03,440 --> 00:00:07,843
+Basic: 4 pagina's met teksten, €175
+
+3
+00:00:07,893 --> 00:00:12,346
+Professional: 7 tot 12 pagina's, €219
+
+4
+00:00:12,396 --> 00:00:18,443
+Ultra: tot 35 pagina's
+met 3D animatie, €299
+
+5
+00:00:18,493 --> 00:00:23,640
+Alle prijzen excl. btw.
+Twee correctierondes inbegrepen.
+
+6
+00:00:23,690 --> 00:00:27,009
+punchsite.be

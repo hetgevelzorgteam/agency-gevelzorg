@@ -1,0 +1,30 @@
+{
+ "id": "b11",
+ "duur": 15.725,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.33891156462585,
+   "toon": "Ramen en deuren?\nEen sterke site voor uw vak.",
+   "beeld": "laptop:ramen-en-deurenvoordeel-laptop|gsm:ramen-en-deurenvoordeel-gsm"
+  },
+  {
+   "van": 3.8889115646258503,
+   "tot": 7.620839002267574,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:ramen-en-deurenvoordeel-gsm|laptop:ramen-en-deurenvoordeel-laptop"
+  },
+  {
+   "van": 8.170839002267574,
+   "tot": 11.38077097505669,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.930770975056689,
+   "tot": 13.52482993197279,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

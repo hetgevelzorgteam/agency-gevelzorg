@@ -1,0 +1,30 @@
+{
+ "id": "b07",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.9859410430839,
+   "toon": "Bakker of winkel?\nToon uw assortiment.",
+   "beeld": "laptop:bakker-laptop|gsm:bakker-gsm"
+  },
+  {
+   "van": 3.5359410430839002,
+   "tot": 7.110045351473923,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:bakker-gsm|laptop:bakker-laptop"
+  },
+  {
+   "van": 7.660045351473923,
+   "tot": 10.906303854875283,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.456303854875284,
+   "tot": 12.957981859410431,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

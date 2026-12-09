@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="240" viewBox="0 0 520 240"><g transform="translate(20 20)"><rect width="200" height="200" rx="44" fill="#17121f"/>
+<path d="M100 22 L116 58 L156 44 L142 82 L180 100 L142 118 L156 156 L116 142 L100 178 L84 142 L44 156 L58 118 L20 100 L58 82 L44 44 L84 58Z" fill="#ff3d7f"/>
+<path d="M82 140V62h28a22 22 0 0 1 0 44H82" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="250" y="118" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="86" font-weight="800" fill="#ffffff">Punch</text>
+<text x="252" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="62" font-weight="500" fill="#ff3d7f">Site</text></svg>

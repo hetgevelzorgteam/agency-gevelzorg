@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "elastisch-voegwerk",
+    "status": "specifiek eigen beeld of geverifieerd referentiebeeld",
+    "missing": "Een aanvullende detailfoto van een versleten elastische gevelvoeg."
+  },
+  {
+    "slug": "uitslijpen-hervoegen",
+    "status": "specifiek eigen beeld of geverifieerd referentiebeeld",
+    "missing": "Een eigen foto van het uitslijpen of aanbrengen van voegmortel."
+  },
+  {
+    "slug": "betonherstel",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Een herstelde balkonrand en een foto van betonreparatie in uitvoering."
+  },
+  {
+    "slug": "erker-renovatie-restauratie",
+    "status": "specifiek eigen beeld of geverifieerd referentiebeeld",
+    "missing": "Een eigen erkerrestauratie in uitvoering en een bevestigd resultaat."
+  },
+  {
+    "slug": "decaperen",
+    "status": "specifiek eigen beeld of geverifieerd referentiebeeld",
+    "missing": "Een hoogwaardige detailfoto met een zichtbaar gedeeltelijk verwijderde verflaag."
+  },
+  {
+    "slug": "gevelconstructies-verwijderen",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Een eigen gecontroleerde verwijdering van gevelbekleding met zichtbare oude opbouw."
+  },
+  {
+    "slug": "gevelreiniging-impregnatie",
+    "status": "specifiek eigen beeld of geverifieerd referentiebeeld",
+    "missing": "Een eigen reinigingsfoto in uitvoering en een vergelijkbaar beeld vóór en na hetzelfde project."
+  },
+  {
+    "slug": "impregneren-hydrofoberen",
+    "status": "materiaalbeeld, aanvullende techniekfoto nodig",
+    "missing": "Een bevestigde foto van vloeibare of gelvormige gevelimpregnering op een geschikte ondergrond."
+  },
+  {
+    "slug": "minerale-wassing",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Een geverifieerde natte straalbehandeling van een minerale gevel."
+  },
+  {
+    "slug": "zandstralen-luchtgommen",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Een geverifieerde luchtgomtoepassing op een geveldetail, aanvullend op het toestelbeeld."
+  },
+  {
+    "slug": "stoomreiniging",
+    "status": "architectuurbeeld, werkelijke stoomtechniek nog aan te vullen",
+    "missing": "Een bevestigde stoomreiniging of thermische reiniging met duidelijk herkenbaar gevelwerk."
+  },
+  {
+    "slug": "chemische-gevelreiniging",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Een geverifieerde, zorgvuldige toepassing van een gevelreinigingsmiddel met bescherming van de omgeving."
+  },
+  {
+    "slug": "kalei",
+    "status": "specifiek eigen beeld of geverifieerd referentiebeeld",
+    "missing": "Een eigen gekaleide woning, een blokborsteltoepassing en een gedetailleerde minerale borstelstructuur."
+  },
+  {
+    "slug": "gevelcoatings",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Een eigen afgewerkte coatinggevel en een bevestigde structuurcoating met een zichtbaar borstelpatroon."
+  },
+  {
+    "slug": "betoncoatings",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Mooi afgewerkte betonnen balkonelementen en het aanbrengen van een passend beschermingssysteem."
+  },
+  {
+    "slug": "steenstrips-gevelisolatie",
+    "status": "Vandersanden leveranciersreferentie en eigen principeillustratie",
+    "missing": "Schriftelijke leverancierslicentie vastleggen vóór lancering. Een eigen goedgekeurde E Board realisatie en raamdetail blijven welkom."
+  },
+  {
+    "slug": "dak-oprit-terrasreiniging",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Afzonderlijke, geverifieerde opritreiniging en terrasreiniging. Geen willekeurige gevelbeelden gebruiken."
+  },
+  {
+    "slug": "industriele-reiniging",
+    "status": "afgewerkte architectuur als context, aanvullende techniekbewijzen nodig",
+    "missing": "Een eigen Belgische bedrijfshal, industrieel dak of bedrijfsterrein tijdens reiniging."
+  }
+]

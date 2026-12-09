@@ -1,0 +1,72 @@
+{
+  "title": "Industriële reiniging van gebouwen en terreinen",
+  "eyebrow": "06 / Afgestemd op uw werking",
+  "description": "Industriële gevels, daken of bedrijfsterreinen laten reinigen? GevelZorg bakent de werkzones, materialen, planning en technisch geschikte toepassingen af.",
+  "intro": "Een verzorgd bedrijfsgebouw en een nette buitenruimte ondersteunen de uitstraling van uw onderneming. We stemmen de reiniging af op gevels, daken, terreinen en geschikte installaties, met aandacht voor uw dagelijkse activiteiten.",
+  "sections": [
+    {
+      "heading": "Bedrijfsgevels, daken en terreinen",
+      "text": "GevelZorg reinigt industriële gevels en daken, bedrijfsterreinen en geschikte industriële installaties. We leggen vooraf vast welke oppervlakken en onderdelen behandeld worden. Bekleding, vervuiling, afwatering en technische aansluitingen bepalen de methode en de bescherming van de omgeving."
+    },
+    {
+      "heading": "Geschikte industriële installaties",
+      "text": "De reiniging van een installatie vraagt een afzonderlijke beoordeling van materiaal, vervuiling en gevoeligheid voor water of reinigingsmiddelen. We stemmen af welke delen geschikt zijn, hoe de installatie veilig toegankelijk wordt en welke handelingen door de opdrachtgever of een specialist nodig zijn. Gevaarlijke stoffen en specialistische procesreiniging vragen eerst een passende beoordeling."
+    },
+    {
+      "heading": "Uw bedrijf blijft het uitgangspunt",
+      "text": "Leveringen, personeel, klantenroutes en parkeerplaatsen beïnvloeden de werkindeling. We spreken af welke zones vrijgemaakt moeten worden en wanneer een werkzone tijdelijk onbereikbaar kan zijn. Een gefaseerde uitvoering kan in bepaalde situaties helpen."
+    },
+    {
+      "heading": "Materiaal en omgeving beschermen",
+      "text": "Gevelpanelen, voegen, glas, ventilatieopeningen en technische aansluitingen vragen elk aandacht. We bepalen de methode op basis van de toestand van het oppervlak. Afvoer of opvang van reinigingswater wordt vooraf besproken waar dat nodig is."
+    },
+    {
+      "heading": "Werkvoorbereiding en werfcontrole",
+      "text": "Tijdens een plaatsbezoek bekijken we bereikbaarheid, hoogte en obstakels. We leggen de scope en praktische afspraken vast, voeren de afgesproken behandeling uit en controleren de behandelde zones. Wijzigende omstandigheden bespreken we tijdens het werk."
+    },
+    {
+      "heading": "Een vergelijkbare offerte",
+      "text": "Een duidelijk omschreven oppervlak, vervuilingsgraad, toegang en toegestane werkmomenten maken de offerte bruikbaar. Vermeld specifieke toegangsprocedures of sitevoorwaarden meteen bij de aanvraag."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kan mijn industriële installatie gereinigd worden?",
+      "answer": "Dat bekijken we per installatie. Vermeld het type, de materialen, de vervuiling en de voorwaarden op uw site. Alleen technisch geschikte onderdelen worden opgenomen in een afgebakende werkbeschrijving."
+    },
+    {
+      "question": "Kan de reiniging buiten de gewone werktijden?",
+      "answer": "Vermeld de gewenste werkvensters bij uw aanvraag. We bekijken de haalbaarheid en eventuele gevolgen voor planning en prijs."
+    },
+    {
+      "question": "Wat bij onbekende of gevaarlijke vervuiling?",
+      "answer": "Die moet eerst geïdentificeerd en passend beoordeeld worden. We starten geen gewone reiniging alsof elk residu dezelfde aanpak toelaat."
+    }
+  ],
+  "related": [
+    "gevelreiniging-impregnatie",
+    "dak-oprit-terrasreiniging"
+  ],
+  "image": "/images/diensten/industriele-reiniging/resultaat.webp",
+  "imageAlt": "Verzorgde moderne gebouwschil met lichte gevelbekleding",
+  "imageCaption": "Moderne gevelbekleding als materiaalvoorbeeld. Geen gedocumenteerd industrieel reinigingsproject.",
+  "imageLayout": "portrait",
+  "imagePosition": "50% 85%",
+  "imagePositionMobile": "50% 85%",
+  "gallery": [
+    {
+      "image": "/images/diensten/industriele-reiniging/hero.webp",
+      "alt": "Professionele reiniging van metalen gevelbekleding met een hoogtewerker",
+      "caption": "Reiniging van metalen gevelbekleding, referentiebeeld. Geen GevelZorg project.",
+      "role": "detail"
+    }
+  ],
+  "highlights": [
+    "Bedrijfsgevels en daken",
+    "Terreinen en geschikte installaties",
+    "Werkzones en planning"
+  ],
+  "contactTitle": "Een reiniging plannen voor uw bedrijf?",
+  "contactText": "Bezorg informatie over de oppervlakken, toegang en gewenste werkvensters. Vermeld ook eventuele sitevoorwaarden.",
+  "contactLabel": "Leg uw bedrijfsproject voor"
+}

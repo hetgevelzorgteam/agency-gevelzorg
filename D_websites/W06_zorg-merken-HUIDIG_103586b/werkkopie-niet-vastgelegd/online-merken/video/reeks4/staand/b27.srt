@@ -1,0 +1,17 @@
+1
+00:00:00,300 --> 00:00:03,285
+Vaste prijs,
+vooraf gekend.
+
+2
+00:00:03,335 --> 00:00:06,575
+U ziet alles
+bij het bestellen.
+
+3
+00:00:06,625 --> 00:00:10,285
+Vanaf €175 excl. btw
+
+4
+00:00:10,335 --> 00:00:15,400
+Bestel op punchsite.be

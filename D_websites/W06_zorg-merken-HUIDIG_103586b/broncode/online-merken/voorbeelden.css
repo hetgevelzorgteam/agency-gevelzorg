@@ -1,0 +1,20 @@
+/* Galerij met voorbeeldsites op punchsite.be/voorbeelden en op de sectorpagina's. */
+.vb-filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.vb-filter button{font:inherit;font-size:.92rem;padding:8px 16px;border-radius:999px;border:1.5px solid var(--lijn);background:#fff;color:var(--tekst);cursor:pointer}
+.vb-filter button[aria-pressed="true"]{background:var(--donker);color:#fff;border-color:var(--donker)}
+.vb-galerij{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:22px}
+.vb-kaart{display:block;text-decoration:none;color:inherit;border-radius:18px;background:#fff;border:1px solid var(--lijn);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.vb-kaart:hover,.vb-kaart:focus-visible{transform:translateY(-5px);box-shadow:0 24px 50px -28px rgba(18,16,43,.55)}
+.vb-kaart[hidden]{display:none}
+.vb-scherm{display:block;background:#ecebf3}
+.vb-balk{display:flex;gap:5px;padding:8px 10px}.vb-balk i{width:8px;height:8px;border-radius:50%;background:#c9c6d8}
+.vb-venster{display:block;position:relative;aspect-ratio:16/10;overflow:hidden;background:#fff}
+.vb-venster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.vb-venster iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--schaal,.27));pointer-events:none;opacity:0;transition:opacity .4s}
+.vb-venster iframe.klaar{opacity:1}
+.vb-info{display:grid;gap:2px;padding:14px 16px}.vb-info strong{font-family:var(--kop);font-size:1.08rem}.vb-info span{font-size:.88rem;opacity:.7}
+.vb-meer{text-align:center;margin-top:26px}
+.vb-scherm{position:relative}
+.vb-label{position:absolute;right:10px;bottom:10px;background:#12102b;color:#fff;font-size:.74rem;font-weight:700;padding:5px 10px;border-radius:999px;box-shadow:0 6px 16px -6px rgba(18,16,43,.6)}
+.vb-label::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff4f6d;margin-right:6px;vertical-align:1px;animation:vb-knipper 1.6s ease-in-out infinite}
+@keyframes vb-knipper{50%{opacity:.3}}

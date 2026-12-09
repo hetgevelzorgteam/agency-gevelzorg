@@ -1,0 +1,76 @@
+/* De "knal"-laag. Alleen transform, translate, scale en opacity bewegen, zodat het vlot blijft op een gsm. */
+
+/* opening: bliksem slaat in, drie woorden, dan schuift het beeld open */
+.k-intro{position:absolute;inset:0;z-index:20;display:grid;place-content:center;justify-items:center;gap:18px;cursor:pointer;overflow:hidden;animation:k-weg .01s 2.55s forwards}
+@keyframes k-weg{to{visibility:hidden}}
+.k-intro i{position:absolute;top:-10%;bottom:-10%;width:62%;background:#12102b;animation:k-open-l .45s 2.1s cubic-bezier(.7,0,.2,1) forwards}
+.k-intro i:first-child{left:-6%;transform:skewX(-9deg)}
+.k-intro i+i{right:-6%;transform:skewX(-9deg);animation-name:k-open-r}
+@keyframes k-open-l{to{translate:-130% 0}}
+@keyframes k-open-r{to{translate:130% 0}}
+.k-intro svg{position:relative;width:min(190px,34vw);fill:var(--accent);filter:drop-shadow(0 0 40px rgba(255,79,109,.9));animation:k-bliksem .45s cubic-bezier(.2,1.8,.35,1) both,k-uit .25s 2.05s forwards}
+@keyframes k-bliksem{from{opacity:0;scale:4;rotate:-35deg}to{opacity:1;scale:1;rotate:0deg}}
+.k-intro p{position:relative;margin:0;display:flex;gap:.35em;flex-wrap:wrap;justify-content:center;font:800 clamp(2.4rem,8vw,6.2rem)/1 var(--kop);animation:k-uit .25s 2.05s forwards}
+.k-intro b{animation:k-stamp .35s cubic-bezier(.2,1.7,.35,1) both}
+.k-intro b:nth-child(1){animation-delay:.32s}.k-intro b:nth-child(2){animation-delay:.6s}.k-intro b:nth-child(3){animation-delay:.88s;color:var(--accent)}
+@keyframes k-stamp{from{opacity:0;scale:2.6;translate:0 -30px}to{opacity:1;scale:1;translate:0 0}}
+@keyframes k-uit{to{opacity:0;scale:1.35}}
+
+/* kop en knoppen */
+.knal .film-tekst h1 span{display:inline-block;animation:k-slam .55s calc(2.2s + var(--i) * .09s) cubic-bezier(.2,1.6,.35,1) both}
+.knal .film-tekst h1 span:nth-child(4){color:var(--accent)}
+@keyframes k-slam{from{opacity:0;translate:0 46px;scale:1.9;rotate:-8deg}to{opacity:1;translate:0 0;scale:1;rotate:0deg}}
+.knal .film-tekst .lead,.knal .film-tekst .ctas{animation:k-op .6s 2.8s cubic-bezier(.2,1.2,.35,1) both}
+@keyframes k-op{from{opacity:0;translate:-50px 0}to{opacity:1;translate:0 0}}
+.k-wissel{display:inline-grid;vertical-align:bottom}
+.k-wissel>span{grid-area:1/1;opacity:0;animation:k-wissel 10.5s infinite}
+.k-wissel>span:nth-child(2){animation-delay:3.5s}.k-wissel>span:nth-child(3){animation-delay:7s}
+@keyframes k-wissel{0%{opacity:0;translate:0 14px}5%,30%{opacity:1;translate:0 0}35%,100%{opacity:0;translate:0 -14px}}
+.knal .film-tekst .button:not(.tweede){animation:k-puls 1.8s 3.8s infinite}
+@keyframes k-puls{0%{box-shadow:0 0 0 0 rgba(255,79,109,.7)}70%,100%{box-shadow:0 0 0 18px rgba(255,79,109,0)}}
+
+/* film: scènes schieten binnen, schok, lichtstreep en een groot woord erachter */
+.knal .film-podium{z-index:1;transition:translate .25s ease-out}
+.knal .scene{transform:translateX(260px) scale(1.3) rotate(4deg);transition:opacity .2s,transform .5s cubic-bezier(.15,1.4,.35,1),visibility .2s}
+.knal .scene.aan{transform:none}
+.knal .film-doek.klap{animation:k-klap .38s}
+@keyframes k-klap{20%{translate:-9px 5px}40%{translate:8px -5px}60%{translate:-5px -2px}80%{translate:3px 2px}}
+.k-vonken{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.k-veeg{position:absolute;z-index:2;top:-20%;bottom:-20%;left:0;width:30%;opacity:0;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,79,109,.85),rgba(255,214,107,.75),transparent);transform:skewX(-18deg)}
+.k-veeg.aan{animation:k-veeg .5s cubic-bezier(.5,0,.3,1)}
+@keyframes k-veeg{0%{opacity:0;translate:-140% 0}35%{opacity:.8}100%{opacity:0;translate:380% 0}}
+.k-woord{position:absolute;right:-1%;bottom:-.08em;white-space:nowrap;font:800 clamp(64px,15vw,230px)/1 var(--kop);text-transform:uppercase;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.2);pointer-events:none;transition:translate .35s ease-out}
+.k-woord.aan{animation:k-woord 6.2s cubic-bezier(.1,.8,.3,1) both}
+@keyframes k-woord{from{opacity:0;transform:translateX(70%) skewX(-24deg)}9%{opacity:1;transform:translateX(4%) skewX(0deg)}to{opacity:1;transform:translateX(-8%)}}
+.knal .film-balk li i{box-shadow:0 0 12px var(--accent)}
+
+/* lopende band onder de film */
+.k-bandvak{position:relative;z-index:5;overflow:hidden;padding:22px 0;margin:-28px 0 -14px} /* houdt de schuine band binnen de paginabreedte */
+.k-band{overflow:hidden;background:var(--accent);color:var(--op-accent);transform:rotate(-1.6deg) scale(1.03);padding:14px 0;box-shadow:0 16px 40px rgba(18,16,43,.25)}
+.k-band div{display:flex;width:max-content;animation:k-band 40s linear infinite}
+.k-band:hover div{animation-play-state:paused}
+.k-band span{white-space:nowrap;font:800 1.5rem var(--kop);text-transform:uppercase;padding-right:28px}
+.k-band span::after{content:"★";padding-left:28px;color:#fff}
+@keyframes k-band{to{transform:translateX(-50%)}}
+
+/* pakketkaarten en blokken */
+.knalt .pakket{overflow:visible}
+.knalt .pakket::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,214,107,.28),transparent 70%)}
+.knalt .pakket.k-kantel{transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-12px) scale(1.02);transition:transform .12s,box-shadow .35s;box-shadow:0 36px 70px rgba(18,16,43,.3)}
+.knalt .pakket.k-kantel::after{opacity:1}
+.knalt .pakket.top{animation:k-gloed 1.9s ease-in-out infinite alternate}
+@keyframes k-gloed{from{box-shadow:0 0 0 0 rgba(255,79,109,.25)}to{box-shadow:0 0 44px 6px rgba(255,79,109,.55)}}
+.knalt .k-wacht{opacity:0;translate:0 70px;scale:.92}
+.knalt .k-wacht.k-in{opacity:1;translate:0 0;scale:1;transition:opacity .5s var(--wacht),translate .65s var(--wacht) cubic-bezier(.2,1.4,.35,1),scale .65s var(--wacht) cubic-bezier(.2,1.4,.35,1),transform .12s}
+
+@media (max-width:900px){
+  .k-intro{place-content:start center;padding-top:24vh} /* op de gsm is het blok hoger dan het scherm */
+  .k-woord{font-size:21vw}
+  .k-band span{font-size:1.15rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .k-intro{display:none}
+  .k-band div{animation:none}
+  .knal .film-tekst h1 span,.knal .film-tekst .lead,.knal .film-tekst .ctas,.knalt .pakket.top{animation:none!important}
+  .k-wissel>span{animation:none}.k-wissel>span:first-child{opacity:1}
+}

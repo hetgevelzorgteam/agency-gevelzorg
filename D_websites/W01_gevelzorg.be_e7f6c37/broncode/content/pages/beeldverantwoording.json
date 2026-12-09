@@ -1,0 +1,21 @@
+{
+  "title": "De fotografie op deze website",
+  "eyebrow": "Herkomst en gebruiksrechten",
+  "description": "Herkomst, makers en gebruiksrechten van eigen GevelZorg fotografie, gelicentieerde referentiebeelden en materiaalbeelden op deze website.",
+  "intro": "Eigen GevelZorg fotografie wordt onderscheiden van externe referentiefoto’s en materiaalbeelden. Bij ieder beeld zijn de herkomst, maker en gebruiksrechten vastgelegd.",
+  "sections": [
+    {
+      "heading": "Eigen fotografie",
+      "text": "De renovatiebeelden en gevelreinigingsbeelden zijn afkomstig uit de door de eigenaar bevestigde GevelZorg collecties. Er worden geen ongedocumenteerde werkzaamheden of projectlocaties aan toegevoegd."
+    },
+    {
+      "heading": "Referentiefoto’s en materiaalbeelden",
+      "text": "Gelicentieerde beelden van Wikimedia Commons en Unsplash verduidelijken architectuur, ondergronden en werkzaamheden. Deze beelden zijn geen GevelZorg realisaties. Een materiaalbeeld bewijst geen specifieke behandeling."
+    },
+    {
+      "heading": "Aanvullende beelden",
+      "text": "Voor stoomreiniging en Vandersanden E Board worden passende hoofdbeelden met bevestigde gebruiksrechten verzameld. Voor diverse specialisaties ontbreken nog aanvullende uitvoeringsfoto’s. Er wordt geen onjuiste techniek afgebeeld om deze plaatsen op te vullen."
+    }
+  ],
+  "faqs": []
+}

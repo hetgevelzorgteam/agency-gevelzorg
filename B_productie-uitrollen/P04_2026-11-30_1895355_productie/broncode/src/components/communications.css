@@ -1,0 +1,22 @@
+.communications .communications-policy{margin-bottom:24px}
+.communications-switches{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.communications-mailboxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.communications-list{display:flex;flex-direction:column;margin-top:20px}
+.communication-row{display:flex;justify-content:space-between;gap:20px;text-align:left;width:100%;padding:16px;border:0;border-bottom:1px solid var(--border,#e1e6eb);background:transparent;color:inherit;cursor:pointer}
+.communication-row>span:first-child{display:grid;gap:5px;min-width:0}
+.communication-row>span:last-child{font-size:12px;text-align:right;color:#536477;flex-shrink:0}
+.communication-row.selected{background:#edf4f3;border-radius:8px}
+.communication-row strong,.communication-row span,.communication-row small{overflow-wrap:anywhere}
+.communication-detail{border:1px solid #e1e6eb;border-radius:12px;padding:20px;margin-top:20px;min-width:0}
+.communication-detail pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14px;line-height:1.7;background:#f7f9fa;padding:18px;border-radius:8px;max-height:480px;overflow:auto}
+.communication-detail summary{cursor:pointer;font-weight:600}
+.communication-detail a{overflow-wrap:anywhere}
+.communications .communication-confirm{display:flex;align-items:center;gap:10px}
+.communication-confirm input{width:auto}
+@media(max-width:650px){.communication-row{flex-direction:column;gap:8px}.communication-row>span:last-child{text-align:left}.communications-mailboxes{grid-template-columns:minmax(0,1fr)}}
+.communications{min-width:0}
+.communications .button{max-width:100%;white-space:normal;text-align:left}
+.communications .tabs{flex-wrap:wrap;max-width:100%}
+.communications .tabs button{max-width:100%;white-space:normal}
+.communications input,.communications textarea,.communications select{min-width:0;max-width:100%}
+.communications h3{overflow-wrap:anywhere}

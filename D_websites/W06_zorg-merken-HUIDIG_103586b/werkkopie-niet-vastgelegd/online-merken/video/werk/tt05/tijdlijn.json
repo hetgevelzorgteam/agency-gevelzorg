@@ -1,0 +1,36 @@
+{
+ "id": "tt05",
+ "duur": 15.76,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.6532426303854875,
+   "toon": "Restaurant of café,\nmaar nog geen website?",
+   "beeld": "sector:horeca"
+  },
+  {
+   "van": 3.2032426303854873,
+   "tot": 5.5890022675736954,
+   "toon": "Laat online zien wie u bent\nen wat u schenkt.",
+   "beeld": "sector:horeca"
+  },
+  {
+   "van": 6.139002267573696,
+   "tot": 8.230702947845804,
+   "toon": "Kies een pakket\nen vertel over uw zaak.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 8.780702947845805,
+   "tot": 10.80904761904762,
+   "toon": "Wij bouwen. U keurt goed.",
+   "beeld": "keur"
+  },
+  {
+   "van": 11.359047619047619,
+   "tot": 13.560136054421768,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

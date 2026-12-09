@@ -1,0 +1,30 @@
+{
+ "id": "b62",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.9473469387755102,
+   "toon": "Uw concurrent heeft\neen mooie website. U ook?",
+   "beeld": "laptop:aannemer-laptop|laptop:gevelzorg-laptop"
+  },
+  {
+   "van": 3.49734693877551,
+   "tot": 5.201156462585034,
+   "toon": "Zo kan uw website\neruitzien.",
+   "beeld": "gsm:aannemer-gsm|gsm:gevelzorg-gsm"
+  },
+  {
+   "van": 5.751156462585034,
+   "tot": 9.08639455782313,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.63639455782313,
+   "tot": 11.226689342403628,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

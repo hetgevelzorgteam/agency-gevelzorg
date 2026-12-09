@@ -1,0 +1,30 @@
+{
+ "id": "b01",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.6110204081632653,
+   "toon": "Aannemer?\nToon uw realisaties.",
+   "beeld": "laptop:aannemer-laptop|gsm:aannemer-gsm"
+  },
+  {
+   "van": 3.1610204081632656,
+   "tot": 6.962018140589569,
+   "toon": "Zo kan uw website eruitzien.\nStrak op laptop en gsm.",
+   "beeld": "gsm:aannemer-gsm|laptop:aannemer-laptop"
+  },
+  {
+   "van": 7.51201814058957,
+   "tot": 10.780136054421769,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.330136054421768,
+   "tot": 12.728095238095237,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

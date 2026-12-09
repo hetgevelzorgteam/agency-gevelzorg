@@ -1,0 +1,17 @@
+1
+00:00:00,300 --> 00:00:03,050
+BinnendeurenVoordeel,
+een eigen merk.
+
+2
+00:00:03,100 --> 00:00:05,755
+Zo'n website
+ook voor uw zaak?
+
+3
+00:00:05,805 --> 00:00:09,712
+Vanaf €175 excl. btw
+
+4
+00:00:09,762 --> 00:00:15,400
+Bestel op punchsite.be

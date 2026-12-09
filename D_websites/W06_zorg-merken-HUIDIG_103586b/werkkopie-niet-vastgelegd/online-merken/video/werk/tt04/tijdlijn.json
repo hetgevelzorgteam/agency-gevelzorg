@@ -1,0 +1,36 @@
+{
+ "id": "tt04",
+ "duur": 17.96,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.8243083900226758,
+   "toon": "Aannemer? Liever op de werf\ndan achter een computer.",
+   "beeld": "sector:bouw"
+  },
+  {
+   "van": 4.374308390022676,
+   "tot": 6.343424036281179,
+   "toon": "Beschrijf uw zaak\nin een paar regels.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 6.8934240362811785,
+   "tot": 8.719773242630385,
+   "toon": "Stuur foto's van uw werken mee.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 9.269773242630386,
+   "tot": 12.891587301587302,
+   "toon": "Wij bouwen uw website.\nU keurt goed, hij gaat online.",
+   "beeld": "online"
+  },
+  {
+   "van": 13.441587301587301,
+   "tot": 15.759863945578232,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

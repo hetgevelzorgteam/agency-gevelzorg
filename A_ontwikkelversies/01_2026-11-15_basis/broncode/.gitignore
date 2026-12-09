@@ -1,0 +1,11 @@
+# Agency De Lille
+node_modules/
+.next/
+.agency-data/
+.workflow/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+playwright-report/
+test-results/

@@ -1,0 +1,30 @@
+{
+ "id": "b24",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.3763718820861675,
+   "toon": "Extra taal?\n€49 per taal.",
+   "beeld": "laptop:hotel-laptop|gsm:hotel-gsm"
+  },
+  {
+   "van": 3.9263718820861673,
+   "tot": 5.36578231292517,
+   "toon": "Zo bereikt u\nmeer klanten.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 5.915782312925169,
+   "tot": 8.986485260770975,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.536485260770974,
+   "tot": 11.069138321995464,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

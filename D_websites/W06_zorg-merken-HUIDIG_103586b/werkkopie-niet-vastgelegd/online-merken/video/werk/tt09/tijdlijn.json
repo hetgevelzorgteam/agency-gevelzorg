@@ -1,0 +1,36 @@
+{
+ "id": "tt09",
+ "duur": 17.48,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.4955555555555553,
+   "toon": "Iets niet naar uw zin?\nZeg het gewoon.",
+   "beeld": "haak"
+  },
+  {
+   "van": 4.045555555555556,
+   "tot": 6.023877551020409,
+   "toon": "Twee correctierondes inbegrepen.",
+   "beeld": "rondes"
+  },
+  {
+   "van": 6.573877551020408,
+   "tot": 9.522086167800454,
+   "toon": "U bekijkt de testversie\nop computer en gsm.",
+   "beeld": "gsm"
+  },
+  {
+   "van": 10.072086167800453,
+   "tot": 12.487233560090703,
+   "toon": "Uw website gaat pas online\nna uw akkoord.",
+   "beeld": "keur"
+  },
+  {
+   "van": 13.037233560090701,
+   "tot": 15.280226757369613,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

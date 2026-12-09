@@ -1,0 +1,30 @@
+{
+ "id": "b22",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 4.723809523809524,
+   "toon": "Ultra: tot 35 pagina's,\n€299 excl. btw",
+   "beeld": "laptop:keukensvoordeel-laptop|gsm:keukensvoordeel-gsm"
+  },
+  {
+   "van": 5.273809523809524,
+   "tot": 7.3035147392290245,
+   "toon": "3D animatie inbegrepen.",
+   "beeld": "ultra3d"
+  },
+  {
+   "van": 7.853514739229025,
+   "tot": 11.1362358276644,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.6862358276644,
+   "tot": 13.166689342403629,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

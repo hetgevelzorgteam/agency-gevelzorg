@@ -1,0 +1,567 @@
+{
+"071": {
+"grp": "01-witte-woning-voor-tijdens-na",
+"w": 1200,
+"h": 900
+},
+"072": {
+"grp": "01-witte-woning-voor-tijdens-na",
+"w": 1050,
+"h": 1400
+},
+"252": {
+"grp": "01-witte-woning-voor-tijdens-na",
+"w": 1080,
+"h": 1291
+},
+"074": {
+"grp": "02-garage-woning-reinigen-tijdens-na",
+"w": 1050,
+"h": 1400
+},
+"075": {
+"grp": "02-garage-woning-reinigen-tijdens-na",
+"w": 1050,
+"h": 1400
+},
+"076": {
+"grp": "02-garage-woning-reinigen-tijdens-na",
+"w": 1050,
+"h": 1400
+},
+"079": {
+"grp": "03-gele-stadswoning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"080": {
+"grp": "03-gele-stadswoning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"083": {
+"grp": "04-puntgevel-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"084": {
+"grp": "04-puntgevel-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"085": {
+"grp": "05-moderne-witte-villa-steiger-en-na",
+"w": 1200,
+"h": 900
+},
+"086": {
+"grp": "05-moderne-witte-villa-steiger-en-na",
+"w": 1200,
+"h": 900
+},
+"087": {
+"grp": "05-moderne-witte-villa-steiger-en-na",
+"w": 1200,
+"h": 900
+},
+"088": {
+"grp": "05-moderne-witte-villa-steiger-en-na",
+"w": 1200,
+"h": 900
+},
+"089": {
+"grp": "05-moderne-witte-villa-steiger-en-na",
+"w": 1200,
+"h": 900
+},
+"129": {
+"grp": "05-moderne-witte-villa-steiger-en-na",
+"w": 1200,
+"h": 900
+},
+"092": {
+"grp": "06-zijgevel-afgeplakt-en-na",
+"w": 1200,
+"h": 900
+},
+"093": {
+"grp": "06-zijgevel-afgeplakt-en-na",
+"w": 1050,
+"h": 1400
+},
+"094": {
+"grp": "07-witte-bungalow-tuinzijde",
+"w": 1200,
+"h": 900
+},
+"095": {
+"grp": "07-witte-bungalow-tuinzijde",
+"w": 1200,
+"h": 900
+},
+"096": {
+"grp": "07-witte-bungalow-tuinzijde",
+"w": 1200,
+"h": 900
+},
+"234": {
+"grp": "07-witte-bungalow-tuinzijde",
+"w": 1200,
+"h": 675
+},
+"112": {
+"grp": "08-rijwoning-wit-geschilderd-voor-na",
+"w": 1050,
+"h": 1400
+},
+"113": {
+"grp": "08-rijwoning-wit-geschilderd-voor-na",
+"w": 1050,
+"h": 1400
+},
+"139": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"140": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"141": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"142": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1200,
+"h": 900
+},
+"143": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"144": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1200,
+"h": 900
+},
+"239": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"240": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"241": {
+"grp": "09-grijze-woning-steiger-en-na",
+"w": 1050,
+"h": 1400
+},
+"145": {
+"grp": "10-rode-woning-net-en-na",
+"w": 1200,
+"h": 900
+},
+"146": {
+"grp": "10-rode-woning-net-en-na",
+"w": 1050,
+"h": 1400
+},
+"191": {
+"grp": "11-witte-achtergevel-tijdens-na",
+"w": 1200,
+"h": 900
+},
+"192": {
+"grp": "11-witte-achtergevel-tijdens-na",
+"w": 1050,
+"h": 1400
+},
+"036": {
+"grp": "12-woning-wit-kader",
+"w": 1200,
+"h": 900
+},
+"037": {
+"grp": "12-woning-wit-kader",
+"w": 1200,
+"h": 900
+},
+"193": {
+"grp": "12-woning-wit-kader",
+"w": 788,
+"h": 1400
+},
+"194": {
+"grp": "12-woning-wit-kader",
+"w": 788,
+"h": 1400
+},
+"195": {
+"grp": "12-woning-wit-kader",
+"w": 788,
+"h": 1400
+},
+"214": {
+"grp": "13-art-deco-stadswoning-voor",
+"w": 788,
+"h": 1400
+},
+"215": {
+"grp": "13-art-deco-stadswoning-voor",
+"w": 1200,
+"h": 675
+},
+"216": {
+"grp": "13-art-deco-stadswoning-voor",
+"w": 1200,
+"h": 675
+},
+"218": {
+"grp": "13-art-deco-stadswoning-voor",
+"w": 1050,
+"h": 1400
+},
+"219": {
+"grp": "13-art-deco-stadswoning-voor",
+"w": 1200,
+"h": 900
+},
+"220": {
+"grp": "13-art-deco-stadswoning-voor",
+"w": 1050,
+"h": 1400
+},
+"230": {
+"grp": "14-rode-rijwoning-sierbanden",
+"w": 1048,
+"h": 1400
+},
+"231": {
+"grp": "14-rode-rijwoning-sierbanden",
+"w": 1059,
+"h": 1400
+},
+"152": {
+"grp": "15-moderne-villa-zwembad",
+"w": 1080,
+"h": 608
+},
+"153": {
+"grp": "15-moderne-villa-zwembad",
+"w": 1080,
+"h": 810
+},
+"154": {
+"grp": "15-moderne-villa-zwembad",
+"w": 1080,
+"h": 810
+},
+"266": {
+"grp": "15-moderne-villa-zwembad",
+"w": 933,
+"h": 1400
+},
+"175": {
+"grp": "16-baksteenwoning-boogramen",
+"w": 1050,
+"h": 1400
+},
+"176": {
+"grp": "16-baksteenwoning-boogramen",
+"w": 1050,
+"h": 1400
+},
+"177": {
+"grp": "16-baksteenwoning-boogramen",
+"w": 1050,
+"h": 1400
+},
+"178": {
+"grp": "16-baksteenwoning-boogramen",
+"w": 1050,
+"h": 1400
+},
+"179": {
+"grp": "16-baksteenwoning-boogramen",
+"w": 1050,
+"h": 1400
+},
+"180": {
+"grp": "16-baksteenwoning-boogramen",
+"w": 1200,
+"h": 900
+},
+"081": {
+"grp": "17-moderne-woning-veranda",
+"w": 1200,
+"h": 900
+},
+"082": {
+"grp": "17-moderne-woning-veranda",
+"w": 1200,
+"h": 900
+},
+"171": {
+"grp": "17-moderne-woning-veranda",
+"w": 1200,
+"h": 900
+},
+"172": {
+"grp": "17-moderne-woning-veranda",
+"w": 1200,
+"h": 900
+},
+"010": {
+"grp": "18-rijwoning-tuin-achtergevel",
+"w": 1200,
+"h": 900
+},
+"011": {
+"grp": "18-rijwoning-tuin-achtergevel",
+"w": 1200,
+"h": 900
+},
+"012": {
+"grp": "18-rijwoning-tuin-achtergevel",
+"w": 1200,
+"h": 900
+},
+"030": {
+"grp": "19-bungalow-grijze-steen",
+"w": 1200,
+"h": 900
+},
+"187": {
+"grp": "20-hoeve-landelijk",
+"w": 1200,
+"h": 900
+},
+"188": {
+"grp": "20-hoeve-landelijk",
+"w": 1200,
+"h": 900
+},
+"221": {
+"grp": "21-woning-zijgevel-baksteen",
+"w": 1050,
+"h": 1400
+},
+"222": {
+"grp": "21-woning-zijgevel-baksteen",
+"w": 1050,
+"h": 1400
+},
+"223": {
+"grp": "21-woning-zijgevel-baksteen",
+"w": 1050,
+"h": 1400
+},
+"224": {
+"grp": "21-woning-zijgevel-baksteen",
+"w": 1050,
+"h": 1400
+},
+"077": {
+"grp": "23-woning-veranda-tuin",
+"w": 1200,
+"h": 900
+},
+"233": {
+"grp": "23-woning-veranda-tuin",
+"w": 788,
+"h": 1400
+},
+"267": {
+"grp": "24-woning-tuin-oprit-glijbaan",
+"w": 933,
+"h": 1400
+},
+"001": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"002": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"003": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"004": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"008": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"017": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"018": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"019": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"025": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"031": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"032": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"033": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"035": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"078": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"103": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"104": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"114": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"119": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"120": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"121": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"122": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"123": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"124": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"125": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"126": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"127": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"155": {
+"grp": "30-losse-woningen",
+"w": 723,
+"h": 960
+},
+"173": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"182": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"184": {
+"grp": "30-losse-woningen",
+"w": 788,
+"h": 1400
+},
+"186": {
+"grp": "30-losse-woningen",
+"w": 788,
+"h": 1400
+},
+"201": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"202": {
+"grp": "30-losse-woningen",
+"w": 1200,
+"h": 900
+},
+"225": {
+"grp": "30-losse-woningen",
+"w": 1050,
+"h": 1400
+},
+"232": {
+"grp": "30-losse-woningen",
+"w": 788,
+"h": 1400
+},
+"243": {
+"grp": "30-losse-woningen",
+"w": 718,
+"h": 1400
+}
+}

@@ -1,0 +1,30 @@
+{
+ "id": "b55",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 3.126077097505669,
+   "toon": "Online boeken\nvoor uw nagelstudio? Op maat.",
+   "beeld": "laptop:nagels-laptop|formulier:nagels-boeken-gsm"
+  },
+  {
+   "van": 3.6760770975056687,
+   "tot": 5.117573696145124,
+   "toon": "Vraag een voorstel.",
+   "beeld": "gsm:nagels-gsm"
+  },
+  {
+   "van": 5.667573696145125,
+   "tot": 7.429160997732426,
+   "toon": "Strak op laptop en gsm.",
+   "beeld": "laptop:nagels-laptop"
+  },
+  {
+   "van": 7.979160997732427,
+   "tot": 10.059795918367348,
+   "toon": "Vraag uw voorstel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

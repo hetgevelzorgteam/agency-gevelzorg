@@ -1,0 +1,30 @@
+{
+ "id": "b45",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.402222222222222,
+   "toon": "SteigerDirect,\neen eigen merk.",
+   "beeld": "laptop:steigerdirect-laptop|gsm:steigerdirect-gsm"
+  },
+  {
+   "van": 2.952222222222222,
+   "tot": 5.087959183673469,
+   "toon": "Zo'n website\nook voor uw zaak?",
+   "beeld": "gsm:steigerdirect-gsm|pakketten"
+  },
+  {
+   "van": 5.637959183673469,
+   "tot": 8.90607709750567,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 9.456077097505668,
+   "tot": 10.912312925170067,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

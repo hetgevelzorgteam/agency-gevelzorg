@@ -1,0 +1,29 @@
+ M docs/google-ads-controle-2026-11-27.md
+ M docs/google-ads-regio-optimalisatie-2026-11-23.md
+ M migration/RESULTAAT_CLAUDE.md
+ M next-env.d.ts
+ M scripts/hosting/reconcile-lib.ts
+ M src/lib/outreach-volume.ts
+ M src/lib/punchsite-growth.ts
+ M src/lib/punchsite-team.ts
+ M src/lib/team-flow.ts
+ M src/lib/team-roles.ts
+ M src/lib/team-sections.ts
+ M src/lib/youtube/autopilot.ts
+ M src/lib/youtube/production-schedule.ts
+ M src/lib/youtube/production/pipeline.ts
+ M src/lib/youtube/studio.ts
+ M src/lib/youtube/team.ts
+ M tests/outreach-volume.test.ts
+ M tests/team-roles.test.ts
+ M tests/youtube-publisher.test.ts
+ M tests/youtube-team.test.ts
+?? .next-proefsite/
+?? .next-werkplek/
+?? docs/youtube-koppelingen-meta-tiktok.md
+?? docs/youtube-koppelingen-youtube.md
+?? scripts/youtube/meta-token.ts
+?? scripts/youtube/oauth-token.ts
+?? scripts/youtube/tiktok-token.ts
+?? src/lib/youtube/production/premises.ts
+?? tests/punchsite-marketing.test.ts

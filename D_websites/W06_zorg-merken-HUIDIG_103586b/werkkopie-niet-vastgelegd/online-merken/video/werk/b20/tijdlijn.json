@@ -1,0 +1,30 @@
+{
+ "id": "b20",
+ "duur": 15.6,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 4.299092970521542,
+   "toon": "Basic: 4 pagina's met teksten,\n€175 excl. btw",
+   "beeld": "gsm:kapper-gsm|laptop:kapper-laptop"
+  },
+  {
+   "van": 4.849092970521542,
+   "tot": 7.386054421768708,
+   "toon": "Met contactformulier,\nwerkt op gsm.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 7.9360544217687075,
+   "tot": 11.290022675736962,
+   "toon": "Vanaf €175 excl. btw",
+   "beeld": "prijzen"
+  },
+  {
+   "van": 11.84002267573696,
+   "tot": 13.331224489795918,
+   "toon": "Bestel op punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}

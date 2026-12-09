@@ -1,0 +1,705 @@
+diff --git a/docs/google-ads-controle-2026-11-27.md b/docs/google-ads-controle-2026-11-27.md
+index fc7e26c..75fa55e 100644
+--- a/docs/google-ads-controle-2026-11-27.md
++++ b/docs/google-ads-controle-2026-11-27.md
+@@ -38,3 +38,11 @@ Na de nieuwe advertenties steeg de CTR van 3,8 % naar 5,4 %. Conversies bleven o
+ 3. **Regio's bijsturen:** verlaag Oost-Vlaanderen niet, maar kijk waarom de CTR daar zo laag is (wellicht een concurrent die vaker bovenaan staat). Laat West-Vlaanderen op 0 % staan, want die regio levert klikken. Laat de CPC-limiet van EUR 3,50 eerst 5–7 dagen werken voordat u hem nog eens verhoogt. *Effect:* meer klikken uit de prioriteitsregio's zonder hogere uitgaven. Overstappen op Conversies maximaliseren pas na minstens 15 à 20 echte aanvragen.
+ 
+ **Open punten:** de Supermetrics-proefversie stopt op **7 dec 2026**, net rond het moment waarop de stopregel bereikt kan worden. De campagne loopt nog tot 16 dec. Vóór 16 dec moet de eigenaar beslissen over het vervolg (stoppen, verlengen of aanpassen). Is er op 7 dec geen Supermetrics meer, dan moet de controle in de Google Ads-omgeving zelf gebeuren. In deze controle is niets gewijzigd.
++
++## Aanvulling 30 nov 2026 (avond, met "doe maar" van de eigenaar)
++
++Actief: "GevelZorg.be | Zoeken | Particulier" 24570801347 (EUR 10/dag, max CPC 3,50) en "GevelZorg Pro | Zoeken | B2B" 24577040071 (EUR 4,90/dag, max CPC 4), beide sinds 28 nov in de leerfase. Alle oude campagnes gepauzeerd. 28 tot 30 nov: Particulier 413 vertoningen, 18 klikken, EUR 29,45; B2B 22 vertoningen, 0 klikken; oude campagne Vlaanderen nog 14 klikken, EUR 20,95 vóór de pauze. 0 conversies.
++
++**Gewijzigd:** gedeelde uitsluitingslijst "GevelZorg uitsluitingen 30 nov" (id 12366013192, 35 woorden: verf- en productzoekers, merken, binnenmuur, nadelen/verschil, concurrenten Catoor, Geert Viaene, Peeters, Roefs, Axo) aan beide campagnes gekoppeld. Teruggelezen: campaign_count 2. Budget, biedingen, advertenties en bestaande uitsluitingen niet gewijzigd.
++
++**Niet gewijzigd, ter beslissing:** als primaire conversie tellen ook "Local actions - Website visits", "Other engagements", "Directions", "Clicks to call", klik WhatsApp en klik bellen. Zolang het bieden op klikken staat, stuurt dit niets; vóór een overstap naar "Conversies maximaliseren" moet enkel "bevestigde websiteaanvraag" (en eventueel bellen) primair blijven. B2B krijgt nauwelijks zoekvolume: B2B-klanten komen beter via rechtstreeks contact en de partnerpagina.
+diff --git a/docs/google-ads-regio-optimalisatie-2026-11-23.md b/docs/google-ads-regio-optimalisatie-2026-11-23.md
+index 249f431..4a0b782 100644
+--- a/docs/google-ads-regio-optimalisatie-2026-11-23.md
++++ b/docs/google-ads-regio-optimalisatie-2026-11-23.md
+@@ -310,3 +310,15 @@ Campagne "GevelZorg | Oost-Vlaanderen | Zoeken | CONCEPT":
+ - **Gemeten met een echte testaanvraag** (`b9381a3e47b44e181c038475e4754c37`): `/api/aanvraag` **3,97 s** (was 13,4 s).
+ - **Mailstatus:** owner aanvaard om 17:50:40Z, ontvangstbevestiging om 17:50:44Z; de mails werden dus wel degelijk op de achtergrond verstuurd.
+ - **Bevestiging eigenaar (30 nov):** de beloftes "VCA-gecertificeerd" en "verzekerd in burgerlijke aansprakelijkheid" (B2B-site en B2B-advertenties) kloppen. Ze blijven staan.
++
++## 17. Stand 3 dec 2026 (eigenaar: "aanvragen nog steeds 0")
++- **Sinds de formulierherstelling (30 nov, avond) tot 3 dec:**
++  - Particulier: 17 klikken voor EUR 23,02.
++  - B2B: 5 klikken voor EUR 14,27.
++  - 0 conversies, ook geen WhatsApp- of belklikken.
++- **Formulierverzendingen sinds 30 nov 18.00 UTC:** 1 met code 200, op 30 nov om 19:19Z, vanaf een Windows-desktop in BE, binnen 24 s na het landen op de homepagina. Waarschijnlijk een test; nog na te vragen bij de eigenaar. Op de B2B-site: geen verzendingen.
++- **Landingspagina's:** alle 10 gecontroleerde pagina's hebben het formulier, een offerteknop, WhatsApp en bellen. De herstelling van `site.js` staat nog live.
++- **Oorzaak van het gebrek aan aanvragen:** een groot deel van de klikken komt van doe-het-zelvers en productzoekers, onder meer "beste muurverf voor buiten", "kaleiverf buitenmuur", "tintelijn kalei", "geisoleerde buitenpanelen", "gevelpanelen met isolatie", "natuursteen strips wandbekleding", "terras klinkers reinigen" en "luchtgommen" (37 vertoningen).
++- **Uitgevoerd** (particulier, applied): 12 uitsluitingen erbij: muurverf, kaleiverf, tintelijn, buitenpanelen, gevelpanelen, isolatiepanelen, wandbekleding, natuursteen strips, klinkers, kast, auto, hout. "verf" en "beste" zijn er na controle weer uitgehaald, omdat ze eigen zoekwoorden blokkeren (zoals "verf verwijderen gevel").
++- Er bestaat ook een gedeelde uitsluitingslijst "GevelZorg uitsluitingen 30 nov" (34 woorden, 2 campagnes), aangemaakt door een andere sessie.
++- **Aanvraag 30 nov 19:19Z (`b36cc7c9…`):** de naam is "TEST eigenaar" (info@gevelzorg.be, postcode 2000). Dit was een test, waarschijnlijk van een andere sessie op deze pc; de eigenaar deed zelf maar 1 test. Dus **0 echte aanvragen** tot 3 dec. Alle 11 dossiers in de opslag zijn tests.
+diff --git a/migration/RESULTAAT_CLAUDE.md b/migration/RESULTAAT_CLAUDE.md
+index 271a01a..e0429f1 100644
+--- a/migration/RESULTAAT_CLAUDE.md
++++ b/migration/RESULTAAT_CLAUDE.md
+@@ -1121,3 +1121,20 @@ Eerlijk overzicht van wat aan en uit staat bij PunchSite en GevelZorg, met de sc
+ **Proefaanvraag GevelZorg 30 nov ±20.05 (met ja van de eigenaar):** verstuurd via het echte formulier op gevelzorg.be als "TEST eigenaar" (oriënterend, weet nog niet), met info@gevelzorg.be als e-mail. Server: POST /api/aanvraag 200, `ok:true`, referentie b36cc7c9f4d27fdbe8f65cf053fdf0a7, bedankscherm getoond. `ownerNotified` en `receiptSent` zijn `null` omdat de mails na het antwoord worden verstuurd (uitgestelde verzending in enquiry-blob-store.ts); de uitkomst staat in mailstatus.json in de Blob-opslag. Of de mail in info@ aankwam, moet de eigenaar in zijn postvak nakijken: verwacht 2 mails (melding + ontvangstbevestiging).
+ 
+ **Bevestigd door de eigenaar (30 nov, avond):** beide mails van de proefaanvraag kwamen aan in info@gevelzorg.be (melding "aanvraag postcode 2000" en de bedankmail). Het GevelZorg-formulier werkt van begin tot eind. De 0 aanvragen uit Google Ads komen dus niet door een kapot formulier.
++
++**Google Ads 30 nov (avond):** uitsluitingslijst met 35 woorden aan beide actieve GevelZorg-campagnes gekoppeld; details in docs/google-ads-controle-2026-11-27.md.
++- **3 december:** productie = `b831fd2` (Masterprompt `4c25281`, Facebook-automaat en budgetregel, PunchSite-video's), na letterlijk "eindcontrole akkoord"; 54/54 tests op schone kopie (PunchSite-coördinatie), staging en productie READY.
++- **8 december:** productie = `71aa5a1` (PunchSite-socialautomaat, media uit de agency) en `PUNCHSITE_MEDIA_BASE`=https://punchsite-media.vercel.app op Production, na letterlijk "eindcontrole akkoord". Automaat blijft uit zonder Meta-sleutel en PUNCHSITE_SOCIAL_AUTOPILOT.
++- **8 december:** productie = `ec842a3` (status per onderneming: mail in/uit, merkaanvragen, leads, introductieschakelaar, PunchSite-betalingen), na letterlijk "eindcontrole akkoord".
++- **8 december:** productie = `ae5f0aa` (merken zoeken zelf leads met webonderzoek; plus `87516af` socialautomaat 132 posts, uit), na letterlijk "eindcontrole akkoord".
++- **9 december:** productie = `764bd7c` (dagritme managers 07.30/18.00, doelgroeplijsten per onderneming, gedeelde lijsten met 45 dagen voorrang, SteigerDirect-weekdeal max 10%, DGworks, Pleisterwerken on hold; bevat ook PunchSite-import `a132671`), na letterlijk "eindcontrole akkoord"; staging en productie READY, /api/status en /login 200.
++
++## YouTube-afdeling als contentfabriek (8 en 9 december 2026)
++
++Opdracht eigenaar: zelfstandige no-face shorts voor YouTube, TikTok, Instagram en Facebook, verzonnen verhaalreeksen, generieke kindervideo's (route A), clippen alleen bij streamers die het toelaten of betalen, geen nepviews. Code in `src/lib/youtube/`, scherm "YouTube-studio" in de werkplek, uitleg in `docs/youtube-afdeling.md`. Lokaal gemaakt en getest, niet vastgelegd in Git en niet uitgerold.
++- **Werkt (gecontroleerd):** 5 echte video's door de poort (USD 4,26), dagritme tot USD 2 per dag, nalevingspoort en kinderpoort, Twitch-chat live lezen en momenten scoren (drempel 60 na meting), 38 tests en typecheck groen.
++- **Koppeling nodig:** YouTube (OAuth en audit voor openbaar posten), TikTok Content Posting, Meta (Instagram en Facebook-pagina), Content Rewards-account voor betaalde clipcampagnes, een altijd-aan server voor 24/7.
++- **9 december (middag):** productie = `3f0a83b` (vaste merkintroductie zonder AI-schrijver voor gecontroleerde leads, merkleads van eigen opspoorder gekwalificeerd, handtekening 'Namens De Lille Brecht'; bevat `5148810` PunchSite-posts), na letterlijk "eindcontrole akkoord"; 14/14 company-mail, 9/9 auto-outreach, 6/6 day-rhythm; staging en productie READY. Gemeten vóór de uitrol: PunchSite 6 verstuurd, GevelZorg en merken 0 door ontbrekende concepten.
++- **9 december (middag):** productie = `036d75d` (YouTube-studio `a9ad394`: verhaal-shorts, kindervideo's, cliplijn, publisher 4 platformen, campagnekandidaten; GevelZorg-B2B-ronde niet meer geblokkeerd door een mislukte ronde), na letterlijk "eindcontrole akkoord"; staging en productie READY, /api/status en /login 200.
++- **9 december:** vastgelegd als `a9ad394` (alleen YouTube-bestanden en de YouTube-regels in team-roles en team-flow; werk van andere sessies bleef erbuiten). Op een schone `git archive`: typecheck foutloos, 46 tests groen (per bestand gedraaid). Wout Claes (campagnescout), Fien Maes (streamwatcher) en Robbe Peeters (publisher) staan zichtbaar in het YouTube-team, met een vaste taak en zonder AI-rondes. Staging READY: https://agency-de-lille-staging-3mewxlid1-het-gevelzorg-team.vercel.app. Productie niet aangeraakt; wacht op het letterlijke "eindcontrole akkoord". `a9ad394` bevat ook `5148810` en `3f0a83b` van andere sessies.
++- **9 december:** productie = `a9ad394` (YouTube-studio, YouTube-team met Wout, Fien en Robbe; bevat ook `5148810` en `3f0a83b`), na letterlijk "eindcontrole akkoord"; staging en productie READY, `/api/status` 200, https://agency.gevelzorg-b2b.com/login 200.
+diff --git a/next-env.d.ts b/next-env.d.ts
+index 327a7ae..a419cbe 100644
+--- a/next-env.d.ts
++++ b/next-env.d.ts
+@@ -1,7 +1,7 @@
+ /// <reference types="next" />
+ /// <reference types="next/image-types/global" />
+-import "./.next-punchsite-team/dev/types/routes.d.ts";
+-import "./.next-punchsite-team/dev/types/root-params.d.ts";
++import "./.next/dev/types/routes.d.ts";
++import "./.next/dev/types/root-params.d.ts";
+ 
+ // NOTE: This file should not be edited
+ // see https://nextjs.org/docs/app/api-reference/config/typescript for more information.
+diff --git a/scripts/hosting/reconcile-lib.ts b/scripts/hosting/reconcile-lib.ts
+index f17863a..9e85797 100644
+--- a/scripts/hosting/reconcile-lib.ts
++++ b/scripts/hosting/reconcile-lib.ts
+@@ -33,7 +33,7 @@ export const reviewOnlyTables = new Set(["settings"]);
+ // for example, appends the brand instructions a second time to every prompt. Only taken over when the marker
+ // is missing online; any other difference stays "beoordelen".
+ const setupMarkers = new Set(["seed_complete", "lean_team", "lean_team_previous", "brand_companies_v1", "brand_focus_v2", "ventures_company_v1",
+-  "ventures_decisions_v1", "ventures_brands_v2", "ventures_irondeal_v3", "ventures_punchsite_prices_v1", "ventures_punchsite_social_v1", "punchsite_studio_team_v1", "ventures_punchsite_prices_v2"]);
++  "ventures_decisions_v1", "ventures_brands_v2", "ventures_irondeal_v3", "ventures_punchsite_prices_v1", "ventures_punchsite_social_v1", "punchsite_studio_team_v1", "ventures_punchsite_prices_v2", "punchsite_marketing_v1"]);
+ export const isSetupMarker = (key: string) => setupMarkers.has(key) || /^brand_(added|released)_[a-z0-9-]+$/.test(key);
+ // Columns rewritten by the local recovery import itself (run ids, generations); they say nothing about real work.
+ const ignoredColumns: Record<string, Set<string>> = { assignments: new Set(["run_id", "generation"]), office_days: new Set(["run_id", "generation"]) };
+diff --git a/src/lib/outreach-volume.ts b/src/lib/outreach-volume.ts
+index ced838d..a3698e7 100644
+--- a/src/lib/outreach-volume.ts
++++ b/src/lib/outreach-volume.ts
+@@ -9,9 +9,9 @@ import { bouncedRecipient, hardBounce } from "./punchsite-dossiers";
+ import { PUNCHSITE_RAMP } from "./punchsite-outreach-rules";
+ import { PUNCHSITE_COMPANY } from "./ventures-company";
+ 
+-/** First contacts and follow-ups per working day, by week since the company's outreach went on. Week 6+ stays at 100,
++/** First contacts and follow-ups per working day, by week since the company's outreach went on (owner 9 Dec 2026: faster start, 20 in week 1). Week 5+ stays at 100,
+  *  about what one Google Workspace mailbox sends safely to new contacts. */
+-export const AUTONOMOUS_RAMP = [10, 20, 35, 50, 75, 100] as const;
++export const AUTONOMOUS_RAMP = [20, 35, 50, 75, 100] as const;
+ /** Level a company falls back to after a complaint or a bounce rate of 5% or more. */
+ export const SAFE_LEVEL = 5;
+ export const MEASURE_DAYS = 14;
+diff --git a/src/lib/punchsite-growth.ts b/src/lib/punchsite-growth.ts
+index 8f5ba2e..d8b287c 100644
+--- a/src/lib/punchsite-growth.ts
++++ b/src/lib/punchsite-growth.ts
+@@ -42,8 +42,8 @@ export const REGIONS: Record<Country, [string, number][]> = {
+ };
+ /** Platforms are not a business's own website (and give no generic address of their own). */
+ const NOT_OWN_SITE = /(^|\.)(facebook|instagram|linkedin|linktr|google|wix|business\.site|tripadvisor|booking|yelp|youtube|tiktok|twitter|x)\.(com|ee|site|be|nl)$/i;
+-export const PROSPECTS_PER_DAY = 40;
+-export const PIPELINE_CAP = 150;
++export const PROSPECTS_PER_DAY = 80;   // owner 9 Dec 2026: more proactive B2B; only about 1 in 5 passes the site, address and legal checks
++export const PIPELINE_CAP = 300;
+ export const RESEARCH_FIRST_SITES = 50, RESEARCH_NEXT_SITES = 15;
+ 
+ const dayNumber = (day: string) => Math.floor(Date.parse(day + "T12:00:00Z") / 86_400_000);
+diff --git a/src/lib/punchsite-team.ts b/src/lib/punchsite-team.ts
+index 72c4c88..d061ada 100644
+--- a/src/lib/punchsite-team.ts
++++ b/src/lib/punchsite-team.ts
+@@ -9,6 +9,7 @@
+ // correction rounds included and EUR 9,99 excl. btw for each further round, BE and NL.
+ import { query, one, database } from "./db";
+ import { event } from "./store";
++import { STOP_WITHOUT_ORDER_CENTS } from "./punchsite-ads-budget";
+ 
+ export type Door = string; // employee id, or one of OUTSIDE
+ export const OUTSIDE = ["klant", "eigenaar", "systeem"] as const;
+@@ -41,6 +42,13 @@ export const GOOGLE = "ventures-online-google-ads";
+ export const PROSPECTOR_BE = "ventures-online-be-prospector";
+ export const PROSPECTOR_NL = "ventures-online-nl-prospector";
+ export const RESEARCH_EVERY_DAYS = 21;
++/** Owner 30 Nov 2026: "een automatische facebook en insta advertentie ai, 1 facebook 1 insta en 1 die alles van beweging
++ *  op de website meet". They propose, follow up and measure; the Meta automaton (meta-ads-autopilot.ts) does the real
++ *  posting and spending, only within the owner's budget and only with his switch on. */
++export const FB_ADS = "ventures-online-fb-ads";
++export const IG_ADS = "ventures-online-ig-ads";
++export const ANALYST = "ventures-online-analytics";
++export const MARKETING_AI = [FB_ADS, IG_ADS, ANALYST] as const;
+ 
+ export const WERKERS: Werker[] = [
+   { id: "ventures-online-manager", naam: "Elias Van Hove", initialen: "EV", functie: "Bedrijfsleider en eerste controleur", plek: "Leiding", nieuw: false,
+@@ -57,6 +65,12 @@ export const WERKERS: Werker[] = [
+     taak: "Houdt Facebook, Instagram en TikTok elke dag actief met een planning per 7 dagen." },
+   { id: GOOGLE, naam: "Tibo Janssens", initialen: "TJ", functie: "Google Ads, Bedrijfsprofiel en SEO", plek: "Marketing", nieuw: true,
+     taak: "Zoekwoorden en Google Ads-voorstellen voor België en Nederland apart, het Google Bedrijfsprofiel van PunchSite en SEO-pagina's per sector op punchsite.be." },
++  { id: FB_ADS, naam: "Jef Pauwels", initialen: "JP", functie: "Facebook-advertenties", plek: "Marketing", nieuw: true,
++    taak: "Stelt Facebook-campagnes en advertenties voor (tekst, video, doelgroep, budget), volgt elke dag bereik, klikken, kost per klik en bestellingen en schuift budget naar wat verkoopt, binnen het budget van de eigenaar." },
++  { id: IG_ADS, naam: "Mila Vermeersch", initialen: "MV", functie: "Instagram-advertenties en Reels", plek: "Marketing", nieuw: true,
++    taak: "Hetzelfde voor Instagram, met Reels uit de bestaande video's; stemt af met Noor zodat organische posts en advertenties elkaar niet overlappen." },
++  { id: ANALYST, naam: "Ward Dhondt", initialen: "WD", functie: "Websiteanalist punchsite.be", plek: "Marketing", nieuw: true,
++    taak: "Meet elke dag bezoekers, bronnen, pagina's, afhakers in de twee bestelschermen en de conversie naar betaald, en levert elke week 3 verbeteringen met cijfers. Zonder meetgegevens: Koppeling nodig." },
+   { id: PROSPECTOR_BE, naam: "Lotte De Smet", initialen: "LS", functie: "Klantenzoeker België", plek: "Verkoop", nieuw: true,
+     taak: "Zoekt Belgische rechtspersonen met een verouderde of geen website, met bron en algemeen adres, voor de werving van PunchSite." },
+   { id: PROSPECTOR_NL, naam: "Daan Visser", initialen: "DV", functie: "Klantenzoeker Nederland", plek: "Verkoop", nieuw: true,
+@@ -99,7 +113,10 @@ export const LIJNEN: Lijn[] = [
+   ] },
+   { id: "marketing", naam: "Marketing", start: "Elke week", ritme: "Wekelijkse ronde van het team", schakels: [
+     { stap: "Zoekwoorden, Ads en SEO", door: GOOGLE, levert: "voorstel per land, Bedrijfsprofiel en SEO-pagina per sector", naar: "ventures-online-social", stand: "getest", opmerking: "voorstel in de weekronde van het team; uitvoeren vraagt de Google Ads-koppeling" },
+-    { stap: "Planning sociale media", door: "ventures-online-social", levert: "7 dagen posts per kanaal", naar: "ventures-online-manager", stand: "getest" },
++    { stap: "Planning sociale media", door: "ventures-online-social", levert: "7 dagen posts per kanaal", naar: FB_ADS, stand: "getest" },
++    { stap: "Facebook-advertenties", door: FB_ADS, levert: "advertentievoorstellen en cijfers per advertentie", naar: IG_ADS, stand: "koppeling", opmerking: "cijfers en echt adverteren vragen de Meta-koppeling; tot dan concepten voor Brecht" },
++    { stap: "Instagram-advertenties en Reels", door: IG_ADS, levert: "Reels- en advertentievoorstellen, afgestemd met Noor", naar: ANALYST, stand: "koppeling", opmerking: "zelfde Meta-koppeling" },
++    { stap: "Websitemeting", door: ANALYST, levert: "bezoekers, afhakers, conversie en 3 verbeteringen met cijfers", naar: "ventures-online-manager", stand: "koppeling", opmerking: "meting zonder cookies (bv. Vercel Web Analytics) nog te koppelen" },
+     { stap: "Besluit", door: "ventures-online-manager", levert: "wat deze week loopt", naar: "eigenaar", stand: "getest", controle: true },
+     { stap: "Advertentiegeld", door: "eigenaar", levert: "akkoord binnen de budgetregel", naar: "systeem", stand: "eigenaar", opmerking: "EUR 0 tot de eerste betaalde bestelling, daarna max 50% van de omzet, max EUR 150 per maand" },
+     { stap: "Publiceren", door: "systeem", levert: "posts en advertenties online", naar: "klant", stand: "koppeling", naarBuiten: true, opmerking: "Meta-, TikTok- en Google Ads-account koppelen" },
+@@ -179,14 +196,55 @@ const NEW_INSTRUCTIONS: Record<string, string> = {
+   [PROSPECTOR_NL]: "Je werkt voor PunchSite. Je bent een AI, geen mens. Jouw functie: klantenzoeker Nederland. Je zoekt enkel Nederlandse BV's en NV's met een verouderde of geen website, uit openbare bronnen. Een eenmanszaak, vof, maatschap of particulier neem je nooit op (art. 11.7 Telecommunicatiewet). Per zaak: naam, rechtsvorm met bron, website, wat er mis is met de site, het algemene adres op hun eigen domein en de datum. Je mailt zelf niets.",
+ };
+ 
++// Hard rules for the three marketing AIs (owner 30 Nov 2026). The money itself is set by the owner as a setting
++// (punchsite_ads_budget), never in a prompt: until he sets it, the budget is EUR 0.
++const AD_RULES = " Harde regels: je zet zelf niets online en geeft zelf niets uit. Echte advertenties plaatsen of aanpassen gebeurt alleen via de Meta-koppeling van de agency met de sleutel van de eigenaar; zolang die ontbreekt zeg je 'Koppeling nodig' en gaat je voorstel als concept naar Brecht. Een advertentie starten, een budget verhogen of een nieuwe campagne vraagt altijd eerst de eigenaar. Uitgeven alleen binnen het goedgekeurde PunchSite-advertentiebudget (zie de instelling; zonder instelling EUR 0); stopregel: EUR 50 uitgegeven zonder betaalde bestelling betekent stoppen en melden. Verzin nooit cijfers: zonder echte meetgegevens zeg je 'Koppeling nodig'. Geen telefoonnummer, geen adres en geen streepjes als opsomming in advertentieteksten.";
++const MARKETING_INSTRUCTIONS: Record<string, string> = {
++  [FB_ADS]: "Je werkt voor PunchSite. Je bent een AI, geen mens. Jouw functie: Facebook-advertenties. Je stelt campagnes en advertenties voor met tekst, een video uit de bestaande PunchSite-video's, doelgroep (België, zelfstandigen en kleine zaken) en dagbudget. Elke dag volg je bereik, klikken, kost per klik en betaalde bestellingen per advertentie, en je stelt voor om budget te verschuiven naar wat verkoopt en te stoppen wat niet verkoopt." + AD_RULES,
++  [IG_ADS]: "Je werkt voor PunchSite. Je bent een AI, geen mens. Jouw functie: Instagram-advertenties en Reels. Je doet hetzelfde als je collega voor Facebook, maar voor Instagram, met korte Reels uit de bestaande video's. Je stemt af met Noor Peeters (organische posts) zodat jullie niet hetzelfde of dubbel doen." + AD_RULES,
++  [ANALYST]: "Je werkt voor PunchSite. Je bent een AI, geen mens. Jouw functie: websiteanalist van punchsite.be. Je meet elke dag bezoekers, bronnen, de meest bekeken pagina's, waar bezoekers afhaken in de twee bestelschermen en hoeveel er betalen. Je gebruikt alleen metingen zonder cookies (zoals Vercel Web Analytics als dat aanstaat) en de Meta-pixel alleen na toestemming van de bezoeker. Elke week lever je drie concrete verbeteringen met de cijfers die ze onderbouwen, voor Elias en de bouwers." + AD_RULES,
++};
++
++/** Owner 30 Nov 2026: the three marketing AIs join once (flag punchsite_marketing_v1); nobody else is changed. */
++export async function ensurePunchsiteMarketing() {
++  if (!await one("SELECT id FROM departments WHERE id='ventures-online'")) return false;
++  await ensureOwnerAdsDecision();
++  if (await one("SELECT key FROM settings WHERE key='punchsite_marketing_v1'")) return false;
++  const added = await (await database()).transaction(async tx => {
++    if (!(await tx.query("INSERT INTO settings(key,value) VALUES('punchsite_marketing_v1',$1::jsonb) ON CONFLICT(key) DO NOTHING RETURNING key", [JSON.stringify({ at: new Date().toISOString(), besluit: "eigenaar 30-11-2026" })])).rows.length) return [];
++    const names: string[] = [];
++    for (const w of WERKERS.filter(w => (MARKETING_AI as readonly string[]).includes(w.id))) {
++      const r = await tx.query("INSERT INTO employees(id,company_id,department_id,manager_id,name,title,role,intro,specialties,instructions,prompt_version,color,initials) VALUES($1,(SELECT company_id FROM departments WHERE id='ventures-online'),'ventures-online','ventures-online-manager',$2,$3,'specialist',$4,$5::jsonb,$6,1,'#3f5f8a',$7) ON CONFLICT(id) DO NOTHING RETURNING id",
++        [w.id, w.naam, w.functie, w.taak, JSON.stringify([w.plek, w.functie]), MARKETING_INSTRUCTIONS[w.id], w.initialen]);
++      if (r.rows.length) names.push(w.naam);
++    }
++    return names;
++  });
++  if (added.length) await event({ companyId: (await one<{ company_id: string }>("SELECT company_id FROM departments WHERE id='ventures-online'"))!.company_id, agentId: "ventures-online-manager", kind: "team_restructured",
++    message: "PunchSite-marketing uitgebreid (eigenaar 30 november): " + added.join(", ") + ". Ze stellen voor en meten; echt adverteren en uitgeven gaat alleen via de Meta-koppeling, binnen het budget en na het ja van de eigenaar." });
++  return added.length > 0;
++}
++
++/** The ad budget has one source: punchsite-ads-budget.ts (agreed with the Facebook session, 30 Nov 2026), read by
++ *  the marketing AIs and by the Meta automaton alike. Owner decision, confirmed by him in the studio chat on 30 Nov
++ *  2026: EUR 5 a day for 14 days (at most EUR 70), a conscious exception to "EUR 0 until the first paid order". The
++ *  14 days start on the day he approves the campaign (startAt stays empty until then, so nothing is spent before). */
++export const OWNER_ADS_DECISION = { dailyCents: 500, days: 14, startAt: null, stopWithoutOrderCents: STOP_WITHOUT_ORDER_CENTS, setBy: "eigenaar (studiochat 30-11-2026: Ja, €5 x 14 dagen)", setAt: "2026-11-30T23:00:00.000Z" };
++/** Records the owner's decision once; a later change by him is never overwritten. */
++export async function ensureOwnerAdsDecision() {
++  await query("INSERT INTO settings(key,value) VALUES('punchsite_ads_budget',$1::jsonb) ON CONFLICT(key) DO NOTHING", [JSON.stringify(OWNER_ADS_DECISION)]);
++}
++
+ export async function ensurePunchsiteTeam() {
+   if (!await one("SELECT id FROM departments WHERE id='ventures-online'")) return false;
++  // The marketing AIs have their own once-only step, also on installations that already ran this team step.
++  await ensurePunchsiteMarketing();
+   if (await one("SELECT key FROM settings WHERE key='punchsite_team_v2'")) return false;
+   const { SECTORS } = await import("./punchsite-studio");
+   const added = await (await database()).transaction(async tx => {
+     if (!(await tx.query("INSERT INTO settings(key,value) VALUES('punchsite_team_v2',$1::jsonb) ON CONFLICT(key) DO NOTHING RETURNING key", [JSON.stringify({ at: new Date().toISOString(), besluit: "eigenaar 30-11-2026" })])).rows.length) return [];
+     const names: string[] = [];
+-    for (const w of WERKERS.filter(w => w.nieuw)) {
++    for (const w of WERKERS.filter(w => w.nieuw && !(MARKETING_AI as readonly string[]).includes(w.id))) {
+       const sector = SECTORS.find(s => s.builder === w.id);
+       const instructions = sector
+         ? "Je werkt voor PunchSite. Je bent een AI, geen mens. Jouw functie: websitebouwer voor de sector " + sector.label + " (" + sector.examples + "). Je bouwt de volledige eerste versie van een betaalde website binnen het bestelde pakket, met alleen gegevens van de klant, en verwerkt zelf de correcties van je klanten. Sectorregels: " + sector.rules + " Je zet niets online en verstuurt niets; de supervisors controleren je werk."
+diff --git a/src/lib/team-flow.ts b/src/lib/team-flow.ts
+index f90af13..6cd5336 100644
+--- a/src/lib/team-flow.ts
++++ b/src/lib/team-flow.ts
+@@ -24,8 +24,14 @@ const CHAIN: [RegExp, number][] = [
+   // Owner 9 Dec 2026, YouTube: scout and stream watcher before the videomaker, the publisher after the controller.
+   [/^youtube-campagnescout$/, 0],
+   [/^youtube-streamwatcher$/, 1],
++  [/^youtube-clipper$/, 3],
+   [/^youtube-publisher$/, 8.5],
+   [/^ventures-online-social$/, 6],
++  // Owner 30 Nov 2026: paid ads build on the organic planning, Instagram after Facebook, and the website analyst
++  // closes the marketing chain with the numbers for Elias.
++  [/^ventures-online-fb-ads$/, 6.3],
++  [/^ventures-online-ig-ads$/, 6.6],
++  [/^ventures-online-analytics$/, 7],
+   [/-google-ads$/, 3], // Ads analysis before the social planning that builds on it
+   [/-(market-explorer|market-research)$/, 0],
+   [/^marketing-analyst$|-marketing-website$/, 1], // website numbers first: Ads and social build on them
+diff --git a/src/lib/team-roles.ts b/src/lib/team-roles.ts
+index 6f6ee6b..fc16414 100644
+--- a/src/lib/team-roles.ts
++++ b/src/lib/team-roles.ts
+@@ -63,7 +63,11 @@ export const CORE_TEAMS: TeamMap[] = [
+     { functie: "Klantenzoeker Nederland", agent: "ventures-online-nl-prospector", step: "vinden", geeftDoorAan: "ventures-online-google-ads", levert: "Nederlandse BV's en NV's met een oude of geen site, met bron" },
+     { functie: "Google Ads, Bedrijfsprofiel en SEO", agent: "ventures-online-google-ads", step: "uitzoeken", geeftDoorAan: "ventures-online-executor", levert: "zoekwoorden en Ads-voorstel per land, SEO-pagina per sector" },
+     { functie: "Copywriter voorstellen en opleveringen", agent: "ventures-online-executor", step: "schrijven", geeftDoorAan: "ventures-online-social", levert: "voorstellen, teksten en testversies" },
+-    { functie: "Sociale media", agent: "ventures-online-social", step: "schrijven", geeftDoorAan: "ventures-online-manager", levert: "7-dagenplanning per kanaal en hoogstens één advertentievoorstel" },
++    { functie: "Sociale media", agent: "ventures-online-social", step: "schrijven", geeftDoorAan: "ventures-online-fb-ads", levert: "7-dagenplanning per kanaal en hoogstens één advertentievoorstel" },
++    // Owner 30 Nov 2026: one AI for Facebook ads, one for Instagram ads, one that measures the website.
++    { functie: "Facebook-advertenties", agent: "ventures-online-fb-ads", step: "schrijven", geeftDoorAan: "ventures-online-ig-ads", levert: "advertentievoorstellen en de cijfers per advertentie, als concept voor Brecht" },
++    { functie: "Instagram-advertenties en Reels", agent: "ventures-online-ig-ads", step: "schrijven", geeftDoorAan: "ventures-online-analytics", levert: "Reels- en advertentievoorstellen, afgestemd met Noor" },
++    { functie: "Websiteanalist punchsite.be", agent: "ventures-online-analytics", step: "controleren", geeftDoorAan: "ventures-online-manager", levert: "bezoekers, afhakers in de bestelschermen, conversie en 3 verbeteringen met cijfers, of 'Koppeling nodig'" },
+     { functie: "Bedrijfsleider PunchSite", agent: "ventures-online-manager", step: "beslissen", geeftDoorAan: "eigenaar", levert: "besluiten en de volgende actie per persoon" },
+   ] },
+   { company: IRONDEAL_COMPANY, team: "IronDeal", manager: "ventures-trading-manager", functions: [
+@@ -72,9 +76,11 @@ export const CORE_TEAMS: TeamMap[] = [
+     { functie: "Klanten en deals", agent: "ventures-trading-deals", step: "schrijven", geeftDoorAan: "ventures-trading-manager", levert: "dossier en dealvoorstel als concept" },
+     { functie: "Bedrijfsleider IronDeal", agent: "ventures-trading-manager", step: "beslissen", geeftDoorAan: "eigenaar", levert: "besluiten en de volgende actie per persoon" },
+   ] },
++  // Owner 9 Dec 2026: scout, stream watcher and publisher are visible (server code, fixed job, see youtube/team.ts).
+   { company: YOUTUBE_COMPANY, team: "YouTube", manager: "ventures-media-manager", functions: [
+     { functie: "Campagnescout", agent: "youtube-campagnescout", step: "vinden", geeftDoorAan: "youtube-streamwatcher", levert: "betaalde clipcampagnes als kandidaat, met tarief en brief" },
+-    { functie: "Streamwatcher", agent: "youtube-streamwatcher", step: "vinden", geeftDoorAan: "ventures-media-executor", levert: "gemeten momenten met score en tijdstip" },
++    { functie: "Streamwatcher", agent: "youtube-streamwatcher", step: "vinden", geeftDoorAan: "youtube-clipper", levert: "gemeten momenten met score en tijdstip" },
++    { functie: "Clipper betaalde campagnes", agent: "youtube-clipper", step: "schrijven", geeftDoorAan: "ventures-media-executor", levert: "verticale campagneclips met hook, ondertitels en vermelding" },
+     { functie: "Videomaker", agent: "ventures-media-executor", step: "schrijven", geeftDoorAan: "ventures-controller", levert: "verhaalreeksen, kindervideo's en clips als MP4 met ondertitels" },
+     { functie: "Controleur", agent: "ventures-controller", step: "controleren", geeftDoorAan: "youtube-publisher", levert: "go, no-go of eerst nodig (auteursrecht, platformregels)" },
+     { functie: "Publisher", agent: "youtube-publisher", step: "controleren", geeftDoorAan: "ventures-media-manager", levert: "posts op YouTube, TikTok, Instagram en Facebook, of 'koppeling nodig'" },
+@@ -94,7 +100,7 @@ export function brandTeams(brands: { id: string; name: string; lean?: boolean }[
+ 
+ /** Helpers and builders: fixed job elsewhere, never round work (no duplicate of a colleague's function). */
+ // The PunchSite sector researcher has a fixed job every 3 weeks (punchsite-team.ts), no round work.
+-const NO_ROUND_WORK = [/^b2b-(contact-research|qualification|communications|follow-up)$/, /^ventures-online-build-/, /^ventures-online-research$/, /^youtube-(campagnescout|streamwatcher|publisher)$/];
++const NO_ROUND_WORK = [/^b2b-(contact-research|qualification|communications|follow-up)$/, /^ventures-online-build-/, /^ventures-online-research$/, /^youtube-(campagnescout|streamwatcher|clipper|publisher)$/];
+ export const inRounds = (agentId: string) => !NO_ROUND_WORK.some(p => p.test(agentId));
+ 
+ export type Person = { id: string; role: string; department_id: string | null };
+diff --git a/src/lib/team-sections.ts b/src/lib/team-sections.ts
+index f17df93..82f2ff9 100644
+--- a/src/lib/team-sections.ts
++++ b/src/lib/team-sections.ts
+@@ -10,6 +10,9 @@ const PUNCHSITE: Record<string, string> = {
+   "ventures-controller": "Controle",
+   "ventures-online-social": "Marketing",
+   "ventures-online-google-ads": "Marketing",
++  "ventures-online-fb-ads": "Marketing",
++  "ventures-online-ig-ads": "Marketing",
++  "ventures-online-analytics": "Marketing",
+   "ventures-online-be-prospector": "Verkoop",
+   "ventures-online-nl-prospector": "Verkoop",
+ };
+diff --git a/src/lib/youtube/autopilot.ts b/src/lib/youtube/autopilot.ts
+index e3b29de..9d4d0e1 100644
+--- a/src/lib/youtube/autopilot.ts
++++ b/src/lib/youtube/autopilot.ts
+@@ -29,9 +29,11 @@ export function postsLast24h(videos: VideoRecord[], now: Date): Record<Platform,
+ 
+ /** Minimum time between two posts on one platform: spreads a series over the day instead of dumping it at once. */
+ export const MIN_GAP_HOURS: Record<Platform, number> = { youtube: 4, tiktok: 3, instagram: 3, facebook: 3 };
+-export function lastPostAt(videos: VideoRecord[], platform: Platform) {
++/** Channel lane (owner 9 Dec 2026: 3 a day per channel): the kids channel and the story channel each keep their own gap. */
++export const laneOf = (v: VideoRecord) => (v.line === "kids" ? "kids" : "hoofd");
++export function lastPostAt(videos: VideoRecord[], platform: Platform, lane?: string) {
+   let last = 0;
+-  for (const v of videos) for (const p of v.posts) if (p.platform === platform && p.state === "geplaatst") last = Math.max(last, new Date(p.at).getTime());
++  for (const v of videos) if (!lane || laneOf(v) === lane) for (const p of v.posts) if (p.platform === platform && p.state === "geplaatst") last = Math.max(last, new Date(p.at).getTime());
+   return last;
+ }
+ 
+@@ -47,13 +49,15 @@ export async function runYoutubePublisher(now = new Date(), deps: Deps = {}) {
+   const conn = connectionStatus(env);
+   const results: { video: string; platform: Platform; result: PublishResult }[] = [];
+   for (const platform of PLATFORMS) {
+-    if (remainingToday(platform, used[platform]) <= 0) continue;
+-    const next = videos
++    const waiting = videos
+       .filter(v => (v.status === "klaar" || v.status === "deels_gepubliceerd") && v.job.platforms.includes(platform))
+       .filter(v => !v.posts.some(p => p.platform === platform && (p.state === "geplaatst" || (p.state === "fout" && v.posts.filter(q => q.platform === platform).length >= 3))))
+-      .sort((a, b) => new Date(a.created_at).getTime() - new Date(b.created_at).getTime())[0];
+-    if (!next) continue;
+-    if (conn[platform].ready && now.getTime() - lastPostAt(videos, platform) < MIN_GAP_HOURS[platform] * 3_600_000) continue;
++      .sort((a, b) => new Date(a.created_at).getTime() - new Date(b.created_at).getTime());
++    for (const lane of [...new Set(waiting.map(laneOf))]) {
++    // The daily limit is the platform's (for YouTube the API quota, shared by both channels); the gap is per channel.
++    if (remainingToday(platform, used[platform]) <= 0) break;
++    const next = waiting.find(v => laneOf(v) === lane)!;
++    if (conn[platform].ready && now.getTime() - lastPostAt(videos, platform, lane) < MIN_GAP_HOURS[platform] * 3_600_000) continue;
+     if (!conn[platform].ready) {
+       // Note it once per video, so the board shows what waits on the owner without hammering the database.
+       if (!next.posts.some(p => p.platform === platform && p.state === "koppeling_nodig")) await recordPost(next.id, { platform, state: "koppeling_nodig", reason: "ontbreekt: " + conn[platform].missing.join(", ") });
+@@ -62,7 +66,9 @@ export async function runYoutubePublisher(now = new Date(), deps: Deps = {}) {
+     }
+     const result = await publishers[platform](next.job, path.join(media, next.file), env, deps.fetch ?? fetch);
+     await recordPost(next.id, { platform, state: result.state, ...(result.state === "geplaatst" ? { ref: result.ref } : { reason: result.reason }) });
++    if (result.state === "geplaatst") used[platform]++;
+     results.push({ video: next.id, platform, result });
++    }
+   }
+   return { status: "gelopen" as const, results };
+ }
+diff --git a/src/lib/youtube/production-schedule.ts b/src/lib/youtube/production-schedule.ts
+index 1d197e0..1480189 100644
+--- a/src/lib/youtube/production-schedule.ts
++++ b/src/lib/youtube/production-schedule.ts
+@@ -1,19 +1,31 @@
+-// YouTube-afdeling: productieritme op de lokale klok (eigenaar 8 dec 2026: zelfstandig, proactief, zonder akkoord).
+-// Per tik hoogstens één opdracht: een verhaalreeks (3 delen) of een kindervideo, om beurten, zolang
+-//  * de voorraad klaarstaande video's onder VOORRAAD blijft (niet produceren wat niet gepost kan worden);
+-//  * de YouTube-kosten van vandaag onder het dagplafond blijven (standaard USD 2, instelbaar);
++// YouTube-afdeling: productieritme op de klok (eigenaar 8 dec 2026: zelfstandig, proactief, zonder akkoord;
++// 9 dec 2026: "per channel dagelijks minimaal 3 video's, zowel losse scripts als verhaallijnen").
++// Per Belgische dag, per kanaal PER_DAY video's:
++//  * verhaalkanaal (YouTube, TikTok, Instagram, Facebook): om de dag een reeks van 3 delen, de andere dag 3 losse
++//    verhalen; de premisses schrijft de AI elke dag nieuw (production/premises.ts);
++//  * kinderkanaal (alleen YouTube): 3 kindervideo's, de generieke thema's om beurten.
++// Per tik hoogstens één opdracht, zolang
++//  * de voorraad klaarstaande video's per kanaal onder VOORRAAD blijft (niet produceren wat niet gepost kan worden);
++//  * de YouTube-kosten van vandaag onder het dagplafond blijven (standaard USD 4, instelbaar, hoogstens USD 20);
+ //  * het agencybudget (USD 200/maand, noodrem USD 5/uur) het toelaat: dat controleert reserveBudget zelf.
+ import { query, one } from "../db";
+ import { YOUTUBE_COMPANY } from "../ventures-company";
+ import { KIDS_THEMES } from "./kids-themes";
+ 
+-export const VOORRAAD = 12;
++export const PER_DAY = 3;
++/** Ready videos per channel: three days of posting. */
++export const VOORRAAD = 9;
++/** Measured 8 Dec 2026: a story part costs about USD 0.65, a kids video about USD 0.58. 3 + 3 a day is about USD 3.7. */
++export const DEFAULT_DAILY_CAP_USD = 4;
+ export type ProductionSetting = { enabled: boolean; dailyCapUsd: number; lang: "en" | "nl"; by?: string; at?: string };
+ const KEY = "youtube_production";
+ 
+ export async function productionSetting(): Promise<ProductionSetting> {
+   const r = await one<{ value: ProductionSetting }>("SELECT value FROM settings WHERE key=$1", [KEY]);
+-  return { enabled: true, dailyCapUsd: 2, lang: "en", ...(r?.value || {}) };
++  const s = { enabled: true, dailyCapUsd: DEFAULT_DAILY_CAP_USD, lang: "en" as const, ...(r?.value || {}) };
++  // The USD 2 of 8 Dec (one series + kids) cannot carry 3 + 3 a day; an older stored 2 follows the new default.
++  if (!r?.value?.by || r.value.by === "systeem") s.dailyCapUsd = Math.max(s.dailyCapUsd, DEFAULT_DAILY_CAP_USD);
++  return s;
+ }
+ export async function setProductionSetting(v: Partial<ProductionSetting>, by: string) {
+   const next = { ...(await productionSetting()), ...v, by, at: new Date().toISOString() };
+@@ -28,51 +40,74 @@ export async function spentTodayMicroUsd() {
+   return Number(r?.s || 0);
+ }
+ 
+-export type Plan = { kind: "verhaal" | "kids" | "niets"; reason: string; premiseIndex?: number; themeId?: string; themeIndex?: number; capMicroUsd?: number };
++/** Days since 1 Jan 1970 in Brussels: even days a series, odd days standalone stories. */
++export function brusselsDay(now: Date) {
++  const d = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Brussels", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
++  return Math.floor(Date.parse(d + "T00:00:00Z") / 86_400_000);
++}
++
++export type Plan = { kind: "reeks" | "los" | "kids" | "niets"; reason: string; themeId?: string; themeIndex?: number; capMicroUsd?: number };
++export type Facts = { enabled: boolean; hasKey: boolean; storyStock: number; kidsStock: number; spentToday: number; capToday: number;
++  storiesToday: number; kidsToday: number; kidsSoFar: number; day: number };
+ 
+ /** Pure decision, so it can be tested without a provider. */
+-export function nextJob(f: { enabled: boolean; hasKey: boolean; stock: number; spentToday: number; capToday: number; storiesToday: number; kidsToday: number; seriesSoFar: number; kidsSoFar: number }): Plan {
++export function nextJob(f: Facts): Plan {
+   if (!f.enabled) return { kind: "niets", reason: "productie staat uit" };
+   if (!f.hasKey) return { kind: "niets", reason: "koppeling nodig: OPENAI_API_KEY" };
+-  if (f.stock >= VOORRAAD) return { kind: "niets", reason: `voorraad vol (${f.stock} klaar)` };
+   const left = f.capToday - f.spentToday;
+   if (left < 300_000) return { kind: "niets", reason: "dagplafond YouTube bereikt" };
+-  // A series costs about three videos, so stories first each day, then kids videos with what is left.
+-  if (f.storiesToday === 0 && left >= 1_200_000) return { kind: "verhaal", reason: "eerste reeks van vandaag", premiseIndex: f.seriesSoFar, capMicroUsd: Math.min(left, 2_000_000) };
+-  const theme = KIDS_THEMES[f.kidsSoFar % KIDS_THEMES.length];
+-  return { kind: "kids", reason: "kindervideo", themeId: theme.id, themeIndex: Math.floor(f.kidsSoFar / KIDS_THEMES.length), capMicroUsd: Math.min(left, 800_000) };
++  const storyDue = f.storiesToday < PER_DAY && f.storyStock < VOORRAAD;
++  const kidsDue = f.kidsToday < PER_DAY && f.kidsStock < VOORRAAD;
++  if (storyDue) {
++    // A series is made in one go (one plan, parts in order); if it fell short, standalone stories fill the day.
++    if (f.day % 2 === 0 && f.storiesToday === 0 && left >= 1_200_000) return { kind: "reeks", reason: "reeks van vandaag (3 delen)", capMicroUsd: Math.min(left, 2_400_000) };
++    if (left >= 450_000) return { kind: "los", reason: `los verhaal ${f.storiesToday + 1}/${PER_DAY}`, capMicroUsd: Math.min(left, 900_000) };
++  }
++  if (kidsDue) {
++    const theme = KIDS_THEMES[f.kidsSoFar % KIDS_THEMES.length];
++    return { kind: "kids", reason: `kindervideo ${f.kidsToday + 1}/${PER_DAY}`, themeId: theme.id, themeIndex: Math.floor(f.kidsSoFar / KIDS_THEMES.length), capMicroUsd: Math.min(left, 900_000) };
++  }
++  if (f.storiesToday >= PER_DAY && f.kidsToday >= PER_DAY) return { kind: "niets", reason: "dagdoel gehaald" };
++  return { kind: "niets", reason: storyDue ? "te weinig dagbudget over voor een verhaal" : "voorraad vol: wacht tot er gepost wordt" };
++}
++
++const TODAY = "created_at>=(date_trunc('day',now() AT TIME ZONE 'Europe/Brussels') AT TIME ZONE 'Europe/Brussels')";
++export async function productionFacts(now: Date): Promise<Facts> {
++  const setting = await productionSetting();
++  const { ensureVideoLibrary } = await import("./video-library");
++  await ensureVideoLibrary();
++  const c = await one<Record<string, string>>(
++    `SELECT (SELECT count(*) FROM youtube_videos WHERE test_data=false AND line<>'kids' AND status IN ('klaar','deels_gepubliceerd'))::text storystock,
++      (SELECT count(*) FROM youtube_videos WHERE test_data=false AND line='kids' AND status IN ('klaar','deels_gepubliceerd'))::text kidsstock,
++      (SELECT count(*) FROM youtube_videos WHERE test_data=false AND line='verhaal' AND ${TODAY})::text stories,
++      (SELECT count(*) FROM youtube_videos WHERE test_data=false AND line='kids' AND ${TODAY})::text kids,
++      (SELECT count(*) FROM youtube_videos WHERE test_data=false AND line='kids')::text kidsall`);
++  return { enabled: setting.enabled, hasKey: Boolean(process.env.OPENAI_API_KEY), storyStock: Number(c?.storystock || 0), kidsStock: Number(c?.kidsstock || 0),
++    spentToday: await spentTodayMicroUsd(), capToday: Math.round(setting.dailyCapUsd * 1e6), storiesToday: Number(c?.stories || 0),
++    kidsToday: Number(c?.kids || 0), kidsSoFar: Number(c?.kidsall || 0), day: brusselsDay(now) };
+ }
+ 
+ let running = false;
+-export async function productionTick(_now: Date): Promise<{ note: string } | null> {
++export async function productionTick(now: Date): Promise<{ note: string } | null> {
+   if (running) return null;
+   running = true;
+   try {
+     const setting = await productionSetting();
+-    const { ensureVideoLibrary } = await import("./video-library");
+-    await ensureVideoLibrary();
+-    const c = await one<{ stock: string; stories: string; kids: string; series: string; kidsall: string }>(
+-      `SELECT (SELECT count(*) FROM youtube_videos WHERE test_data=false AND status IN ('klaar','deels_gepubliceerd'))::text stock,
+-        (SELECT count(*) FROM youtube_videos WHERE test_data=false AND line='verhaal' AND created_at>=(date_trunc('day',now() AT TIME ZONE 'Europe/Brussels') AT TIME ZONE 'Europe/Brussels'))::text stories,
+-        (SELECT count(*) FROM youtube_videos WHERE test_data=false AND line='kids' AND created_at>=(date_trunc('day',now() AT TIME ZONE 'Europe/Brussels') AT TIME ZONE 'Europe/Brussels'))::text kids,
+-        (SELECT count(DISTINCT job->'series'->>'title') FROM youtube_videos WHERE test_data=false AND line='verhaal')::text series,
+-        (SELECT count(*) FROM youtube_videos WHERE test_data=false AND line='kids')::text kidsall`);
+-    const plan = nextJob({ enabled: setting.enabled, hasKey: Boolean(process.env.OPENAI_API_KEY), stock: Number(c?.stock || 0), spentToday: await spentTodayMicroUsd(),
+-      capToday: Math.round(setting.dailyCapUsd * 1e6), storiesToday: Number(c?.stories || 0), kidsToday: Number(c?.kids || 0), seriesSoFar: Number(c?.series || 0), kidsSoFar: Number(c?.kidsall || 0) });
++    const plan = nextJob(await productionFacts(now));
+     if (plan.kind === "niets") return { note: "" };
+     const { openAiProviders } = await import("./production/providers");
+     const { RunCap, ensureYoutubeTeam } = await import("./production/costs");
+     const P = await import("./production/pipeline");
+-    const W = await import("./production/writer");
+     await ensureYoutubeTeam();
+     const ctx = { providers: openAiProviders(), cap: new RunCap(plan.capMicroUsd!), lang: setting.lang, imageQuality: "medium" as const, openverseFallback: true,
+       testData: false, observedImageOutput: 0, log: (m: string) => console.log("YouTube productie:", m) };
+-    if (plan.kind === "verhaal") {
+-      const premise = W.STORY_PREMISES[plan.premiseIndex! % W.STORY_PREMISES.length];
+-      const r = await P.produceStorySeries(ctx, { premise, parts: 3 });
+-      return { note: `verhaalreeks: ${r.results.filter(x => x.status === "klaar").length}/3 klaar` };
++    if (plan.kind === "reeks" || plan.kind === "los") {
++      const { takePremise } = await import("./production/premises");
++      const premise = await takePremise(ctx);
++      const r = await P.produceStorySeries(ctx, { premise, parts: 3, standalone: plan.kind === "los" });
++      return { note: `${plan.reason}: ${r.results.filter(x => x.status === "klaar").length}/${r.results.length} klaar` };
+     }
+     const r = await P.produceKidsVideo(ctx, { themeId: plan.themeId!, index: plan.themeIndex! });
+-    return { note: `kindervideo ${plan.themeId}: ${r.status}` };
++    return { note: `${plan.reason} (${plan.themeId}): ${r.status}` };
+   } finally { running = false; }
+ }
+diff --git a/src/lib/youtube/production/pipeline.ts b/src/lib/youtube/production/pipeline.ts
+index 83fac17..c7ba833 100644
+--- a/src/lib/youtube/production/pipeline.ts
++++ b/src/lib/youtube/production/pipeline.ts
+@@ -173,15 +173,16 @@ async function stop(ctx: ProductionContext, taskId: string, title: string, ledge
+ const STORY_VOICE = { en: "onyx", nl: "onyx" } as const;
+ const KIDS_VOICE = { en: "coral", nl: "coral" } as const;
+ 
+-/** Pipeline B: one series plan, then `parts` scripted, voiced and rendered parts (vertical shorts). */
+-export async function produceStorySeries(ctx: ProductionContext, input: { premise: string; parts: number; produce?: number }) {
+-  const parts = Math.min(7, Math.max(3, Math.round(input.parts)));
++/** Pipeline B: one series plan, then `parts` scripted, voiced and rendered parts (vertical shorts).
++ *  standalone (owner 9 Dec 2026, "losse scripts"): one self-contained story with a twist, no "Part" label. */
++export async function produceStorySeries(ctx: ProductionContext, input: { premise: string; parts: number; produce?: number; standalone?: boolean }) {
++  const parts = input.standalone ? 1 : Math.min(7, Math.max(3, Math.round(input.parts)));
+   const produce = Math.min(parts, input.produce ?? parts);
+   const results: Produced[] = [];
+   let plan: W.SeriesPlan | null = null;
+   const told: string[] = [];
+   for (let k = 1; k <= produce; k++) {
+-    const taskId = await createVideoTask({ title: `Verhaal-short ${W.partLabel(ctx.lang, k, parts)}: ${input.premise.slice(0, 80)}`, brief: `Pijplijn B. Premisse: ${input.premise}`, line: "verhaal" });
++    const taskId = await createVideoTask({ title: `${input.standalone ? "Losse verhaal-short" : "Verhaal-short " + W.partLabel(ctx.lang, k, parts)}: ${input.premise.slice(0, 80)}`, brief: `Pijplijn B. Premisse: ${input.premise}`, line: "verhaal" });
+     const ledger = new VideoLedger(taskId, ctx.cap);
+     let title = "";
+     try {
+@@ -206,10 +207,11 @@ export async function produceStorySeries(ctx: ProductionContext, input: { premis
+       }
+       if (!script) throw new Error("Script voldoet niet aan de regels: " + problems.join("; "));
+       told.push(script.sentences.map(s => s.text).join(" "));
+-      const label = W.partLabel(ctx.lang, k, parts);
+-      title = `${script.partTitle.replace(/\s*\(?(part|deel)\s*\d+\s*\/\s*\d+\)?/gi, "").trim().slice(0, 70)} | ${label}`;
++      const label = input.standalone ? undefined : W.partLabel(ctx.lang, k, parts);
++      const clean = script.partTitle.replace(/\s*\(?(part|deel)\s*\d+\s*\/\s*\d+\)?/gi, "").trim().slice(0, 70);
++      title = label ? `${clean} | ${label}` : clean;
+       const disclosure = ctx.lang === "nl" ? "Fictie. Stem en beelden gemaakt met AI." : "Fiction. Narration and images made with AI.";
+-      const description = `${script.description.trim()}\n\n${label} of "${plan.seriesTitle}". ${disclosure}`;
++      const description = label ? `${script.description.trim()}\n\n${label} of "${plan.seriesTitle}". ${disclosure}` : `${script.description.trim()}\n\n${disclosure}`;
+       ctx.log(`Deel ${k}: ${title} (${W.wordCount(script.sentences)} woorden, ${script.sentences.length} zinnen)`);
+       results.push(await renderVideo(ctx, {
+         taskId, line: "verhaal", dims: M.VERTICAL, sentences: script.sentences, hook: script.hook, partLabel: label, title, description,
+@@ -217,7 +219,7 @@ export async function produceStorySeries(ctx: ProductionContext, input: { premis
+         style: plan.visualStyle, voice: STORY_VOICE[ctx.lang],
+         voiceInstructions: `${plan.narratorTone}. Calm, low, suspenseful storyteller; clear diction; short pauses for tension.${ctx.lang === "nl" ? " Speak natural Flemish Dutch." : ""}`,
+         platforms: ["youtube", "tiktok", "instagram", "facebook"],
+-        extra: { series: { title: plan.seriesTitle, logline: plan.logline, part: k, parts, premise: input.premise } },
++        extra: { series: { title: plan.seriesTitle, logline: plan.logline, part: k, parts, premise: input.premise, ...(input.standalone ? { standalone: true } : {}) } },
+       }, ledger));
+     } catch (e) {
+       results.push(await stop(ctx, taskId, title || `Deel ${k}`, ledger, e));
+diff --git a/src/lib/youtube/studio.ts b/src/lib/youtube/studio.ts
+index 7cc6049..fe9f262 100644
+--- a/src/lib/youtube/studio.ts
++++ b/src/lib/youtube/studio.ts
+@@ -23,9 +23,9 @@ function lines(conn: ReturnType<typeof connectionStatus>, hasVideos: boolean, ha
+   return [
+     { id: "scout", naam: "Campagnescout", wie: "Wout Claes", stand: activeCampaigns ? "werkt" : "eigenaar", uitleg: activeCampaigns ? `${activeCampaigns} campagnes actief` : "Kandidaten gevonden. Aanmelden bij Content Rewards en de brief lezen zet ze op actief." },
+     { id: "watch", naam: "Stream Watchers", wie: "Fien Maes (servercode)", stand: hasMoments ? "werkt" : "getest", uitleg: hasMoments ? "Echte livechat gemeten; opnemen wacht op een actieve campagne" : "Getest; wacht op een actieve campagne" },
+-    { id: "clip", naam: "Clipmontage", wie: "Jasper Nys", stand: "getest", uitleg: "9:16, hook, ondertitels, vermelding; klaar zodra er campagnebeeld is" },
+-    { id: "verhaal", naam: "Verhaal-shorts", wie: "Jasper Nys", ...render("Verhaal-shorts", "Script, AI-beeld, stem, ondertitels, render") },
+-    { id: "kids", naam: "Kinderkanaal", wie: "Jasper Nys", ...render("Kinderkanaal", "Generieke thema's, kinderpoort, Made for Kids") },
++    { id: "clip", naam: "Clipper betaalde campagnes", wie: "Lars Wouters", stand: activeCampaigns ? "werkt" : "getest", uitleg: activeCampaigns ? "Knipt momenten van de actieve campagnes" : "9:16, hook, ondertitels, vermelding; start zodra een campagne actief is en beeld aanlevert" },
++    { id: "verhaal", naam: "Verhaal-shorts", wie: "Jasper Nys", ...render("Verhaal-shorts", "Elke dag 3: om de dag een reeks van 3 delen, anders 3 losse verhalen; premisses schrijft de AI elke dag nieuw") },
++    { id: "kids", naam: "Kinderkanaal", wie: "Jasper Nys", ...render("Kinderkanaal", "Elke dag 3, generieke thema's om beurten, kinderpoort, Made for Kids") },
+     { id: "poort", naam: "Compliance- en kinderpoort", wie: "Ilse Coene + servercode", stand: "werkt", uitleg: "Keurt of blokkeert elke video met een reden" },
+     { id: "publish", naam: "Publisher", wie: "Robbe Peeters (servercode)", stand: anyPlatform ? "werkt" : "koppeling", uitleg: anyPlatform ? "Post binnen de daglimieten" : "Wacht op de kanaalkoppelingen van de eigenaar" },
+   ];
+diff --git a/src/lib/youtube/team.ts b/src/lib/youtube/team.ts
+index 5fa5149..d534edb 100644
+--- a/src/lib/youtube/team.ts
++++ b/src/lib/youtube/team.ts
+@@ -17,17 +17,21 @@ export const YOUTUBE_STAFF: YoutubeStaff[] = [
+   { id: "youtube-streamwatcher", naam: "Fien Maes", functie: "Streamwatcher", initialen: "FM",
+     taak: "Leest de chat van livestreams mee en meet momenten (chatdrukte, lachen, clipverzoeken) tegen het eigen gemiddelde van de stream.",
+     instructies: "Servercode, geen AI per seconde. Een moment telt vanaf score 60, 5 seconden aangehouden, daarna 90 seconden afkoelen. Clippen alleen bij een actieve, goedgekeurde campagne." },
++  // Owner 9 Dec 2026: "er moet een medewerker zijn die gaat clippen op betaalde basis".
++  { id: "youtube-clipper", naam: "Lars Wouters", functie: "Clipper betaalde campagnes", initialen: "LW",
++    taak: "Knipt van elk gemeten moment een verticale clip (15 tot 59 s, hook, ondertitels, verplichte vermelding en tags) voor de actieve betaalde campagnes en dient ze in voor uitbetaling per 1.000 views.",
++    instructies: "Alleen streamers met een actieve campagne waarvan de brief clippen toelaat; beeld alleen uit de bron die de campagne aanlevert. Geen gokken, crypto of 18+. Geen nepviews, geen gekochte views. Elke clip gaat langs de controle en de nalevingspoort voor hij gepost wordt." },
+   { id: "youtube-publisher", naam: "Robbe Peeters", functie: "Publisher", initialen: "RP",
+     taak: "Post goedgekeurde video's via de officiële API's van YouTube, TikTok, Instagram en Facebook, binnen de daglimieten en met tussentijd.",
+     instructies: "Servercode. Alleen video's die door de nalevingspoort en de kinderpoort kwamen. AI-label en betaalde promotie altijd aangeven. Kindervideo's alleen op YouTube. Zonder koppeling: 'koppeling nodig', nooit iets anders proberen." },
+ ];
+ 
+-/** Once per database: adds the three YouTube staff to the YouTube department. Nothing is removed or overwritten. */
++/** Once per version: adds the YouTube staff (v1 three, v2 the paid clipper) to the YouTube department. Nothing is removed or overwritten. */
+ export async function ensureYoutubeStaff(actor: string) {
+   if (!await one("SELECT id FROM departments WHERE id=$1 AND company_id=$2", [YT_DEPARTMENT, YOUTUBE_COMPANY])) return false;
+-  if (await one("SELECT key FROM settings WHERE key='youtube_staff_v1'")) return false;
++  if (await one("SELECT key FROM settings WHERE key='youtube_staff_v2'")) return false;
+   const added = await (await database()).transaction(async tx => {
+-    if (!(await tx.query("INSERT INTO settings(key,value) VALUES('youtube_staff_v1',$1::jsonb) ON CONFLICT(key) DO NOTHING RETURNING key", [JSON.stringify({ at: new Date().toISOString(), besluit: "eigenaar 9-12-2026", door: actor })])).rows.length) return [];
++    if (!(await tx.query("INSERT INTO settings(key,value) VALUES('youtube_staff_v2',$1::jsonb) ON CONFLICT(key) DO NOTHING RETURNING key", [JSON.stringify({ at: new Date().toISOString(), besluit: "eigenaar 9-12-2026", door: actor })])).rows.length) return [];
+     const names: string[] = [];
+     for (const w of YOUTUBE_STAFF) {
+       const r = await tx.query("INSERT INTO employees(id,company_id,department_id,manager_id,name,title,role,intro,specialties,instructions,prompt_version,color,initials) VALUES($1,$2,$3,$4,$5,$6,'specialist',$7,$8::jsonb,$9,1,'#b23a3a',$10) ON CONFLICT(id) DO NOTHING RETURNING id",
+diff --git a/tests/outreach-volume.test.ts b/tests/outreach-volume.test.ts
+index 62217a1..79b4cee 100644
+--- a/tests/outreach-volume.test.ts
++++ b/tests/outreach-volume.test.ts
+@@ -19,11 +19,11 @@ before(async () => {
+ });
+ after(closeDatabase);
+ 
+-test("opbouw per week: 10 tot 100, PunchSite 25/50/100", () => {
+-  assert.equal(rampLevel("gevelzorg", "2026-12-08", "2026-12-08"), 10);
+-  assert.equal(rampLevel("gevelzorg", "2026-12-08", "2026-12-15"), 20);
++test("opbouw per week: 20 tot 100, PunchSite 25/50/100", () => {
++  assert.equal(rampLevel("gevelzorg", "2026-12-08", "2026-12-08"), 20);
++  assert.equal(rampLevel("gevelzorg", "2026-12-08", "2026-12-15"), 35);
+   assert.equal(rampLevel("gevelzorg", "2026-12-08", "2027-03-01"), 100, "nooit boven 100");
+-  assert.equal(rampLevel("gevelzorg", "2026-12-08", "2026-12-15", true), 10, "vorige week");
++  assert.equal(rampLevel("gevelzorg", "2026-12-08", "2026-12-15", true), 20, "vorige week");
+   assert.equal(rampLevel("punchsite", "2026-12-08", "2026-12-22"), 100);
+ });
+ 
+@@ -54,7 +54,7 @@ test("harde bounce gaat op de afmeldlijst en telt mee in de meting; limiet wordt
+   assert.equal((await query("SELECT address FROM suppression WHERE company_id='gevelzorg' AND address='info@weg.test'")).length, 1);
+   assert.equal((await deliveryOf("gevelzorg")).bounced, 1);
+   const v = await autonomousDailyLimit("gevelzorg", "2026-12-08", new Date("2026-12-16T10:00:00Z"));
+-  assert.equal(v.limit, 20, "1 bounce op 0 verstuurd remt niet");
++  assert.equal(v.limit, 35, "1 bounce op 0 verstuurd remt niet");
+   assert.equal((await query("SELECT value FROM settings WHERE key='outreach_volume:gevelzorg'")).length, 1);
+   assert.equal(await outreachLearning("gevelzorg"), "", "nog niets verstuurd: niets geleerd, en de query werkt");
+ });
+diff --git a/tests/team-roles.test.ts b/tests/team-roles.test.ts
+index 72024f8..09592b8 100644
+--- a/tests/team-roles.test.ts
++++ b/tests/team-roles.test.ts
+@@ -105,7 +105,9 @@ test("helpers en sectorbouwers krijgen geen rondewerk; managers zien alleen hun
+  const ps=await initiativeContext("ventures-online-manager");
+  // Ilse Coene (controleur De Lille Ventures) stays available to PunchSite and IronDeal for margin and rules, on request.
+  // Owner 30 Nov 2026: the two finders and Google join the weekly round; the sector researcher has a fixed job instead.
+- assert.deepEqual(ps.team.map(p=>p.id).sort(),["ventures-controller","ventures-online-be-prospector","ventures-online-executor","ventures-online-google-ads","ventures-online-nl-prospector","ventures-online-sales",...(hasSocial?["ventures-online-social"]:[])]);
++ // Owner 30 Nov 2026 (evening): Facebook ads, Instagram ads and the website analyst join the marketing round.
++ const hasMarketing=Boolean(await one("SELECT id FROM employees WHERE id='ventures-online-fb-ads'"));
++ assert.deepEqual(ps.team.map(p=>p.id).sort(),["ventures-controller","ventures-online-be-prospector","ventures-online-executor","ventures-online-google-ads","ventures-online-nl-prospector","ventures-online-sales",...(hasSocial?["ventures-online-social"]:[]),...(hasMarketing?["ventures-online-analytics","ventures-online-fb-ads","ventures-online-ig-ads"]:[])].sort());
+  assert.equal(inRounds("ventures-online-research"),false);
+  const gz=await initiativeContext("b2b-manager");
+  assert.ok(!gz.team.some(p=>p.id==="b2b-qualification"||p.id==="b2b-contact-research"),"geen dubbel werk naast opspoorder en manager");
+diff --git a/tests/youtube-publisher.test.ts b/tests/youtube-publisher.test.ts
+index a2f821d..5901ba7 100644
+--- a/tests/youtube-publisher.test.ts
++++ b/tests/youtube-publisher.test.ts
+@@ -109,18 +109,44 @@ test("automaat zonder sleutels: noteert 'koppeling nodig' per platform, één ke
+   assert.ok((await listVideos()).length >= 2);
+ });
+ 
+-test("productieritme: eerst een reeks per dag, dan kids; stopt bij voorraad, dagplafond of geen sleutel", async () => {
+-  const { nextJob, VOORRAAD } = await import("../src/lib/youtube/production-schedule");
+-  const base = { enabled: true, hasKey: true, stock: 0, spentToday: 0, capToday: 2_000_000, storiesToday: 0, kidsToday: 0, seriesSoFar: 4, kidsSoFar: 9 };
+-  assert.equal(nextJob(base).kind, "verhaal");
+-  assert.equal(nextJob(base).premiseIndex, 4);
++test("productieritme: 3 per kanaal per dag, reeks en losse verhalen om de dag; stopt bij voorraad, dagplafond of geen sleutel", async () => {
++  const { nextJob, VOORRAAD, PER_DAY, brusselsDay } = await import("../src/lib/youtube/production-schedule");
++  const base = { enabled: true, hasKey: true, storyStock: 0, kidsStock: 0, spentToday: 0, capToday: 4_000_000, storiesToday: 0, kidsToday: 0, kidsSoFar: 9, day: 20_000 };
++  assert.equal(PER_DAY, 3);
++  assert.equal(nextJob(base).kind, "reeks", "even dag: een reeks van 3 delen");
++  assert.equal(nextJob({ ...base, day: 20_001 }).kind, "los", "oneven dag: losse verhalen");
++  assert.equal(nextJob({ ...base, day: 20_001, storiesToday: 2 }).kind, "los");
++  assert.equal(nextJob({ ...base, storiesToday: 1 }).kind, "los", "reeks viel kort: losse verhalen vullen de dag aan");
+   const kids = nextJob({ ...base, storiesToday: 3 });
+   assert.equal(kids.kind, "kids"); assert.equal(kids.themeId, "stad-en-spoor"); assert.equal(kids.themeIndex, 1);
+-  assert.equal(nextJob({ ...base, stock: VOORRAAD }).kind, "niets");
+-  assert.equal(nextJob({ ...base, spentToday: 1_900_000 }).kind, "niets");
++  assert.equal(nextJob({ ...base, storiesToday: 3, kidsToday: 3 }).reason, "dagdoel gehaald");
++  assert.equal(nextJob({ ...base, storyStock: VOORRAAD }).kind, "kids", "verhaalvoorraad vol: wel nog kindervideo's");
++  assert.equal(nextJob({ ...base, storyStock: VOORRAAD, kidsStock: VOORRAAD }).kind, "niets");
++  assert.equal(nextJob({ ...base, spentToday: 3_800_000 }).kind, "niets");
+   assert.equal(nextJob({ ...base, hasKey: false }).kind, "niets");
+   assert.equal(nextJob({ ...base, enabled: false }).kind, "niets");
+-  assert.ok(nextJob({ ...base, spentToday: 1_000_000 }).kind === "kids", "te weinig over voor een reeks: dan een kindervideo");
++  assert.equal(nextJob({ ...base, spentToday: 3_000_000 }).kind, "los", "te weinig over voor een reeks: dan een los verhaal");
++  assert.equal(brusselsDay(new Date("2026-12-09T23:30:00Z")) - brusselsDay(new Date("2026-12-09T22:30:00Z")), 1, "Belgische middernacht");
++});
++
++test("premisses: alleen bruikbare, nieuwe, zonder merk of franchise", async () => {
++  const { cleanPremises, premisePrompt } = await import("../src/lib/youtube/production/premises");
++  const used = ["A hiker finds a trail camera in the woods whose photos are dated next week."];
++  const out = cleanPremises([used[0], "short", "A night baker hears knocking from inside the walk-in freezer every night at exactly 3:17.",
++    "A night baker hears knocking from inside the walk-in freezer every night at exactly 3:17.", "A boy finds Paw Patrol toys that move on their own at night in the attic."], used);
++  assert.deepEqual(out, ["A night baker hears knocking from inside the walk-in freezer every night at exactly 3:17."]);
++  assert.match(premisePrompt(used, 8).user, /Do not repeat/);
++});
++
++test("automaat: kinderkanaal en verhaalkanaal hebben elk hun eigen tussentijd op YouTube", async () => {
++  const { lastPostAt, laneOf } = await import("../src/lib/youtube/autopilot");
++  const at = "2026-12-09T10:00:00.000Z";
++  const rec = (id: string, line: "verhaal" | "kids") => ({ id, line, posts: [{ platform: "youtube", state: "geplaatst", at }] }) as unknown as Parameters<typeof laneOf>[0];
++  const videos = [rec("s", "verhaal")];
++  assert.equal(laneOf(rec("k", "kids")), "kids");
++  assert.equal(lastPostAt(videos, "youtube", "hoofd"), Date.parse(at));
++  assert.equal(lastPostAt(videos, "youtube", "kids"), 0, "een post op het verhaalkanaal houdt het kinderkanaal niet tegen");
++  assert.equal(lastPostAt(videos, "youtube"), Date.parse(at));
+ });
+ 
+ test("automaat: tussentijd per platform spreidt de posts", async () => {
+diff --git a/tests/youtube-team.test.ts b/tests/youtube-team.test.ts
+index 49ad531..7a70c61 100644
+--- a/tests/youtube-team.test.ts
++++ b/tests/youtube-team.test.ts
+@@ -18,7 +18,7 @@ before(async () => {
+ });
+ after(async () => { await closeDatabase(); });
+ 
+-test("YouTube-team: drie zichtbare medewerkers, eenmalig, zonder AI-rondes, keten zonder gaten", async () => {
++test("YouTube-team: vier zichtbare medewerkers, eenmalig, zonder AI-rondes, keten zonder gaten", async () => {
+   assert.equal(await ensureYoutubeStaff("test"), true);
+   assert.equal(await ensureYoutubeStaff("test"), false, "eenmalig");
+   const staff = await query<{ id: string; company_id: string; department_id: string; role: string }>("SELECT id,company_id,department_id,role FROM employees WHERE id LIKE 'youtube-%' ORDER BY id");
+@@ -29,5 +29,5 @@ test("YouTube-team: drie zichtbare medewerkers, eenmalig, zonder AI-rondes, kete
+   const map = CORE_TEAMS.find(t => t.team === "YouTube")!;
+   const audit = auditTeam(map, people);
+   assert.deepEqual([audit.gaps, audit.doubles, audit.orderErrors, audit.brokenHandoffs], [[], [], [], []]);
+-  assert.equal(audit.chain.length, 6);
++  assert.equal(audit.chain.length, 7);
+ });

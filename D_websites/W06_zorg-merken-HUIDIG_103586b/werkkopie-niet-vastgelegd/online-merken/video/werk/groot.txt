@@ -1,0 +1,36 @@
+// ---------- Bibliotheek (b-id's, 9:16): de site vult het beeld (70 à 85% van de hoogte), trage zoom, ondertitel over het toestel ----------
+const groot = () => H > W && /^b\d/.test(id);
+function vakGroot() { const v = vak(), t = VRIJ.boven + 90, b = H - VRIJ.onder - 30; return { ...v, t, b, h: b - t, cy: (t + b) / 2 }; }
+function scrollZoom(naam, px, py, pw, ph, s, duur) { // zoals scrollPagina, met een trage zoom naar het midden
+  const b = beeld(paginaBron(naam)); if (!b) return;
+  const z = 1 + 0.1 * ease(s / Math.max(1, duur)), sw = b.width / z, sc = pw / sw, totaal = b.height * sc, p = clamp((s - 0.7) / Math.max(1, duur - 0.9));
+  const y = Math.max(0, totaal * (isGsm(naam) ? 0.26 : 0.45) - ph) * (1 - Math.cos(Math.PI * p)) / 2;
+  x.drawImage(b, (b.width - sw) / 2, y / sc, sw, ph / sc, px, py, pw, ph);
+}
+function venster(v, inhoud) { // browservenster over de volle breedte
+  const w = v.w, h = v.h * 0.86, x0 = v.l, y0 = v.t;
+  rond(x0 - 8, y0 - 8, w + 16, h + 16, 32, "#0b0a1c", "#3a3577", 4); rond(x0, y0, w, 58, [26, 26, 0, 0], "#2a2560");
+  for (let i = 0; i < 3; i++) { x.beginPath(); x.arc(x0 + 34 + i * 30, y0 + 29, 9, 0, 7); x.fillStyle = [KLEUR.roze, KLEUR.geel, KLEUR.groen][i]; x.fill(); }
+  x.save(); x.beginPath(); x.roundRect(x0, y0 + 58, w, h - 58, [0, 0, 26, 26]); x.clip(); x.fillStyle = "#fff"; x.fillRect(x0, y0 + 58, w, h - 58); inhoud(x0, y0 + 58, w, h - 58); x.restore();
+  return { onder: y0 + h };
+}
+const reeksBeeld = (naam, s, r) => beeld(reeksBron(naam, reeksIndex(naam, s, r)));
+function dekkend(b, px, py, pw, ph) { if (!b) return; const k = Math.max(pw / b.width, ph / b.height), sw = pw / k, sh = ph / k; x.drawImage(b, (b.width - sw) / 2, (b.height - sh) / 2, sw, sh, px, py, pw, ph); }
+const labelOnder = (tekstje) => label(tekstje, vak().l, H - VRIJ.onder - 270);
+const GROTE = {
+  laptop(s, r) { const v = vakGroot(), naam = r.beeld.split(":")[1], a = ease(s * 3); x.save(); x.globalAlpha = a; x.translate(0, (1 - a) * 40);
+    venster(v, (px, py, pw, ph) => scrollZoom(naam, px, py, pw, ph, s, r.duur)); x.restore(); labelOnder(voorbeeldMerk(naam)); },
+  live(s, r) { GROTE.laptop(s, r); const v = vakGroot(); if (s > 0.8) { const q = terug((s - 0.8) * 2.5); x.save(); x.translate(v.r - 170, v.t + 130); x.scale(q, q); rond(-140, -50, 280, 100, 50, KLEUR.groen);
+    x.beginPath(); x.arc(-88, 0, 14 + 5 * Math.sin(s * 6), 0, 7); x.fillStyle = KLEUR.wit; x.fill(); tekst("Online", 20, 3, 46, KLEUR.wit, 900); x.restore(); } },
+  gsm(s, r) { const v = vakGroot(), naam = r.beeld.split(":")[1], gh = v.h * 0.97, gw = gh * 0.48, q = terug(s * 2.5);
+    x.save(); x.translate(v.cx, v.cy); x.scale(0.9 + 0.1 * q, 0.9 + 0.1 * q); x.translate(-v.cx, -v.cy);
+    gsm(v.cx - gw / 2, v.t, gw, gh, (px, py, pw, ph) => scrollZoom(naam, px, py, pw, ph, s, r.duur)); x.restore(); labelOnder(voorbeeldMerk(naam)); },
+  formulier(s, r) { const v = vakGroot(), naam = r.beeld.split(":")[1], teken = (px, py, pw, ph) => { const b = reeksBeeld(naam, s, r); if (b) x.drawImage(b, px, py, pw, ph); };
+    if (isGsm(naam)) { const gh = v.h * 0.97, gw = gh * 0.46; gsm(v.cx - gw / 2, v.t, gw, gh, teken); } else venster(v, (px, py, pw, ph) => dekkend(reeksBeeld(naam, s, r), px, py, pw, ph));
+    labelOnder(naam.includes("boeken") ? "Voorbeeld: boeken op maat" : "punchsite.be/bestellen, voorbeeldzaak"); },
+  film(s, r) { const v = vakGroot(), naam = r.beeld.split(":")[1]; venster(v, (px, py, pw, ph) => dekkend(reeksBeeld(naam, s, r), px, py, pw, ph));
+    labelOnder(naam.includes("filmdemo") ? "Film als extra, voorbeeld" : "De film van punchsite.be"); },
+};
+for (const k of Object.keys(GROTE)) { const klein = BEELD[k]; BEELD[k] = (s, r, i) => (groot() && r.beeld.includes(":") ? GROTE[k](s, r, i) : klein(s, r, i)); }
+
+function achtergrond(t) {

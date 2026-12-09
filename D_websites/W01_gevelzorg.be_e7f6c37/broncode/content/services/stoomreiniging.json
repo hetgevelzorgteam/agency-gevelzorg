@@ -1,0 +1,54 @@
+{
+  "title": "Gevel reinigen met stoom",
+  "eyebrow": "Reiniging afgestemd op de ondergrond",
+  "description": "Uw gevel reinigen met stoom? GevelZorg beoordeelt materiaal, aanslag en aansluitingen om een geschikte thermische gevelreiniging te bepalen.",
+  "intro": "Een frisse geveluitstraling met een thermische reiniging die bij het materiaal past. Voor stoomreiniging beoordelen we vervuiling, bestaande afwerkingen en aansluitingen, en stemmen temperatuur, waterbelasting en druk daarop af.",
+  "sections": [
+    {
+      "heading": "Vervuiling en materiaal onderscheiden",
+      "text": "Atmosferische vervuiling en biologische aanslag vragen niet noodzakelijk dezelfde instelling of aanvullende behandeling. Baksteen, voegmortel, natuursteen en bestaande afwerkingen worden afzonderlijk beoordeeld. Een methode is niet geschikt alleen omdat ze met stoom werkt."
+    },
+    {
+      "heading": "Aansluitingen en bestaande schade",
+      "text": "Open voegen, kwetsbare randen, raamomtrekken en andere aansluitingen kunnen een beperking vormen. We bespreken vooraf welk herstel nodig is en hoe aangrenzende materialen beschermd worden. Bij onzekerheid over het effect is een proefvlak zinvol."
+    },
+    {
+      "heading": "Praktische uitvoering",
+      "text": "Bereikbaarheid, watervoorziening, afvoer en de omgeving bepalen mee hoe de reiniging georganiseerd wordt. De werkzone en mogelijke hinder stemmen we af op het gebruik van het gebouw. De instellingen worden gekozen op basis van de beoordeelde situatie."
+    },
+    {
+      "heading": "Het resultaat en de volgende stap",
+      "text": "Veroudering of diep ingetrokken verkleuring kan zichtbaar blijven. Na reiniging wordt de gevel opnieuw bekeken op aandachtspunten. Hervoegen, een nieuwe afwerking of impregnatie wordt alleen voorgesteld wanneer die afzonderlijk passend is."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is stoom geschikt voor monumentale of kwetsbare gevels?",
+      "answer": "Dat vraagt een specifieke beoordeling en eventueel bijkomende voorwaarden of specialistische begeleiding. We beloven geen algemene geschiktheid."
+    },
+    {
+      "question": "Is daarna altijd een nabehandeling nodig?",
+      "answer": "Nee. Dat hangt af van materiaal, toestand en het doel van de behandeling."
+    }
+  ],
+  "related": [
+    "gevelreiniging-impregnatie",
+    "minerale-wassing",
+    "impregneren-hydrofoberen"
+  ],
+  "gallery": [],
+  "image": "/images/diensten/stoomreiniging/resultaat.webp",
+  "imageAlt": "Verzorgde gevels in de Brugse straat Eiland",
+  "imageCaption": "Verzorgd gevelbeeld in Brugge. De foto toont geen stoombehandeling.",
+  "imageLayout": "panorama",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "highlights": [
+    "Temperatuur en waterbelasting",
+    "Aandacht voor aansluitingen",
+    "Resultaat per ondergrond"
+  ],
+  "contactTitle": "Is stoomreiniging geschikt voor uw gevel?",
+  "contactText": "Deel een foto van het volledige gevelvlak en de aanslag. Vermeld kwetsbare details of bestaande afwerkingen.",
+  "contactLabel": "Stel uw reinigingsvraag"
+}

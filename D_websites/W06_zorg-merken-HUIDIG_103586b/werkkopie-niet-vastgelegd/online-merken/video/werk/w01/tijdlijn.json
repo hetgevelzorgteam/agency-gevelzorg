@@ -1,0 +1,54 @@
+{
+ "id": "w01",
+ "duur": 24.404,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.6153287981859408,
+   "toon": "Zo krijgt u uw website\nbij PunchSite.",
+   "beeld": "gsm:punchsite-gsm"
+  },
+  {
+   "van": 3.165328798185941,
+   "tot": 5.315714285714286,
+   "toon": "U kiest uw pakket\nen beschrijft uw zaak.",
+   "beeld": "formulier:bestelformulier-gsm"
+  },
+  {
+   "van": 5.865714285714286,
+   "tot": 7.259183673469388,
+   "toon": "U betaalt veilig online.",
+   "beeld": "betalen"
+  },
+  {
+   "van": 7.809183673469388,
+   "tot": 9.49530612244898,
+   "toon": "U krijgt een bevestiging per mail.",
+   "beeld": "mail:bevestiging"
+  },
+  {
+   "van": 10.04530612244898,
+   "tot": 12.353514739229027,
+   "toon": "Daarna krijgt u\neen voorbeeld van uw website.",
+   "beeld": "mail:voorbeeld"
+  },
+  {
+   "van": 12.903514739229026,
+   "tot": 16.802743764172337,
+   "toon": "Wat beter kan, passen we aan.\nTwee correctierondes inbegrepen.",
+   "beeld": "correctie"
+  },
+  {
+   "van": 17.352743764172338,
+   "tot": 19.49587301587302,
+   "toon": "Na uw akkoord\ngaat uw website online.",
+   "beeld": "live:keukensvoordeel-laptop"
+  },
+  {
+   "van": 20.04587301587302,
+   "tot": 22.203877551020412,
+   "toon": "Bestel op punchsite.be/bestellen",
+   "beeld": "eind"
+  }
+ ]
+}

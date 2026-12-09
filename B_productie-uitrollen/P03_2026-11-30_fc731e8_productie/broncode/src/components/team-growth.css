@@ -1,0 +1,55 @@
+.tg-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.tg-facts { display: grid; gap: 14px; margin: 0 0 14px; }
+.tg-facts div { display: grid; gap: 4px; }
+.tg-facts dt { display: flex; align-items: center; gap: 7px; font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; opacity: .75; }
+.tg-facts dd { margin: 0; line-height: 1.55; }
+.tg-note { font-size: .88rem; opacity: .8; line-height: 1.5; margin: 0 0 14px; }
+.tg-tag { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-size: .76rem; font-weight: 600; background: rgba(99, 135, 183, .14); white-space: nowrap; }
+.tg-tag.p1 { background: rgba(196, 120, 60, .18); }
+.tg-empty { opacity: .75; margin: 6px 0 12px; }
+.tg-goals, .tg-initiatives { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 10px; }
+.tg-goal { border: 1px solid rgba(120, 130, 150, .25); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; }
+.tg-goal.paused, .tg-goal.done { opacity: .65; }
+.tg-goal p { margin: 0; line-height: 1.5; }
+.tg-goal-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tg-measure { display: grid; gap: 2px; font-size: .9rem; }
+.tg-measure small, .tg-source { opacity: .7; font-size: .8rem; }
+.tg-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.button.small { padding: 6px 12px; font-size: .84rem; min-height: 0; }
+.tg-initiative { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: start; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(120, 130, 150, .22); color: inherit; text-decoration: none; }
+.tg-initiative span:nth-child(2) { display: grid; gap: 2px; min-width: 0; }
+.tg-initiative small { opacity: .72; }
+.tg-initiative em { font-size: .82rem; color: #b5573c; font-style: normal; }
+.tg-sub { margin-top: 18px; }
+.tg-sub h3 { margin: 0; font-size: 1rem; }
+.tg-history { margin-top: 16px; }
+.tg-history ol { padding-left: 18px; display: grid; gap: 8px; }
+.tg-history li span { display: block; }
+.tg-history li small { display: block; opacity: .7; }
+.tg-new-goal { margin: 4px 0 8px; }
+.tg-new-goal summary, .tg-history summary { cursor: pointer; font-weight: 600; }
+.tg-new-goal form { margin-top: 12px; }
+.tg-managers { margin-bottom: 24px; }
+.tg-state { margin: 0 0 14px; padding: 10px 14px; border-radius: 10px; font-size: .9rem; background: rgba(196, 160, 60, .14); }
+.tg-state.on { background: rgba(110, 150, 100, .16); }
+.tg-manager-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.tg-manager { border: 1px solid rgba(120, 130, 150, .25); border-radius: 14px; padding: 16px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.tg-manager h3 { display: flex; align-items: center; gap: 6px; font-size: .9rem; margin: 6px 0 0; }
+.tg-manager-head { display: flex; align-items: center; gap: 10px; }
+.tg-manager-head div { display: grid; }
+.tg-manager-head small { opacity: .72; }
+.tg-quote { margin: 0; font-style: italic; line-height: 1.5; opacity: .88; }
+@media (max-width: 860px) {
+  .tg-columns, .tg-manager-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Teamoverleg per onderneming (team-flow.ts) */
+.tg-talk { margin-top: 18px; }
+.tg-talk h3 { display: flex; align-items: center; gap: 6px; margin: 0 0 4px; }
+.tg-talk-intro { margin: 0 0 12px; font-size: .9rem; opacity: .8; }
+.tg-talk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.tg-talk-company { padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(120, 120, 120, .2); min-width: 0; }
+.tg-talk-company ul { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 10px; }
+.tg-talk-company li { display: grid; gap: 2px; font-size: .9rem; overflow-wrap: anywhere; }
+.tg-talk-who { font-weight: 600; }
+.tg-talk-company small { opacity: .65; }

@@ -1,0 +1,14 @@
+import { defineConfig } from '@playwright/test';
+export default defineConfig({
+  testDir: './tests/cms',
+  workers: 1,
+  timeout: 60000,
+  use: { baseURL: 'http://127.0.0.1:3001' },
+  webServer: {
+    command: 'node node_modules/next/dist/bin/next dev --hostname 127.0.0.1 --port 3001',
+    url: 'http://127.0.0.1:3001/keystatic',
+    timeout: 60000,
+    env: { NEXT_PUBLIC_CMS_MODE: 'local', NEXT_TELEMETRY_DISABLED: '1' },
+    reuseExistingServer: false,
+  },
+});

@@ -1,0 +1,75 @@
+{
+  "title": "Gevelcoatings en gevelschilderwerken",
+  "eyebrow": "03 / Kleur en afwerking",
+  "description": "Uw gevel schilderen of een gevelcoating aanbrengen? GevelZorg bespreekt dekkende verf en dikkere kaleiachtige structuurcoatings, met passende voorbereiding.",
+  "intro": "Een nieuwe kleur, een rustig dekkend gevelbeeld of een dikkere kaleiachtige structuurafwerking. We maken het verschil tussen deze afwerkingen duidelijk en stemmen voorbereiding, product en uitstraling af op uw gebouw.",
+  "sections": [
+    {
+      "heading": "Een nieuwe afwerking op een goede basis",
+      "text": "Afbladderende verf, ongelijkmatige veroudering of een gewenste kleurverandering kunnen aanleiding zijn voor een coating. Eerst bekijken we waarom een vorige laag faalt. Een nieuwe verflaag over een zwakke basis stelt het probleem vaak alleen uit."
+    },
+    {
+      "heading": "Ondergrond en systeem samen bekijken",
+      "text": "Baksteen, pleisterwerk en bestaande coatings hebben verschillende eigenschappen. Hechting, vocht, vervuiling en scheuren bepalen de voorbereiding. De gekozen laagopbouw moet verenigbaar zijn met de ondergrond en met de detaillering van het gebouw."
+    },
+    {
+      "heading": "Van reiniging tot eindlaag",
+      "text": "Na beoordeling volgen bescherming, passende reiniging, verwijdering van onvaste lagen en plaatselijk herstel. Daarna brengen we de afgesproken voorbehandeling en afwerking aan volgens de verwerkingsvoorwaarden. Kleur en glans bespreken we vooraf."
+    },
+    {
+      "heading": "Dekkende gevelverf",
+      "text": "Een geschikte gevelverf kan een rustiger, dekkend kleurbeeld geven. We bespreken kleur, glans en de aansluiting op ramen, plinten en andere materialen. De keuze begint bij de hechting en verenigbaarheid met de bestaande ondergrond."
+    },
+    {
+      "heading": "Een dikkere kaleiachtige structuurcoating",
+      "text": "Een dikkere kaleiachtige gevelcoating kan een uitgesproken structuur en een herkenbaar borstelstreeppatroon geven. Dit is een andere afwerking dan traditionele minerale kalei. Het zichtbare patroon hangt af van product, ondergrond en verwerking. GevelZorg werkt onder andere met Rewah, Caparol, Remmers en SPS. De productkeuze, voorbehandeling en laagopbouw worden afgestemd op uw gevel en de verwerkingsvoorschriften."
+    },
+    {
+      "heading": "Planning en offerte",
+      "text": "Naast oppervlakte en bereikbaarheid tellen het aantal bestaande lagen, plaatselijke schade en het aantal aansluitdetails mee. De weersomstandigheden kunnen de uitvoering beperken. We stemmen de planning daarop af en maken de inbegrepen voorbereiding duidelijk."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Kan elke gevel geschilderd worden?",
+      "answer": "Niet zonder beoordeling. Vochtproblemen, zouten of een ongeschikte bestaande afwerking kunnen een ander herstel of systeem vragen."
+    },
+    {
+      "question": "Werkt een coating scheuren weg?",
+      "answer": "Een afwerklaag is geen vervanging voor onderzoek naar scheuren. De oorzaak en beweging moeten eerst beoordeeld worden."
+    },
+    {
+      "question": "Hoe kiezen we de kleur?",
+      "answer": "We bespreken de omgeving, het gevelmateriaal en uw voorkeur. Een staal op de gevel kan helpen om het effect in daglicht te beoordelen."
+    }
+  ],
+  "related": [
+    "kalei",
+    "decaperen",
+    "betoncoatings"
+  ],
+  "image": "/images/diensten/gevelcoatings/resultaat.webp",
+  "imageAlt": "Wit geschilderde bakstenen woning",
+  "imageCaption": "Geschilderd baksteenmetselwerk, gelicentieerd referentiebeeld. Geen traditionele kalei.",
+  "imageLayout": "split",
+  "imagePosition": "50% 50%",
+  "imagePositionMobile": "50% 50%",
+  "gallery": [
+    {
+      "image": "/images/diensten/gevelcoatings/hero.webp",
+      "alt": "Wit geschilderde baksteen met zichtbare steenstructuur en voegen",
+      "caption": "Geschilderde baksteen als afwerkingsvoorbeeld. Dit is geen beeld van traditionele minerale kalei.",
+      "role": "uitvoering",
+      "position": "50% 50%",
+      "positionMobile": "50% 50%"
+    }
+  ],
+  "highlights": [
+    "Dekkende gevelverf",
+    "Kaleiachtige structuurcoating",
+    "Kleur en afwerkingsstaal"
+  ],
+  "contactTitle": "Een nieuwe kleur of meer gevelstructuur?",
+  "contactText": "Deel een foto van de huidige afwerking en beschrijf wat u wilt veranderen. Een proefstaal kan helpen om de uitstraling te kiezen.",
+  "contactLabel": "Ontdek uw afwerkingsmogelijkheden"
+}

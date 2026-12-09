@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="884" height="240" viewBox="0 0 884 240"><g transform="translate(20 20)"><rect width="200" height="200" rx="44" fill="#221a36"/>
+<path d="M56 168V34h88v134" stroke="#fff" stroke-width="10" fill="none" stroke-linejoin="round"/>
+<path d="M66 44 L66 160 L112 178 L112 30Z" fill="#8a77c0"/>
+<path d="M114 44 L136 44 L136 160 L114 166Z" fill="#fff" opacity=".18"/>
+<circle cx="102" cy="104" r="5" fill="#fff"/></g>
+<text x="250" y="118" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="86" font-weight="800" fill="#ffffff">Binnendeuren</text>
+<text x="252" y="190" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="62" font-weight="500" fill="#8a77c0">Voordeel</text></svg>

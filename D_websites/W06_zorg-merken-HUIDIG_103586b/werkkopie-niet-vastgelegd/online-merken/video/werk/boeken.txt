@@ -1,0 +1,17 @@
+// Reeks 3: boeken op de demosites (alles in de pagina zelf, niets verstuurd)
+const d = (expr, beelden = 10) => ({ js: `(window.demo.${expr}, true)`, beelden });
+const BOEKEN = {
+  hotel: [{ js: "scrollTo(0,0), true", beelden: 8 }, d("naar('#boek')", 8), d("kies('#o1')", 10), d("stap(1)", 8), d("kies('#d10')", 6), d("bereik(10,12)", 10), d("stap(2)", 6),
+    ...["V", "Voor", "Voorbeeld"].map((t) => d(`typ('#v-naam','${t}')`, 2)), ...["voor", "voorbeeld@", "voorbeeld@mail.be"].map((t) => d(`typ('#v-mail','${t}')`, 2)), d("stap(3)", 22)],
+  kapper: [{ js: "scrollTo(0,0), true", beelden: 8 }, d("naar('#boek')", 8), d("kies('#o0')", 10), d("stap(1)", 8), d("kies('#d17')", 8), d("kies('#t2')", 10), d("stap(2)", 6),
+    ...["V", "Voor", "Voorbeeld"].map((t) => d(`typ('#v-naam','${t}')`, 2)), ...["voor", "voorbeeld@", "voorbeeld@mail.be"].map((t) => d(`typ('#v-mail','${t}')`, 2)), d("stap(3)", 22)],
+  nagels: [{ js: "scrollTo(0,0), true", beelden: 8 }, d("naar('#boek')", 8), d("kies('#o0')", 10), d("stap(1)", 8), d("kies('#d11')", 8), d("kies('#t3')", 10), d("stap(2)", 6),
+    ...["V", "Voor", "Voorbeeld"].map((t) => d(`typ('#v-naam','${t}')`, 2)), ...["voor", "voorbeeld@", "voorbeeld@mail.be"].map((t) => d(`typ('#v-mail','${t}')`, 2)), d("stap(3)", 22)],
+  aannemer: [{ js: "scrollTo(0,0), true", beelden: 8 }, d("naar('#boek')", 8), d("kies('#o0')", 10), d("stap(1)", 8),
+    ...["Gevel", "Gevel reinigen en", "Gevel reinigen en voegen van een rijwoning."].map((t) => d(`typ('#v-project','${t}')`, 3)), ...["Voor", "Voorbeeldstad"].map((t) => d(`typ('#v-gemeente','${t}')`, 3)), d("stap(2)", 22)],
+};
+const REEKS3 = {
+  demopaginas: async (c) => { for (const id of Object.keys(BOEKEN)) { await volledigePagina(c, `${id}-laptop`, id, "/", "laptop", 6000); await volledigePagina(c, `${id}-gsm`, id, "/", "gsm", 6000); } },
+  gevelzorg: async (c) => { await volledigePagina(c, "gevelzorg-laptop", "gevelzorg.be", "/", "laptop", 6000); await volledigePagina(c, "gevelzorg-gsm", "gevelzorg.be", "/", "gsm", 5200); },
+  ...Object.fromEntries(Object.keys(BOEKEN).map((id) => [`boek-${id}`, (c) => reeks(c, `${id}-boeken-gsm`, id, "/", "gsm", { stappen: BOEKEN[id], echt: true })])),
+};

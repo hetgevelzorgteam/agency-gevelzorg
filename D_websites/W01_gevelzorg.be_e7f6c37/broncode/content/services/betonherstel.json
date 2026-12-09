@@ -1,0 +1,62 @@
+{
+  "title": "Betonherstel en betonrot herstellen",
+  "eyebrow": "Herstel van betonnen geveldelen",
+  "description": "Betonrot, balkonbeton of beschadigde geveldelen laten herstellen? GevelZorg beoordeelt schade, herstelopbouw en afwerking voor uw gebouw.",
+  "intro": "Balkonranden, erkers en andere betonnen geveldelen verdienen een verzorgde afwerking. We stemmen betonherstel af op de zichtbare schade en de technische beoordeling, en bespreken eventuele verdere bescherming afzonderlijk.",
+  "sections": [
+    {
+      "heading": "Wat vraagt aandacht?",
+      "text": "Afbrokkeling, scheuren, roestverkleuring en zichtbare wapening kunnen wijzen op aantasting van het beton. De schade die u ziet, toont niet altijd de volledige omvang. Een plaatsbezoek helpt om de betrokken zones en de nood aan verder onderzoek te bepalen. Neem bij loszittende delen geen risico en houd de omgeving vrij."
+    },
+    {
+      "heading": "De oorzaak bepaalt de aanpak",
+      "text": "Vochtbelasting, eerdere herstellingen en de toestand van de wapening spelen mee. Bij vragen over draagkracht, stabiliteit of diepgaande aantasting is een beoordeling door een bevoegde specialist nodig. We presenteren een oppervlakkige herstelling niet als een oplossing voor een onduidelijk structureel probleem."
+    },
+    {
+      "heading": "Herstellen met een passende opbouw",
+      "text": "Binnen de beoordeelde opdracht worden onvaste delen verwijderd en de ondergrond voorbereid. De behandeling van blootliggende wapening, de herstelmortel en verdere afwerking worden op elkaar afgestemd. Aansluitingen, randen en waterafvoer krijgen aandacht in de werkvoorbereiding."
+    },
+    {
+      "heading": "Een afgebakend voorstel",
+      "text": "Hoogte, bereikbaarheid, schadeomvang en de vereiste voorbereiding beïnvloeden het werk. Het voorstel maakt duidelijk welke zones worden hersteld en welke bijkomende beoordeling of afwerking afzonderlijk nodig is. Een betoncoating kan een optie zijn, maar vervangt het nodige herstel niet."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is elke scheur betonrot?",
+      "answer": "Nee. Scheuren kunnen verschillende oorzaken hebben. Beschrijf wat u ziet en waar de schade zich bevindt, zodat de juiste beoordeling kan volgen."
+    },
+    {
+      "question": "Kunnen ook balkonranden of erkers bekeken worden?",
+      "answer": "Ja, vermeld de betrokken delen bij uw aanvraag. Bereikbaarheid en eventuele constructieve vragen bepalen welke technische beoordeling nodig is."
+    }
+  ],
+  "related": [
+    "betoncoatings",
+    "erker-renovatie-restauratie"
+  ],
+  "image": "/images/diensten/betonherstel/residentie.webp",
+  "imageAlt": "Residentie met doorlopende betonnen balkonranden en gekleurde balkonvlakken",
+  "imageCaption": "Residentie in Keulen, gelicentieerd architectuurbeeld. Geen gedocumenteerde GevelZorg betonherstelling.",
+  "imageLayout": "split",
+  "imagePosition": "65% 50%",
+  "imagePositionMobile": "65% 50%",
+  "gallery": [
+    {
+      "image": "/images/diensten/betonherstel/hero.webp",
+      "alt": "Afgesprongen beton en corrosieschade aan een betonnen geveldeel",
+      "caption": "Zichtbare betonschade, referentiebeeld. Geen GevelZorg project.",
+      "role": "detail",
+      "position": "50% 45%",
+      "positionMobile": "50% 45%"
+    }
+  ],
+  "highlights": [
+    "Balkonranden en gevelelementen",
+    "Schade en oorzaak beoordelen",
+    "Herstel vóór afwerking"
+  ],
+  "contactTitle": "Betonschade aan uw woning of residentie?",
+  "contactText": "Overzichtsbeelden, details en informatie over de bereikbaarheid helpen om de juiste vervolgstap te bepalen.",
+  "contactLabel": "Leg uw betonvraag voor"
+}

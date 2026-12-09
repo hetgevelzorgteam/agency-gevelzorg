@@ -1,0 +1,48 @@
+{
+ "id": "fb01",
+ "duur": 24.928,
+ "regels": [
+  {
+   "van": 0.3,
+   "tot": 2.199138321995465,
+   "toon": "Geen tijd om zelf\neen website te maken?",
+   "beeld": "haak"
+  },
+  {
+   "van": 2.749138321995465,
+   "tot": 4.876167800453515,
+   "toon": "Bij PunchSite kiest u\neerst een pakket.",
+   "beeld": "pakketten"
+  },
+  {
+   "van": 5.4261678004535145,
+   "tot": 9.522267573696144,
+   "toon": "Beschrijf uw zaak in een paar regels\nen stuur uw foto's en logo door.",
+   "beeld": "beschrijf"
+  },
+  {
+   "van": 10.072267573696145,
+   "tot": 14.173038548752835,
+   "toon": "Bestellen en betalen online.\nDaarna uw voorbeeld.",
+   "beeld": "bestel"
+  },
+  {
+   "van": 14.723038548752834,
+   "tot": 18.557278911564627,
+   "toon": "Wij bouwen uw website. U bekijkt\nde testversie op computer en gsm.",
+   "beeld": "keur"
+  },
+  {
+   "van": 19.107278911564627,
+   "tot": 20.873945578231293,
+   "toon": "Na uw akkoord gaat hij online.",
+   "beeld": "online"
+  },
+  {
+   "van": 21.423945578231294,
+   "tot": 22.72825396825397,
+   "toon": "punchsite.be",
+   "beeld": "eind"
+  }
+ ]
+}
